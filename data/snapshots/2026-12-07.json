@@ -1,0 +1,5373 @@
+{
+ "generated_at": "2026-12-07T17:57:35Z",
+ "window_start": "2026-11-30T17:53:03Z",
+ "previous_snapshot": "2026-11-30T17:53:03Z",
+ "signals": [
+  "github",
+  "news",
+  "jobs",
+  "grants"
+ ],
+ "companies": {
+  "GRDT-001": {
+   "github": null,
+   "news": {
+    "terms": [
+     "Perceptual Robotics"
+    ],
+    "items": [],
+    "error": "en: HTTP 503; el: HTTP 503"
+   },
+   "jobs": {
+    "source": "workable",
+    "ref": "perceptual-robotics",
+    "error": "job board did not answer",
+    "postings": []
+   },
+   "grants": {
+    "terms": [
+     "Perceptual Robotics"
+    ],
+    "items": []
+   }
+  },
+  "GRDT-002": {
+   "github": {
+    "org": "acumino-ai",
+    "url": "https://github.com/acumino-ai",
+    "since": "2026-11-30T17:53:03Z",
+    "repos": [
+     {
+      "name": "mujoco_ros2_control",
+      "url": "https://github.com/acumino-ai/mujoco_ros2_control",
+      "description": "Provides a ROS 2 control hardware interface for the MuJoCo physics simulator, including plugins for various sensors, RGB-D cameras, and lidar.",
+      "created_at": "2026-06-09T19:40:33Z",
+      "pushed_at": "2026-12-04T13:08:58Z",
+      "stars": 1,
+      "fork": true,
+      "archived": false
+     },
+     {
+      "name": "DynamixelSDK",
+      "url": "https://github.com/acumino-ai/DynamixelSDK",
+      "description": "ROBOTIS Dynamixel SDK (Protocol1.0/2.0)",
+      "created_at": "2024-07-17T09:51:09Z",
+      "pushed_at": "2026-10-06T19:03:08Z",
+      "stars": 1,
+      "fork": true,
+      "archived": false
+     },
+     {
+      "name": "openarm_ros2",
+      "url": "https://github.com/acumino-ai/openarm_ros2",
+      "description": "ROS2 packages for OpenArm",
+      "created_at": "2026-02-13T07:43:18Z",
+      "pushed_at": "2026-07-19T16:39:55Z",
+      "stars": 1,
+      "fork": true,
+      "archived": false
+     },
+     {
+      "name": "ewellix_lift_common",
+      "url": "https://github.com/acumino-ai/ewellix_lift_common",
+      "description": "Ewellix TLT and UR lifts description, MoveIt config, and ROS interfaces",
+      "created_at": "2026-03-19T09:15:04Z",
+      "pushed_at": "2026-03-19T11:13:11Z",
+      "stars": 1,
+      "fork": true,
+      "archived": false
+     },
+     {
+      "name": "ewellix_lift",
+      "url": "https://github.com/acumino-ai/ewellix_lift",
+      "description": "ROS 2 driver for the Ewellix lift columns. ",
+      "created_at": "2026-03-19T10:36:57Z",
+      "pushed_at": "2026-03-19T11:06:42Z",
+      "stars": 0,
+      "fork": true,
+      "archived": false
+     },
+     {
+      "name": "isaac_ros_pose_estimation",
+      "url": "https://github.com/acumino-ai/isaac_ros_pose_estimation",
+      "description": "Deep learned, NVIDIA-accelerated 3D object pose estimation",
+      "created_at": "2025-11-17T08:02:46Z",
+      "pushed_at": "2026-01-05T22:19:08Z",
+      "stars": 1,
+      "fork": true,
+      "archived": false
+     },
+     {
+      "name": "cartesian_controllers",
+      "url": "https://github.com/acumino-ai/cartesian_controllers",
+      "description": "A set of Cartesian controllers for the ROS1 and ROS2-control framework.",
+      "created_at": "2025-07-04T20:41:12Z",
+      "pushed_at": "2025-10-20T10:51:18Z",
+      "stars": 1,
+      "fork": true,
+      "archived": false
+     },
+     {
+      "name": "abb_ros2",
+      "url": "https://github.com/acumino-ai/abb_ros2",
+      "description": "",
+      "created_at": "2025-04-08T07:58:53Z",
+      "pushed_at": "2025-08-26T12:35:05Z",
+      "stars": 1,
+      "fork": true,
+      "archived": false
+     }
+    ]
+   },
+   "news": {
+    "terms": [
+     "Acumino"
+    ],
+    "items": [],
+    "error": "en: HTTP 503; el: HTTP 503"
+   },
+   "jobs": {
+    "source": "careers_page",
+    "ref": "https://acumino.ai/jobs",
+    "postings": []
+   },
+   "grants": {
+    "terms": [
+     "Acumino"
+    ],
+    "items": []
+   }
+  },
+  "GRDT-003": {
+   "github": null,
+   "news": {
+    "terms": [
+     "Progressive Robotics"
+    ],
+    "items": [],
+    "error": "en: HTTP 503; el: HTTP 503"
+   },
+   "jobs": null,
+   "grants": {
+    "terms": [
+     "Progressive Robotics"
+    ],
+    "items": []
+   }
+  },
+  "GRDT-004": {
+   "github": null,
+   "news": {
+    "terms": [
+     "Velos Rotors"
+    ],
+    "items": [],
+    "error": "en: HTTP 503; el: HTTP 503"
+   },
+   "jobs": {
+    "source": "careers_page",
+    "ref": "https://velos-rotors.com/careers/",
+    "postings": []
+   },
+   "grants": {
+    "terms": [
+     "Velos Rotors"
+    ],
+    "items": []
+   }
+  },
+  "GRDT-005": {
+   "github": null,
+   "news": {
+    "terms": [
+     "Robenso"
+    ],
+    "items": [],
+    "error": "en: HTTP 503; el: HTTP 503"
+   },
+   "jobs": null,
+   "grants": {
+    "terms": [
+     "Robenso"
+    ],
+    "items": []
+   }
+  },
+  "GRDT-006": {
+   "github": null,
+   "news": {
+    "terms": [
+     "Augmenta"
+    ],
+    "items": [],
+    "error": "en: HTTP 503; el: HTTP 503"
+   },
+   "jobs": null,
+   "grants": {
+    "terms": [
+     "Augmenta"
+    ],
+    "items": []
+   }
+  },
+  "GRDT-007": {
+   "github": null,
+   "news": {
+    "terms": [
+     "Gizelis Robotics"
+    ],
+    "items": [],
+    "error": "en: HTTP 503; el: HTTP 503"
+   },
+   "jobs": {
+    "source": "careers_page",
+    "ref": "https://grobotics.eu/career/",
+    "postings": []
+   },
+   "grants": {
+    "terms": [
+     "Gizelis Robotics"
+    ],
+    "items": []
+   }
+  },
+  "GRDT-008": {
+   "github": null,
+   "news": {
+    "terms": [
+     "Altus LSA"
+    ],
+    "items": [],
+    "error": "en: HTTP 503; el: HTTP 503"
+   },
+   "jobs": null,
+   "grants": {
+    "terms": [
+     "Altus LSA"
+    ],
+    "items": []
+   }
+  },
+  "GRDT-009": {
+   "github": null,
+   "news": {
+    "terms": [
+     "SAS Technology"
+    ],
+    "items": [],
+    "error": "en: HTTP 503; el: HTTP 503"
+   },
+   "jobs": {
+    "source": "careers_page",
+    "ref": "https://sas-tech.gr/careers/",
+    "postings": []
+   },
+   "grants": {
+    "terms": [
+     "SAS Technology"
+    ],
+    "items": []
+   }
+  },
+  "GRDT-010": {
+   "github": null,
+   "news": {
+    "terms": [
+     "Aether Aeronautics"
+    ],
+    "items": [],
+    "error": "en: HTTP 503; el: HTTP 503"
+   },
+   "jobs": null,
+   "grants": {
+    "terms": [
+     "Aether Aeronautics"
+    ],
+    "items": []
+   }
+  },
+  "GRDT-011": {
+   "github": null,
+   "news": {
+    "terms": [
+     "Ucandrone"
+    ],
+    "items": [],
+    "error": "en: HTTP 503; el: HTTP 503"
+   },
+   "jobs": null,
+   "grants": {
+    "terms": [
+     "Ucandrone"
+    ],
+    "items": []
+   }
+  },
+  "GRDT-012": {
+   "github": {
+    "org": "moveo-ai",
+    "url": "https://github.com/moveo-ai",
+    "since": "2026-11-30T17:53:03Z",
+    "repos": [
+     {
+      "name": "integration-guides",
+      "url": "https://github.com/moveo-ai/integration-guides",
+      "description": "Templates, examples and guides around adding your own Webhooks and Webviews in Moveo Channels",
+      "created_at": "2021-12-03T12:43:51Z",
+      "pushed_at": "2026-12-07T15:23:59Z",
+      "stars": 7,
+      "fork": false,
+      "archived": false,
+      "window_commits": 1,
+      "window_commits_capped": false,
+      "window_commits_bot": 0,
+      "latest_commit": {
+       "url": "https://github.com/moveo-ai/integration-guides/commit/2315e32669534dfe76472f5a3b3424c2d02b9bd6",
+       "message": "fix(security): patch 2 critical and 14 high vulnerabilities in integration-guides (#70)",
+       "date": "2026-12-07T15:23:07Z"
+      }
+     },
+     {
+      "name": "virtual-agent-analysis",
+      "url": "https://github.com/moveo-ai/virtual-agent-analysis",
+      "description": "Analyze the behavior and performance of Moveo.AI virtual agents ",
+      "created_at": "2024-02-12T09:17:53Z",
+      "pushed_at": "2026-11-11T05:03:01Z",
+      "stars": 1,
+      "fork": false,
+      "archived": true
+     },
+     {
+      "name": "agent-skills",
+      "url": "https://github.com/moveo-ai/agent-skills",
+      "description": "Moveo.AI plugin for Claude Code: build, test and operate Moveo.AI agents",
+      "created_at": "2026-09-26T19:13:28Z",
+      "pushed_at": "2026-10-13T03:24:42Z",
+      "stars": 1,
+      "fork": false,
+      "archived": false
+     },
+     {
+      "name": "moveo-agent-creator",
+      "url": "https://github.com/moveo-ai/moveo-agent-creator",
+      "description": "Web application to create Moveo AI agents for Debt Collection automatically",
+      "created_at": "2026-01-14T03:40:33Z",
+      "pushed_at": "2026-02-10T00:49:34Z",
+      "stars": 0,
+      "fork": false,
+      "archived": true
+     }
+    ]
+   },
+   "news": {
+    "terms": [
+     "Moveo.AI",
+     "Moveo AI"
+    ],
+    "items": [],
+    "error": "en: HTTP 503; el: HTTP 503"
+   },
+   "jobs": {
+    "source": "careers_page",
+    "ref": "https://www.notion.so/moveo-ai/Careers-at-Moveo-AI-6f7204b1e4fd49098c623f623df0592d",
+    "postings": []
+   },
+   "grants": {
+    "terms": [
+     "Moveo.AI",
+     "Moveo AI"
+    ],
+    "items": []
+   }
+  },
+  "GRDT-013": {
+   "github": {
+    "org": "bitloops",
+    "url": "https://github.com/bitloops",
+    "since": "2026-11-30T17:53:03Z",
+    "repos": [
+     {
+      "name": "ddd-hexagonal-cqrs-es-eda",
+      "url": "https://github.com/bitloops/ddd-hexagonal-cqrs-es-eda",
+      "description": "Complete working example of using Domain Driven Design (DDD), Hexagonal Architecture, CQRS, Event Sourcing (ES), Event Driven Architecture (EDA), Behaviour Driven Development (BDD) using TypeScript an",
+      "created_at": "2023-04-04T08:04:33Z",
+      "pushed_at": "2026-11-14T03:59:21Z",
+      "stars": 1454,
+      "fork": false,
+      "archived": false
+     },
+     {
+      "name": "bitloops-language",
+      "url": "https://github.com/bitloops/bitloops-language",
+      "description": "Open-source transpiled programming language that helps you write clean code, well-designed systems, and build high-quality software that is testable, auditable and maintainable. Like what you see? Don",
+      "created_at": "2022-08-09T09:01:23Z",
+      "pushed_at": "2026-11-04T09:57:42Z",
+      "stars": 353,
+      "fork": false,
+      "archived": false
+     },
+     {
+      "name": "ddd-tactical-core-boilerplate",
+      "url": "https://github.com/bitloops/ddd-tactical-core-boilerplate",
+      "description": "A collection of boilerplate classes and tools for tactical Domain-Driven Design (DDD) for TypeScript",
+      "created_at": "2026-08-02T06:46:45Z",
+      "pushed_at": "2026-08-02T08:24:28Z",
+      "stars": 1,
+      "fork": false,
+      "archived": false
+     },
+     {
+      "name": "homebrew-tap",
+      "url": "https://github.com/bitloops/homebrew-tap",
+      "description": "",
+      "created_at": "2026-03-04T08:54:52Z",
+      "pushed_at": "2026-06-01T19:54:07Z",
+      "stars": 0,
+      "fork": false,
+      "archived": false
+     },
+     {
+      "name": "bitloops",
+      "url": "https://github.com/bitloops/bitloops",
+      "description": "Give AI coding agents the context they need to ship production-quality software.",
+      "created_at": "2026-02-28T20:01:36Z",
+      "pushed_at": "2026-06-01T19:19:02Z",
+      "stars": 244,
+      "fork": false,
+      "archived": false
+     },
+     {
+      "name": "benchmarks",
+      "url": "https://github.com/bitloops/benchmarks",
+      "description": "",
+      "created_at": "2026-03-10T13:24:11Z",
+      "pushed_at": "2026-05-27T10:13:11Z",
+      "stars": 1,
+      "fork": false,
+      "archived": false
+     },
+     {
+      "name": "local-dashboard",
+      "url": "https://github.com/bitloops/local-dashboard",
+      "description": "Local Dashboard for Bitloops CLI",
+      "created_at": "2026-02-26T21:24:15Z",
+      "pushed_at": "2026-05-26T12:18:28Z",
+      "stars": 3,
+      "fork": false,
+      "archived": false
+     },
+     {
+      "name": "blog",
+      "url": "https://github.com/bitloops/blog",
+      "description": "Bitloops Blog",
+      "created_at": "2022-07-04T14:31:39Z",
+      "pushed_at": "2026-05-26T09:47:19Z",
+      "stars": 2,
+      "fork": false,
+      "archived": false
+     },
+     {
+      "name": "bitloops-inference",
+      "url": "https://github.com/bitloops/bitloops-inference",
+      "description": "Inference provider hub for Bitloops",
+      "created_at": "2026-04-13T12:29:10Z",
+      "pushed_at": "2026-05-21T12:49:04Z",
+      "stars": 0,
+      "fork": false,
+      "archived": false
+     },
+     {
+      "name": "bitloops-embeddings",
+      "url": "https://github.com/bitloops/bitloops-embeddings",
+      "description": "",
+      "created_at": "2026-04-09T05:57:46Z",
+      "pushed_at": "2026-04-17T20:50:11Z",
+      "stars": 0,
+      "fork": false,
+      "archived": false
+     },
+     {
+      "name": "classic-blog",
+      "url": "https://github.com/bitloops/classic-blog",
+      "description": "Bitloops example project output",
+      "created_at": "2025-12-16T09:28:24Z",
+      "pushed_at": "2026-02-20T15:42:50Z",
+      "stars": 0,
+      "fork": false,
+      "archived": false
+     },
+     {
+      "name": "generator-bitloops",
+      "url": "https://github.com/bitloops/generator-bitloops",
+      "description": "Bitloops Yeoman generator",
+      "created_at": "2024-10-31T09:26:17Z",
+      "pushed_at": "2026-02-18T09:20:04Z",
+      "stars": 4,
+      "fork": false,
+      "archived": false
+     },
+     {
+      "name": "static-browser-server",
+      "url": "https://github.com/bitloops/static-browser-server",
+      "description": "A local static server, used to implement the static template in Sandpack without any server",
+      "created_at": "2025-12-05T11:20:57Z",
+      "pushed_at": "2025-12-05T11:25:23Z",
+      "stars": 0,
+      "fork": true,
+      "archived": false
+     },
+     {
+      "name": "numrs",
+      "url": "https://github.com/bitloops/numrs",
+      "description": "",
+      "created_at": "2025-04-07T19:55:49Z",
+      "pushed_at": "2025-04-07T20:24:32Z",
+      "stars": 0,
+      "fork": false,
+      "archived": false
+     },
+     {
+      "name": "boilerplate-scripts",
+      "url": "https://github.com/bitloops/boilerplate-scripts",
+      "description": "",
+      "created_at": "2024-02-06T09:16:35Z",
+      "pushed_at": "2024-07-09T16:01:28Z",
+      "stars": 0,
+      "fork": false,
+      "archived": false
+     },
+     {
+      "name": "frontend-copilot",
+      "url": "https://github.com/bitloops/frontend-copilot",
+      "description": "Bitloops is an AI-Powered Front-End Companion in VS Code that transforms your design into high-quality, maintainable code effortlessly.",
+      "created_at": "2024-02-21T20:01:52Z",
+      "pushed_at": "2024-02-21T20:43:53Z",
+      "stars": 4,
+      "fork": false,
+      "archived": false
+     },
+     {
+      "name": "test-nextjs",
+      "url": "https://github.com/bitloops/test-nextjs",
+      "description": "",
+      "created_at": "2023-08-31T12:33:20Z",
+      "pushed_at": "2023-10-23T06:52:14Z",
+      "stars": 0,
+      "fork": false,
+      "archived": false
+     },
+     {
+      "name": "bitloops-language-vscode",
+      "url": "https://github.com/bitloops/bitloops-language-vscode",
+      "description": "Bitloops Language VSCode Extension",
+      "created_at": "2022-08-05T06:56:18Z",
+      "pushed_at": "2023-07-06T11:46:57Z",
+      "stars": 2,
+      "fork": false,
+      "archived": false
+     },
+     {
+      "name": "bitloops-workflow",
+      "url": "https://github.com/bitloops/bitloops-workflow",
+      "description": "Bitloops is development platform that helps you build backend systems and APIs 10x faster.",
+      "created_at": "2022-03-08T08:26:37Z",
+      "pushed_at": "2023-05-10T09:00:48Z",
+      "stars": 13,
+      "fork": false,
+      "archived": false
+     },
+     {
+      "name": "probable-journey",
+      "url": "https://github.com/bitloops/probable-journey",
+      "description": "",
+      "created_at": "2023-03-13T15:05:23Z",
+      "pushed_at": "2023-04-03T08:07:06Z",
+      "stars": 1,
+      "fork": false,
+      "archived": false
+     },
+     {
+      "name": "telemetry",
+      "url": "https://github.com/bitloops/telemetry",
+      "description": "",
+      "created_at": "2023-03-28T15:55:53Z",
+      "pushed_at": "2023-03-29T09:55:20Z",
+      "stars": 1,
+      "fork": false,
+      "archived": false
+     },
+     {
+      "name": "bitloops-todo-demo",
+      "url": "https://github.com/bitloops/bitloops-todo-demo",
+      "description": "",
+      "created_at": "2021-12-08T14:48:39Z",
+      "pushed_at": "2023-03-20T23:58:13Z",
+      "stars": 2,
+      "fork": false,
+      "archived": false
+     },
+     {
+      "name": "modular-monolith-with-ddd",
+      "url": "https://github.com/bitloops/modular-monolith-with-ddd",
+      "description": "Full Modular Monolith application with Domain-Driven Design approach.",
+      "created_at": "2023-03-10T20:04:54Z",
+      "pushed_at": "2023-01-23T06:54:09Z",
+      "stars": 0,
+      "fork": true,
+      "archived": false
+     },
+     {
+      "name": "bitloops-language-template-ts",
+      "url": "https://github.com/bitloops/bitloops-language-template-ts",
+      "description": "Bitloops Language Boilerplate code for TypeScript",
+      "created_at": "2022-08-25T22:32:21Z",
+      "pushed_at": "2022-10-20T12:54:09Z",
+      "stars": 1,
+      "fork": false,
+      "archived": false
+     },
+     {
+      "name": "bitloops-gherkin-ts",
+      "url": "https://github.com/bitloops/bitloops-gherkin-ts",
+      "description": "bitloops-gherkin is a node.js package that automatically generates Gherkin tables in Cucumber .feature files from test data pulled from your Google Sheet! Liking what you are seeing? Don't forget to s",
+      "created_at": "2022-09-03T09:48:11Z",
+      "pushed_at": "2022-10-12T21:04:31Z",
+      "stars": 5,
+      "fork": false,
+      "archived": false
+     },
+     {
+      "name": "ts-bitloops-ermis-publisher",
+      "url": "https://github.com/bitloops/ts-bitloops-ermis-publisher",
+      "description": "Bitloops Ermis Publisher - TypeScript",
+      "created_at": "2022-07-11T14:49:20Z",
+      "pushed_at": "2022-07-15T09:43:11Z",
+      "stars": 0,
+      "fork": false,
+      "archived": false
+     },
+     {
+      "name": "ts-bitloops-ermis-subscriber",
+      "url": "https://github.com/bitloops/ts-bitloops-ermis-subscriber",
+      "description": "Bitloops Ermis Subscriber - TypeScript",
+      "created_at": "2022-07-11T14:48:16Z",
+      "pushed_at": "2022-07-14T10:44:38Z",
+      "stars": 0,
+      "fork": false,
+      "archived": false
+     },
+     {
+      "name": "node-bitloops",
+      "url": "https://github.com/bitloops/node-bitloops",
+      "description": "NodeJS library for the Bitloops",
+      "created_at": "2021-10-11T18:10:33Z",
+      "pushed_at": "2022-04-26T15:06:22Z",
+      "stars": 5,
+      "fork": false,
+      "archived": false
+     },
+     {
+      "name": "pico-mongo-ts",
+      "url": "https://github.com/bitloops/pico-mongo-ts",
+      "description": "Picoservice for MongoDB written in TypeScript",
+      "created_at": "2022-01-25T09:52:47Z",
+      "pushed_at": "2022-01-25T09:52:48Z",
+      "stars": 0,
+      "fork": false,
+      "archived": false
+     },
+     {
+      "name": "JenkinsTest",
+      "url": "https://github.com/bitloops/JenkinsTest",
+      "description": "",
+      "created_at": "2021-12-22T07:39:37Z",
+      "pushed_at": "2021-12-22T07:58:23Z",
+      "stars": 0,
+      "fork": false,
+      "archived": false
+     },
+     {
+      "name": "engineeringladders",
+      "url": "https://github.com/bitloops/engineeringladders",
+      "description": "A framework for Engineering Managers",
+      "created_at": "2022-03-04T05:31:28Z",
+      "pushed_at": "2021-11-17T10:22:02Z",
+      "stars": 2,
+      "fork": true,
+      "archived": false
+     }
+    ]
+   },
+   "news": {
+    "terms": [
+     "Bitloops"
+    ],
+    "items": [],
+    "error": "en: HTTP 503; el: HTTP 503"
+   },
+   "jobs": null,
+   "grants": {
+    "terms": [
+     "Bitloops"
+    ],
+    "items": []
+   }
+  },
+  "GRDT-014": {
+   "github": {
+    "org": "Satori-Analytics",
+    "url": "https://github.com/Satori-Analytics",
+    "since": "2026-11-30T17:53:03Z",
+    "repos": [
+     {
+      "name": "pyenv-win",
+      "url": "https://github.com/Satori-Analytics/pyenv-win",
+      "description": "pyenv for Windows 4.0+ (PowerShell 7 rewrite). pyenv is a simple python version management tool. It lets you easily switch between multiple versions of Python. It's simple, unobtrusive, and follows th",
+      "created_at": "2026-04-02T14:45:49Z",
+      "pushed_at": "2026-12-04T00:57:55Z",
+      "stars": 32,
+      "fork": true,
+      "archived": false
+     },
+     {
+      "name": "pydantic-settings-vault",
+      "url": "https://github.com/Satori-Analytics/pydantic-settings-vault",
+      "description": "A simple extension to pydantic-settings that can retrieve secrets stored in Hashicorp Vault.",
+      "created_at": "2024-08-23T14:53:45Z",
+      "pushed_at": "2026-09-08T10:16:55Z",
+      "stars": 0,
+      "fork": true,
+      "archived": false
+     },
+     {
+      "name": "logfire",
+      "url": "https://github.com/Satori-Analytics/logfire",
+      "description": "Uncomplicated Observability for Python and beyond! 🪵🔥",
+      "created_at": "2024-07-22T10:18:06Z",
+      "pushed_at": "2026-09-08T10:16:32Z",
+      "stars": 0,
+      "fork": true,
+      "archived": false
+     },
+     {
+      "name": "pydantic-core",
+      "url": "https://github.com/Satori-Analytics/pydantic-core",
+      "description": "Core validation logic for pydantic written in rust",
+      "created_at": "2024-07-22T08:56:33Z",
+      "pushed_at": "2026-09-08T10:16:21Z",
+      "stars": 0,
+      "fork": true,
+      "archived": false
+     },
+     {
+      "name": "skylos",
+      "url": "https://github.com/Satori-Analytics/skylos",
+      "description": "Yet another static analysis tool for Python codebases written in Python that detects dead code. Faster and better than the rest :) also, who let the dawgs out?",
+      "created_at": "2025-10-14T18:27:47Z",
+      "pushed_at": "2026-09-08T10:16:05Z",
+      "stars": 1,
+      "fork": true,
+      "archived": false
+     },
+     {
+      "name": "pydantic-settings",
+      "url": "https://github.com/Satori-Analytics/pydantic-settings",
+      "description": "Settings management using pydantic",
+      "created_at": "2024-07-22T10:16:26Z",
+      "pushed_at": "2026-09-08T10:16:03Z",
+      "stars": 0,
+      "fork": true,
+      "archived": false
+     },
+     {
+      "name": "Azure-Governance-Visualizer",
+      "url": "https://github.com/Satori-Analytics/Azure-Governance-Visualizer",
+      "description": "Azure Governance Visualizer aka AzGovViz is a PowerShell script that captures Azure Governance related information such as Azure Policy, RBAC (a lot more) by polling Azure ARM, Storage and Microsoft G",
+      "created_at": "2024-10-01T19:02:34Z",
+      "pushed_at": "2026-09-08T10:15:45Z",
+      "stars": 0,
+      "fork": true,
+      "archived": false
+     },
+     {
+      "name": "pydantic-settings-azure-app-configuration",
+      "url": "https://github.com/Satori-Analytics/pydantic-settings-azure-app-configuration",
+      "description": "Azure App Configuration setting source for pydantic-settings",
+      "created_at": "2025-03-13T01:42:10Z",
+      "pushed_at": "2026-09-08T10:15:31Z",
+      "stars": 0,
+      "fork": true,
+      "archived": false
+     },
+     {
+      "name": "pydantic-ai",
+      "url": "https://github.com/Satori-Analytics/pydantic-ai",
+      "description": "Agent Framework / shim to use Pydantic with LLMs",
+      "created_at": "2024-12-10T09:07:56Z",
+      "pushed_at": "2026-09-08T10:15:19Z",
+      "stars": 0,
+      "fork": true,
+      "archived": false
+     },
+     {
+      "name": "azure-sdk-for-net",
+      "url": "https://github.com/Satori-Analytics/azure-sdk-for-net",
+      "description": "This repository is for active development of the Azure SDK for .NET. For consumers of the SDK we recommend visiting our public developer docs at https://learn.microsoft.com/dotnet/azure/ or our versio",
+      "created_at": "2024-04-01T15:44:23Z",
+      "pushed_at": "2026-09-08T10:15:08Z",
+      "stars": 0,
+      "fork": true,
+      "archived": false
+     },
+     {
+      "name": "ai-agents-for-beginners",
+      "url": "https://github.com/Satori-Analytics/ai-agents-for-beginners",
+      "description": "10 Lessons to Get Started Building AI Agents",
+      "created_at": "2025-03-04T17:30:56Z",
+      "pushed_at": "2026-09-08T10:14:48Z",
+      "stars": 0,
+      "fork": true,
+      "archived": false
+     },
+     {
+      "name": "generative-ai-for-beginners",
+      "url": "https://github.com/Satori-Analytics/generative-ai-for-beginners",
+      "description": "18 Lessons, Get Started Building with Generative AI  🔗 https://microsoft.github.io/generative-ai-for-beginners/",
+      "created_at": "2024-08-26T11:47:33Z",
+      "pushed_at": "2026-09-08T10:14:39Z",
+      "stars": 0,
+      "fork": true,
+      "archived": false
+     },
+     {
+      "name": "wireup",
+      "url": "https://github.com/Satori-Analytics/wireup",
+      "description": "Performant, concise, and easy-to-use dependency injection container for Python 3.8+.",
+      "created_at": "2025-08-22T12:49:14Z",
+      "pushed_at": "2026-09-08T10:14:02Z",
+      "stars": 0,
+      "fork": true,
+      "archived": false
+     },
+     {
+      "name": "fastapi",
+      "url": "https://github.com/Satori-Analytics/fastapi",
+      "description": "FastAPI framework, high performance, easy to learn, fast to code, ready for production",
+      "created_at": "2024-06-13T10:35:58Z",
+      "pushed_at": "2026-09-08T10:12:42Z",
+      "stars": 0,
+      "fork": true,
+      "archived": false
+     },
+     {
+      "name": "commercial-marketplace-client-dotnet",
+      "url": "https://github.com/Satori-Analytics/commercial-marketplace-client-dotnet",
+      "description": "The Microsoft Commercial Marketplace SaaS .NET client enables publishers to build solutions interacting with Fulfillment and Metering APIs with .NET. ",
+      "created_at": "2024-04-01T15:44:43Z",
+      "pushed_at": "2026-09-08T10:12:28Z",
+      "stars": 0,
+      "fork": true,
+      "archived": false
+     },
+     {
+      "name": "commercial-marketplace-saas-accelerator",
+      "url": "https://github.com/Satori-Analytics/commercial-marketplace-saas-accelerator",
+      "description": "A reference example with sample code for developers interested publishing transactable, Software as a-Service offers in the Microsoft commercial marketplace.",
+      "created_at": "2024-04-01T12:52:31Z",
+      "pushed_at": "2026-09-08T10:12:04Z",
+      "stars": 0,
+      "fork": true,
+      "archived": false
+     },
+     {
+      "name": "pydantic",
+      "url": "https://github.com/Satori-Analytics/pydantic",
+      "description": "Data validation using Python type hints",
+      "created_at": "2024-07-22T08:53:16Z",
+      "pushed_at": "2026-09-08T10:11:49Z",
+      "stars": 0,
+      "fork": true,
+      "archived": false
+     },
+     {
+      "name": "databricks-sql-python",
+      "url": "https://github.com/Satori-Analytics/databricks-sql-python",
+      "description": "Databricks SQL Connector for Python",
+      "created_at": "2025-12-08T15:30:21Z",
+      "pushed_at": "2026-09-08T10:11:32Z",
+      "stars": 0,
+      "fork": true,
+      "archived": false
+     },
+     {
+      "name": "codegraph",
+      "url": "https://github.com/Satori-Analytics/codegraph",
+      "description": "",
+      "created_at": "2026-03-01T02:18:55Z",
+      "pushed_at": "2026-09-08T10:09:16Z",
+      "stars": 0,
+      "fork": true,
+      "archived": false
+     },
+     {
+      "name": ".github",
+      "url": "https://github.com/Satori-Analytics/.github",
+      "description": "",
+      "created_at": "2024-12-12T10:36:34Z",
+      "pushed_at": "2026-06-15T16:37:13Z",
+      "stars": 0,
+      "fork": false,
+      "archived": false
+     },
+     {
+      "name": "serena",
+      "url": "https://github.com/Satori-Analytics/serena",
+      "description": "A powerful coding agent toolkit providing semantic retrieval and editing capabilities (MCP server & other integrations)",
+      "created_at": "2026-02-20T20:36:52Z",
+      "pushed_at": "2026-04-23T10:28:05Z",
+      "stars": 0,
+      "fork": false,
+      "archived": true
+     },
+     {
+      "name": "guild-pydantic-may-2024",
+      "url": "https://github.com/Satori-Analytics/guild-pydantic-may-2024",
+      "description": "Guild Presentation on Pydantic at May 1st 2024",
+      "created_at": "2024-05-01T11:23:05Z",
+      "pushed_at": "2025-10-15T09:36:47Z",
+      "stars": 0,
+      "fork": true,
+      "archived": true
+     },
+     {
+      "name": "fastapi-msal",
+      "url": "https://github.com/Satori-Analytics/fastapi-msal",
+      "description": "A FastAPI Plug-In to support authentication authorization using the Microsoft Authentication Library (MSAL)",
+      "created_at": "2024-12-18T18:02:24Z",
+      "pushed_at": "2025-10-07T08:31:28Z",
+      "stars": 0,
+      "fork": true,
+      "archived": false
+     },
+     {
+      "name": "Azure-Container-Apps-Hackathon",
+      "url": "https://github.com/Satori-Analytics/Azure-Container-Apps-Hackathon",
+      "description": "Azure Container Apps Hackathon",
+      "created_at": "2025-05-09T10:04:43Z",
+      "pushed_at": "2025-05-07T06:38:22Z",
+      "stars": 0,
+      "fork": true,
+      "archived": false
+     },
+     {
+      "name": "guild-demo-fastapi",
+      "url": "https://github.com/Satori-Analytics/guild-demo-fastapi",
+      "description": "",
+      "created_at": "2024-11-06T12:36:11Z",
+      "pushed_at": "2024-11-06T12:38:11Z",
+      "stars": 0,
+      "fork": false,
+      "archived": true
+     },
+     {
+      "name": "kee-shepherd",
+      "url": "https://github.com/Satori-Analytics/kee-shepherd",
+      "description": "A credentials hygiene tool. Keeps an eye on secrets, that are spread across your devboxes. Also includes UI for Azure Key Vault, GitHub Secrets and VsCode SecretStorage. Also hides secrets in your con",
+      "created_at": "2025-10-10T10:18:59Z",
+      "pushed_at": "2024-09-18T22:41:06Z",
+      "stars": 0,
+      "fork": true,
+      "archived": false
+     },
+     {
+      "name": "azure-ad-token-verify",
+      "url": "https://github.com/Satori-Analytics/azure-ad-token-verify",
+      "description": "A python utility library to verify an Azure Active Directory OAuth token",
+      "created_at": "2024-12-18T17:59:31Z",
+      "pushed_at": "2024-05-23T07:03:07Z",
+      "stars": 0,
+      "fork": true,
+      "archived": false
+     },
+     {
+      "name": "sitri",
+      "url": "https://github.com/Satori-Analytics/sitri",
+      "description": " Sitri - powerful settings & configs for python ",
+      "created_at": "2024-08-23T14:33:33Z",
+      "pushed_at": "2023-07-25T21:25:49Z",
+      "stars": 0,
+      "fork": true,
+      "archived": false
+     }
+    ]
+   },
+   "news": {
+    "terms": [
+     "Satori Analytics"
+    ],
+    "items": [],
+    "error": "en: HTTP 503; el: HTTP 503"
+   },
+   "jobs": {
+    "source": "workable",
+    "ref": "satori-analytics-1",
+    "postings": [
+     {
+      "id": "E482A158EF",
+      "title": "Account Director",
+      "url": "https://apply.workable.com/j/E482A158EF",
+      "published": "2026-10-06",
+      "location": "Athens, Greece"
+     },
+     {
+      "id": "E3247D1D0E",
+      "title": "AI Engineer",
+      "url": "https://apply.workable.com/j/E3247D1D0E",
+      "published": "2026-09-17",
+      "location": "Athens, Greece"
+     },
+     {
+      "id": "19FB30E42D",
+      "title": "AI Strategy Consultant Lead",
+      "url": "https://apply.workable.com/j/19FB30E42D",
+      "published": "2026-09-30",
+      "location": "Athens, Greece"
+     },
+     {
+      "id": "75798513FE",
+      "title": "Data Engineer",
+      "url": "https://apply.workable.com/j/75798513FE",
+      "published": "2026-11-12",
+      "location": "Athens, Greece"
+     },
+     {
+      "id": "622205B002",
+      "title": "Data Scientist",
+      "url": "https://apply.workable.com/j/622205B002",
+      "published": "2026-12-04",
+      "location": "Athens, Greece"
+     },
+     {
+      "id": "6677BE6340",
+      "title": "Junior AI Engineer",
+      "url": "https://apply.workable.com/j/6677BE6340",
+      "published": "2026-10-09",
+      "location": "Athens, Greece"
+     },
+     {
+      "id": "C395249E1F",
+      "title": "Senior AI Engineer",
+      "url": "https://apply.workable.com/j/C395249E1F",
+      "published": "2026-08-27",
+      "location": "Athens, Greece"
+     },
+     {
+      "id": "0C5F83CA61",
+      "title": "Senior Data Engineer",
+      "url": "https://apply.workable.com/j/0C5F83CA61",
+      "published": "2026-09-28",
+      "location": "Athens, Greece"
+     }
+    ]
+   },
+   "grants": {
+    "terms": [
+     "Satori Analytics"
+    ],
+    "items": []
+   }
+  },
+  "GRDT-015": {
+   "github": {
+    "org": "KeragonHQ",
+    "url": "https://github.com/KeragonHQ",
+    "since": "2026-11-30T17:53:03Z",
+    "repos": [
+     {
+      "name": "tap-stripe",
+      "url": "https://github.com/KeragonHQ/tap-stripe",
+      "description": "A meltano tap built using the meltano SDK.",
+      "created_at": "2024-05-31T09:34:10Z",
+      "pushed_at": "2024-10-16T13:43:50Z",
+      "stars": 0,
+      "fork": false,
+      "archived": false
+     },
+     {
+      "name": "tap-clerk",
+      "url": "https://github.com/KeragonHQ/tap-clerk",
+      "description": "Clerk meltano tap using the singer sdk.",
+      "created_at": "2024-04-30T07:55:41Z",
+      "pushed_at": "2024-06-17T22:41:22Z",
+      "stars": 2,
+      "fork": false,
+      "archived": false
+     }
+    ]
+   },
+   "news": {
+    "terms": [
+     "Keragon"
+    ],
+    "items": [],
+    "error": "en: HTTP 503; el: HTTP 503"
+   },
+   "jobs": {
+    "source": "ashby",
+    "ref": "Keragon",
+    "postings": []
+   },
+   "grants": {
+    "terms": [
+     "Keragon"
+    ],
+    "items": []
+   }
+  },
+  "GRDT-016": {
+   "github": {
+    "org": "TileDB-Inc",
+    "url": "https://github.com/TileDB-Inc",
+    "since": "2026-11-30T17:53:03Z",
+    "repos": [
+     {
+      "name": "tiledb-py-feedstock",
+      "url": "https://github.com/TileDB-Inc/tiledb-py-feedstock",
+      "description": "A conda-smithy repository for tiledb-py.",
+      "created_at": "2018-03-15T21:28:44Z",
+      "pushed_at": "2026-12-07T03:02:50Z",
+      "stars": 1,
+      "fork": true,
+      "archived": false
+     },
+     {
+      "name": "centralized-tiledb-nightlies",
+      "url": "https://github.com/TileDB-Inc/centralized-tiledb-nightlies",
+      "description": "Centralized nightly builds of TileDB stack",
+      "created_at": "2023-09-26T17:37:47Z",
+      "pushed_at": "2026-12-07T02:01:05Z",
+      "stars": 2,
+      "fork": false,
+      "archived": false
+     },
+     {
+      "name": "tiledb-feedstock",
+      "url": "https://github.com/TileDB-Inc/tiledb-feedstock",
+      "description": "A conda-smithy repository for tiledb.",
+      "created_at": "2018-03-02T02:16:38Z",
+      "pushed_at": "2026-12-07T01:10:58Z",
+      "stars": 1,
+      "fork": true,
+      "archived": false
+     },
+     {
+      "name": "tiledbsoma-feedstock",
+      "url": "https://github.com/TileDB-Inc/tiledbsoma-feedstock",
+      "description": "A conda-smithy repository for tiledbsoma.",
+      "created_at": "2022-09-28T13:13:17Z",
+      "pushed_at": "2026-12-04T01:43:14Z",
+      "stars": 3,
+      "fork": false,
+      "archived": false
+     },
+     {
+      "name": "tiledb-vcf-feedstock",
+      "url": "https://github.com/TileDB-Inc/tiledb-vcf-feedstock",
+      "description": "",
+      "created_at": "2020-04-20T17:12:44Z",
+      "pushed_at": "2026-12-02T20:39:38Z",
+      "stars": 4,
+      "fork": false,
+      "archived": false,
+      "window_commits": 6,
+      "window_commits_capped": false,
+      "window_commits_bot": 0,
+      "latest_commit": {
+       "url": "https://github.com/TileDB-Inc/tiledb-vcf-feedstock/commit/a10107f8bb117f60a38d6a8d6cbbc184a7c05828",
+       "message": "Merge pull request #160 from jdblischak/drop-old-py",
+       "date": "2026-12-02T20:39:38Z"
+      }
+     },
+     {
+      "name": "conda-forge-nightly-controller",
+      "url": "https://github.com/TileDB-Inc/conda-forge-nightly-controller",
+      "description": "Centralized nightly CI builds for TileDB conda feedstocks",
+      "created_at": "2022-11-03T13:13:05Z",
+      "pushed_at": "2026-12-01T00:40:01Z",
+      "stars": 2,
+      "fork": false,
+      "archived": false,
+      "window_commits": 1,
+      "window_commits_capped": false,
+      "window_commits_bot": 0,
+      "latest_commit": {
+       "url": "https://github.com/TileDB-Inc/conda-forge-nightly-controller/commit/72dae7aa6912ff31639e09c8304b6859ad7c0392",
+       "message": "Activity to enable GitHub Actions worfklows",
+       "date": "2026-12-01T00:40:00Z"
+      }
+     },
+     {
+      "name": "TileDB-VCF",
+      "url": "https://github.com/TileDB-Inc/TileDB-VCF",
+      "description": "Efficient variant-call data storage and retrieval library using the TileDB storage library.",
+      "created_at": "2019-09-04T17:15:47Z",
+      "pushed_at": "2026-11-24T22:17:44Z",
+      "stars": 109,
+      "fork": false,
+      "archived": false
+     },
+     {
+      "name": "TileDB-Py",
+      "url": "https://github.com/TileDB-Inc/TileDB-Py",
+      "description": "Python interface to the TileDB storage engine",
+      "created_at": "2017-05-19T23:06:53Z",
+      "pushed_at": "2026-11-16T14:12:46Z",
+      "stars": 200,
+      "fork": false,
+      "archived": false
+     },
+     {
+      "name": "TileDB-R",
+      "url": "https://github.com/TileDB-Inc/TileDB-R",
+      "description": "R interface to TileDB: The Modern Database",
+      "created_at": "2017-05-19T23:07:10Z",
+      "pushed_at": "2026-10-26T19:23:24Z",
+      "stars": 109,
+      "fork": false,
+      "archived": false
+     },
+     {
+      "name": "TileDB",
+      "url": "https://github.com/TileDB-Inc/TileDB",
+      "description": "The Universal Storage Engine",
+      "created_at": "2017-03-31T23:44:23Z",
+      "pushed_at": "2026-10-20T14:37:08Z",
+      "stars": 2095,
+      "fork": false,
+      "archived": false
+     },
+     {
+      "name": "tiledb-cloud-py-feedstock",
+      "url": "https://github.com/TileDB-Inc/tiledb-cloud-py-feedstock",
+      "description": "",
+      "created_at": "2024-04-05T13:37:40Z",
+      "pushed_at": "2026-09-24T13:00:07Z",
+      "stars": 0,
+      "fork": false,
+      "archived": false
+     },
+     {
+      "name": "TileDB-Go",
+      "url": "https://github.com/TileDB-Inc/TileDB-Go",
+      "description": "Go Interface to the TileDB storage manager",
+      "created_at": "2018-06-07T15:46:29Z",
+      "pushed_at": "2026-09-23T11:33:52Z",
+      "stars": 55,
+      "fork": false,
+      "archived": false
+     },
+     {
+      "name": "tiledb-vector-search-feedstock",
+      "url": "https://github.com/TileDB-Inc/tiledb-vector-search-feedstock",
+      "description": "",
+      "created_at": "2023-06-18T00:26:30Z",
+      "pushed_at": "2026-09-02T14:23:52Z",
+      "stars": 1,
+      "fork": false,
+      "archived": false
+     },
+     {
+      "name": "TileDB-CSharp",
+      "url": "https://github.com/TileDB-Inc/TileDB-CSharp",
+      "description": "C# API for TileDB Embedded",
+      "created_at": "2021-03-22T16:38:40Z",
+      "pushed_at": "2026-07-28T17:53:36Z",
+      "stars": 20,
+      "fork": false,
+      "archived": false
+     },
+     {
+      "name": "TileDB-Viz",
+      "url": "https://github.com/TileDB-Inc/TileDB-Viz",
+      "description": "A collection of packages to help create beautiful visualizations from TileDB arrays",
+      "created_at": "2022-08-19T08:17:22Z",
+      "pushed_at": "2026-05-21T13:08:52Z",
+      "stars": 13,
+      "fork": false,
+      "archived": false
+     },
+     {
+      "name": "TileDB-Java",
+      "url": "https://github.com/TileDB-Inc/TileDB-Java",
+      "description": "Java JNI interface to the TileDB Arrays storage and query engine",
+      "created_at": "2018-03-08T15:22:05Z",
+      "pushed_at": "2026-05-20T02:28:55Z",
+      "stars": 27,
+      "fork": false,
+      "archived": false
+     },
+     {
+      "name": "rwinlib-tiledb",
+      "url": "https://github.com/TileDB-Inc/rwinlib-tiledb",
+      "description": "",
+      "created_at": "2020-12-26T22:47:29Z",
+      "pushed_at": "2026-05-15T18:16:27Z",
+      "stars": 3,
+      "fork": false,
+      "archived": false
+     },
+     {
+      "name": "TileDB-Cloud-Py",
+      "url": "https://github.com/TileDB-Inc/TileDB-Cloud-Py",
+      "description": "Python interface to TileDB Cloud REST API",
+      "created_at": "2019-10-11T16:19:06Z",
+      "pushed_at": "2026-05-05T14:29:41Z",
+      "stars": 15,
+      "fork": false,
+      "archived": false
+     },
+     {
+      "name": "somacore-feedstock",
+      "url": "https://github.com/TileDB-Inc/somacore-feedstock",
+      "description": "",
+      "created_at": "2023-03-24T10:50:27Z",
+      "pushed_at": "2026-04-20T19:21:58Z",
+      "stars": 0,
+      "fork": false,
+      "archived": false
+     },
+     {
+      "name": "TileDB-Vector-Search",
+      "url": "https://github.com/TileDB-Inc/TileDB-Vector-Search",
+      "description": "Cloud-native vector similarity search and storage with efficient, serverless scale-out",
+      "created_at": "2023-04-13T16:37:50Z",
+      "pushed_at": "2026-03-31T19:02:32Z",
+      "stars": 69,
+      "fork": false,
+      "archived": false
+     },
+     {
+      "name": "TileDB-Cloud-JS",
+      "url": "https://github.com/TileDB-Inc/TileDB-Cloud-JS",
+      "description": "TileDB Cloud Javascript Client",
+      "created_at": "2020-02-11T16:57:33Z",
+      "pushed_at": "2026-03-26T09:40:01Z",
+      "stars": 10,
+      "fork": false,
+      "archived": false
+     },
+     {
+      "name": "tiledb-rs",
+      "url": "https://github.com/TileDB-Inc/tiledb-rs",
+      "description": "Rust Bindings for TileDB [early wip]",
+      "created_at": "2024-03-06T21:47:57Z",
+      "pushed_at": "2026-03-18T17:59:57Z",
+      "stars": 20,
+      "fork": false,
+      "archived": false
+     },
+     {
+      "name": "sarek",
+      "url": "https://github.com/TileDB-Inc/sarek",
+      "description": "Analysis pipeline to detect germline or somatic variants (pre-processing, variant calling and annotation) from WGS / targeted sequencing",
+      "created_at": "2024-09-10T21:22:39Z",
+      "pushed_at": "2026-03-18T16:00:44Z",
+      "stars": 1,
+      "fork": true,
+      "archived": false
+     },
+     {
+      "name": "TileDB-Cloud-JS-demo",
+      "url": "https://github.com/TileDB-Inc/TileDB-Cloud-JS-demo",
+      "description": "",
+      "created_at": "2021-09-16T11:19:03Z",
+      "pushed_at": "2026-03-09T09:55:59Z",
+      "stars": 3,
+      "fork": false,
+      "archived": false
+     },
+     {
+      "name": "tifffile-feedstock",
+      "url": "https://github.com/TileDB-Inc/tifffile-feedstock",
+      "description": "",
+      "created_at": "2026-02-24T19:52:18Z",
+      "pushed_at": "2026-03-05T19:54:23Z",
+      "stars": 1,
+      "fork": false,
+      "archived": false
+     },
+     {
+      "name": "scrnaseq",
+      "url": "https://github.com/TileDB-Inc/scrnaseq",
+      "description": "A single-cell RNAseq pipeline for 10X genomics data",
+      "created_at": "2024-09-18T17:22:44Z",
+      "pushed_at": "2026-03-02T14:23:14Z",
+      "stars": 0,
+      "fork": true,
+      "archived": false
+     },
+     {
+      "name": "imagecodecs-feedstock",
+      "url": "https://github.com/TileDB-Inc/imagecodecs-feedstock",
+      "description": "",
+      "created_at": "2026-02-24T19:51:58Z",
+      "pushed_at": "2026-02-26T19:13:23Z",
+      "stars": 1,
+      "fork": false,
+      "archived": false
+     },
+     {
+      "name": "libtiledb-sql-feedstock",
+      "url": "https://github.com/TileDB-Inc/libtiledb-sql-feedstock",
+      "description": "For TileDB version updates, use the `for-cloud` branch following these instructions: https://github.com/conda-forge/libtiledb-sql-feedstock/issues/191",
+      "created_at": "2019-11-13T14:25:07Z",
+      "pushed_at": "2026-01-28T18:50:53Z",
+      "stars": 1,
+      "fork": true,
+      "archived": false
+     },
+     {
+      "name": "TileDB-Client-Java",
+      "url": "https://github.com/TileDB-Inc/TileDB-Client-Java",
+      "description": "TileDB-Cloud-Java contains the Java client for the TileDB Cloud Service",
+      "created_at": "2022-05-19T12:24:38Z",
+      "pushed_at": "2026-01-17T16:58:08Z",
+      "stars": 3,
+      "fork": false,
+      "archived": false
+     },
+     {
+      "name": "TileDB-PyBabylonJS",
+      "url": "https://github.com/TileDB-Inc/TileDB-PyBabylonJS",
+      "description": "BabylonJS based viewer for three dimensional TileDB arrays",
+      "created_at": "2021-03-18T00:15:18Z",
+      "pushed_at": "2026-01-13T15:21:46Z",
+      "stars": 13,
+      "fork": false,
+      "archived": false
+     },
+     {
+      "name": "m2w64-htslib-feedstock",
+      "url": "https://github.com/TileDB-Inc/m2w64-htslib-feedstock",
+      "description": "",
+      "created_at": "2023-02-07T18:50:43Z",
+      "pushed_at": "2026-01-05T20:18:11Z",
+      "stars": 0,
+      "fork": false,
+      "archived": false
+     },
+     {
+      "name": "m2w64-htslib-build",
+      "url": "https://github.com/TileDB-Inc/m2w64-htslib-build",
+      "description": "",
+      "created_at": "2023-02-07T18:50:17Z",
+      "pushed_at": "2026-01-05T16:17:53Z",
+      "stars": 0,
+      "fork": false,
+      "archived": false
+     },
+     {
+      "name": "htslib-feedstock",
+      "url": "https://github.com/TileDB-Inc/htslib-feedstock",
+      "description": "",
+      "created_at": "2022-12-20T03:46:39Z",
+      "pushed_at": "2025-12-31T21:59:39Z",
+      "stars": 1,
+      "fork": false,
+      "archived": false
+     },
+     {
+      "name": "TileDB-BioImaging",
+      "url": "https://github.com/TileDB-Inc/TileDB-BioImaging",
+      "description": "Package providing bioimaging functionality using TileDB. Source of the tiledb-bioimg Python package.",
+      "created_at": "2022-07-21T15:25:20Z",
+      "pushed_at": "2025-12-17T14:08:59Z",
+      "stars": 19,
+      "fork": false,
+      "archived": false
+     },
+     {
+      "name": "TileDB-Cloud-R",
+      "url": "https://github.com/TileDB-Inc/TileDB-Cloud-R",
+      "description": "TileDB-Cloud-R contains the R client for the TileDB Cloud Service",
+      "created_at": "2020-08-07T13:26:06Z",
+      "pushed_at": "2025-12-04T22:12:42Z",
+      "stars": 1,
+      "fork": false,
+      "archived": false
+     },
+     {
+      "name": "TileDB-ML",
+      "url": "https://github.com/TileDB-Inc/TileDB-ML",
+      "description": "TileDB integrations for machine learning data and model i/o (PyTorch, TensorFlow, Scikit-Learn)",
+      "created_at": "2021-01-21T10:09:35Z",
+      "pushed_at": "2025-12-04T20:28:42Z",
+      "stars": 26,
+      "fork": false,
+      "archived": false
+     },
+     {
+      "name": "tiledb-inc.r-universe.dev",
+      "url": "https://github.com/TileDB-Inc/tiledb-inc.r-universe.dev",
+      "description": "TIleDB R Packages at r-universe",
+      "created_at": "2023-01-31T19:36:41Z",
+      "pushed_at": "2025-11-03T19:03:05Z",
+      "stars": 0,
+      "fork": false,
+      "archived": false
+     },
+     {
+      "name": "TileDB-MariaDB",
+      "url": "https://github.com/TileDB-Inc/TileDB-MariaDB",
+      "description": "MyTile is a MariaDB storage engine for accessing TileDB arrays",
+      "created_at": "2019-07-12T21:52:03Z",
+      "pushed_at": "2025-10-31T11:58:01Z",
+      "stars": 29,
+      "fork": false,
+      "archived": false
+     },
+     {
+      "name": "parallel.js",
+      "url": "https://github.com/TileDB-Inc/parallel.js",
+      "description": "Easy multi-core processing utilities for Node.",
+      "created_at": "2025-09-02T14:53:27Z",
+      "pushed_at": "2025-10-16T23:59:10Z",
+      "stars": 0,
+      "fork": true,
+      "archived": false
+     },
+     {
+      "name": "nf-core-demo",
+      "url": "https://github.com/TileDB-Inc/nf-core-demo",
+      "description": "(fork only, see upstream)",
+      "created_at": "2025-10-14T15:20:54Z",
+      "pushed_at": "2025-10-14T15:24:02Z",
+      "stars": 0,
+      "fork": true,
+      "archived": false
+     },
+     {
+      "name": "jupyter-iframe-commands",
+      "url": "https://github.com/TileDB-Inc/jupyter-iframe-commands",
+      "description": "",
+      "created_at": "2024-11-18T14:58:50Z",
+      "pushed_at": "2025-08-25T07:46:22Z",
+      "stars": 11,
+      "fork": false,
+      "archived": false
+     },
+     {
+      "name": "TileDB-Cloud-API-Spec",
+      "url": "https://github.com/TileDB-Inc/TileDB-Cloud-API-Spec",
+      "description": "TileDB Cloud REST OpenAPI Specification",
+      "created_at": "2018-06-07T15:09:39Z",
+      "pushed_at": "2025-08-04T14:28:44Z",
+      "stars": 1,
+      "fork": false,
+      "archived": false
+     },
+     {
+      "name": "arrayloader-benchmarks",
+      "url": "https://github.com/TileDB-Inc/arrayloader-benchmarks",
+      "description": "",
+      "created_at": "2025-06-05T17:21:36Z",
+      "pushed_at": "2025-06-12T16:18:32Z",
+      "stars": 0,
+      "fork": true,
+      "archived": false
+     },
+     {
+      "name": "TileDB-Cloud-JDBC",
+      "url": "https://github.com/TileDB-Inc/TileDB-Cloud-JDBC",
+      "description": "JDBC driver for TileDB-Coud ",
+      "created_at": "2022-10-18T14:25:57Z",
+      "pushed_at": "2025-06-10T14:31:41Z",
+      "stars": 4,
+      "fork": false,
+      "archived": false
+     },
+     {
+      "name": "cellxgene-census",
+      "url": "https://github.com/TileDB-Inc/cellxgene-census",
+      "description": "CZ CELLxGENE Discover Census",
+      "created_at": "2025-06-10T20:30:51Z",
+      "pushed_at": "2025-06-08T07:50:05Z",
+      "stars": 0,
+      "fork": true,
+      "archived": false
+     },
+     {
+      "name": "libtiledb-sql-py-feedstock",
+      "url": "https://github.com/TileDB-Inc/libtiledb-sql-py-feedstock",
+      "description": "A conda-smithy repository for libtiledb-sql-py.",
+      "created_at": "2021-05-25T18:55:01Z",
+      "pushed_at": "2025-06-02T18:38:31Z",
+      "stars": 0,
+      "fork": true,
+      "archived": false
+     },
+     {
+      "name": "tiledb-soma-ml-feedstock",
+      "url": "https://github.com/TileDB-Inc/tiledb-soma-ml-feedstock",
+      "description": "Conda feedstock for TileDB-SOMA-ML",
+      "created_at": "2024-12-04T19:59:07Z",
+      "pushed_at": "2025-05-27T21:12:58Z",
+      "stars": 2,
+      "fork": false,
+      "archived": false
+     },
+     {
+      "name": "TileDB-Cloud-Jupyter-Contents",
+      "url": "https://github.com/TileDB-Inc/TileDB-Cloud-Jupyter-Contents",
+      "description": "Jupyter notebook (lab) content manager based on TileDB Cloud",
+      "created_at": "2020-06-02T21:31:23Z",
+      "pushed_at": "2025-04-23T10:04:22Z",
+      "stars": 2,
+      "fork": false,
+      "archived": false
+     },
+     {
+      "name": "cellxgene-census-feedstock",
+      "url": "https://github.com/TileDB-Inc/cellxgene-census-feedstock",
+      "description": "",
+      "created_at": "2023-09-18T20:14:12Z",
+      "pushed_at": "2025-04-04T20:09:32Z",
+      "stars": 1,
+      "fork": false,
+      "archived": false
+     },
+     {
+      "name": "scverse-ml-workshop-2024",
+      "url": "https://github.com/TileDB-Inc/scverse-ml-workshop-2024",
+      "description": "Scripts/Notebooks for \"Training models on atlas-scale single-cell datasets\" at scverse Conference 2024",
+      "created_at": "2024-08-29T15:49:57Z",
+      "pushed_at": "2025-03-08T03:45:26Z",
+      "stars": 9,
+      "fork": false,
+      "archived": false
+     },
+     {
+      "name": "SOMA",
+      "url": "https://github.com/TileDB-Inc/SOMA",
+      "description": "A flexible and extensible API for annotated 2D matrix data stored in multiple underlying formats.",
+      "created_at": "2024-01-10T22:08:22Z",
+      "pushed_at": "2025-03-05T18:48:52Z",
+      "stars": 0,
+      "fork": true,
+      "archived": false
+     },
+     {
+      "name": "r-shinybg-feedstock",
+      "url": "https://github.com/TileDB-Inc/r-shinybg-feedstock",
+      "description": "Feedstock for conda package for TileDB-Jupyter-Shiny plugin",
+      "created_at": "2021-07-14T12:30:29Z",
+      "pushed_at": "2025-02-26T16:06:40Z",
+      "stars": 1,
+      "fork": false,
+      "archived": false
+     },
+     {
+      "name": "napari-tiledb-bioimg",
+      "url": "https://github.com/TileDB-Inc/napari-tiledb-bioimg",
+      "description": "TileDB BioImaging plugin for Napari",
+      "created_at": "2023-01-10T13:05:10Z",
+      "pushed_at": "2025-02-04T19:14:59Z",
+      "stars": 9,
+      "fork": false,
+      "archived": false
+     },
+     {
+      "name": "workshops",
+      "url": "https://github.com/TileDB-Inc/workshops",
+      "description": "Workshop Repo for TileDB",
+      "created_at": "2024-11-27T20:13:33Z",
+      "pushed_at": "2025-01-04T01:40:33Z",
+      "stars": 0,
+      "fork": false,
+      "archived": false
+     },
+     {
+      "name": "TileDB-Cloud-Jupyter-Prompt-Options",
+      "url": "https://github.com/TileDB-Inc/TileDB-Cloud-Jupyter-Prompt-Options",
+      "description": "Custom TileDB Jupyterlab notebook extension for to prompt the user for notebook creation options.",
+      "created_at": "2021-01-27T15:45:14Z",
+      "pushed_at": "2025-01-03T17:57:24Z",
+      "stars": 1,
+      "fork": false,
+      "archived": false
+     },
+     {
+      "name": "TileDB-Spark",
+      "url": "https://github.com/TileDB-Inc/TileDB-Spark",
+      "description": "Spark interface to the TileDB storage manager [please see README]",
+      "created_at": "2018-07-13T13:51:44Z",
+      "pushed_at": "2024-12-23T08:54:32Z",
+      "stars": 17,
+      "fork": false,
+      "archived": false
+     },
+     {
+      "name": "r-tiledb-feedstock",
+      "url": "https://github.com/TileDB-Inc/r-tiledb-feedstock",
+      "description": "A conda-smithy repository for r-tiledb.",
+      "created_at": "2020-05-04T17:37:41Z",
+      "pushed_at": "2024-12-16T17:45:08Z",
+      "stars": 1,
+      "fork": true,
+      "archived": false
+     },
+     {
+      "name": "BeginNGS_public_compendium",
+      "url": "https://github.com/TileDB-Inc/BeginNGS_public_compendium",
+      "description": "Reproducible research compedium to accompany \"Cost-neutral newborn population screening for 412 genetic diseases by genome sequencing with large diplotype models\"",
+      "created_at": "2024-04-19T14:45:27Z",
+      "pushed_at": "2024-12-05T15:52:29Z",
+      "stars": 0,
+      "fork": false,
+      "archived": false
+     },
+     {
+      "name": "pmc-llm",
+      "url": "https://github.com/TileDB-Inc/pmc-llm",
+      "description": "Example LLM DAG retrieving abstracts ",
+      "created_at": "2024-09-08T18:48:53Z",
+      "pushed_at": "2024-10-21T16:53:57Z",
+      "stars": 0,
+      "fork": false,
+      "archived": false
+     },
+     {
+      "name": "gdal",
+      "url": "https://github.com/TileDB-Inc/gdal",
+      "description": "GDAL is an open source X/MIT licensed translator library for raster and vector geospatial data formats.",
+      "created_at": "2019-02-08T00:34:32Z",
+      "pushed_at": "2024-09-20T17:58:54Z",
+      "stars": 0,
+      "fork": true,
+      "archived": false
+     },
+     {
+      "name": "TileDB-Unit-Test-Arrays",
+      "url": "https://github.com/TileDB-Inc/TileDB-Unit-Test-Arrays",
+      "description": "Arrays used for (backward compatibility) unit tests run in TileDB",
+      "created_at": "2018-10-18T22:25:04Z",
+      "pushed_at": "2024-09-16T10:41:23Z",
+      "stars": 1,
+      "fork": false,
+      "archived": false
+     },
+     {
+      "name": "archived-Dockerfiles",
+      "url": "https://github.com/TileDB-Inc/archived-Dockerfiles",
+      "description": "Docker files for TileDB",
+      "created_at": "2017-06-09T17:54:48Z",
+      "pushed_at": "2024-09-09T14:01:20Z",
+      "stars": 4,
+      "fork": false,
+      "archived": true
+     },
+     {
+      "name": "datafusion",
+      "url": "https://github.com/TileDB-Inc/datafusion",
+      "description": "Apache DataFusion SQL Query Engine",
+      "created_at": "2024-09-09T12:29:04Z",
+      "pushed_at": "2024-09-09T12:32:13Z",
+      "stars": 0,
+      "fork": true,
+      "archived": false
+     },
+     {
+      "name": "TileDB-Cloud-CSharp",
+      "url": "https://github.com/TileDB-Inc/TileDB-Cloud-CSharp",
+      "description": "This repository contains the CSharp client for the TileDB Cloud Service.",
+      "created_at": "2021-12-03T17:10:14Z",
+      "pushed_at": "2024-09-04T11:15:54Z",
+      "stars": 1,
+      "fork": false,
+      "archived": false
+     },
+     {
+      "name": "ann-benchmarks",
+      "url": "https://github.com/TileDB-Inc/ann-benchmarks",
+      "description": "Benchmarks of approximate nearest neighbor libraries in Python",
+      "created_at": "2023-07-17T14:05:59Z",
+      "pushed_at": "2024-08-14T16:24:08Z",
+      "stars": 0,
+      "fork": true,
+      "archived": false
+     },
+     {
+      "name": "MariaDB-Runbook",
+      "url": "https://github.com/TileDB-Inc/MariaDB-Runbook",
+      "description": "Repository for the MariaDB runback created by the TileDB team to guide users on operationalizing a cloud native MariaDB deployment. ",
+      "created_at": "2024-08-06T13:01:29Z",
+      "pushed_at": "2024-08-09T19:58:13Z",
+      "stars": 2,
+      "fork": false,
+      "archived": false
+     },
+     {
+      "name": "tiledb-self-hosted-udf-customization",
+      "url": "https://github.com/TileDB-Inc/tiledb-self-hosted-udf-customization",
+      "description": "This repo demonstrates TileDB Cloud Self-Hosted custom UDF images, and registration and usage of inter-dependent functions from a Python package within a TileDB Cloud UDF.",
+      "created_at": "2024-06-20T18:18:05Z",
+      "pushed_at": "2024-07-11T08:27:28Z",
+      "stars": 0,
+      "fork": false,
+      "archived": false
+     },
+     {
+      "name": "langchain",
+      "url": "https://github.com/TileDB-Inc/langchain",
+      "description": "⚡ Building applications with LLMs through composability ⚡",
+      "created_at": "2023-07-26T14:44:25Z",
+      "pushed_at": "2024-07-04T11:42:23Z",
+      "stars": 0,
+      "fork": true,
+      "archived": false
+     },
+     {
+      "name": "pysam-feedstock",
+      "url": "https://github.com/TileDB-Inc/pysam-feedstock",
+      "description": "",
+      "created_at": "2022-12-27T16:54:00Z",
+      "pushed_at": "2024-06-19T17:49:42Z",
+      "stars": 1,
+      "fork": false,
+      "archived": false
+     },
+     {
+      "name": "TileDB-CF-Py",
+      "url": "https://github.com/TileDB-Inc/TileDB-CF-Py",
+      "description": "TileDB interface with awareness of the CF metadata conventions",
+      "created_at": "2020-12-08T14:43:43Z",
+      "pushed_at": "2024-04-05T20:34:12Z",
+      "stars": 20,
+      "fork": false,
+      "archived": false
+     },
+     {
+      "name": "inline-python-pm",
+      "url": "https://github.com/TileDB-Inc/inline-python-pm",
+      "description": "Inline::Python - Write Perl subs and classes in Python.",
+      "created_at": "2024-04-02T02:26:21Z",
+      "pushed_at": "2024-04-04T01:36:46Z",
+      "stars": 1,
+      "fork": true,
+      "archived": false
+     },
+     {
+      "name": "TileDB-SQL-Py",
+      "url": "https://github.com/TileDB-Inc/TileDB-SQL-Py",
+      "description": "Python Embedded TileDB SQL Library",
+      "created_at": "2019-11-05T14:00:51Z",
+      "pushed_at": "2024-03-27T11:34:17Z",
+      "stars": 8,
+      "fork": true,
+      "archived": false
+     },
+     {
+      "name": "PDAL",
+      "url": "https://github.com/TileDB-Inc/PDAL",
+      "description": "PDAL is Point Data Abstraction Library. GDAL for point cloud data.",
+      "created_at": "2019-01-30T15:08:42Z",
+      "pushed_at": "2024-03-25T20:33:28Z",
+      "stars": 0,
+      "fork": true,
+      "archived": false
+     },
+     {
+      "name": "TileDB-Presto",
+      "url": "https://github.com/TileDB-Inc/TileDB-Presto",
+      "description": "TileDB Connector for PrestoDB",
+      "created_at": "2021-05-20T12:02:42Z",
+      "pushed_at": "2024-03-07T02:21:57Z",
+      "stars": 8,
+      "fork": false,
+      "archived": true
+     },
+     {
+      "name": "TileDB-Trino",
+      "url": "https://github.com/TileDB-Inc/TileDB-Trino",
+      "description": "TileDB Connector for TrinoDB",
+      "created_at": "2018-09-25T20:16:38Z",
+      "pushed_at": "2024-03-07T02:21:26Z",
+      "stars": 28,
+      "fork": false,
+      "archived": true
+     },
+     {
+      "name": "bcftools-feedstock",
+      "url": "https://github.com/TileDB-Inc/bcftools-feedstock",
+      "description": "",
+      "created_at": "2022-12-20T12:17:22Z",
+      "pushed_at": "2023-12-06T19:00:45Z",
+      "stars": 0,
+      "fork": false,
+      "archived": false
+     },
+     {
+      "name": "casbin",
+      "url": "https://github.com/TileDB-Inc/casbin",
+      "description": "An authorization library that supports access control models like ACL, RBAC, ABAC in Golang",
+      "created_at": "2022-03-03T16:35:52Z",
+      "pushed_at": "2023-11-28T15:12:48Z",
+      "stars": 0,
+      "fork": true,
+      "archived": false
+     },
+     {
+      "name": "gorm-playground",
+      "url": "https://github.com/TileDB-Inc/gorm-playground",
+      "description": "GORM playground for development purposes",
+      "created_at": "2023-11-21T19:46:01Z",
+      "pushed_at": "2023-11-21T19:55:45Z",
+      "stars": 0,
+      "fork": true,
+      "archived": false
+     },
+     {
+      "name": "gorm",
+      "url": "https://github.com/TileDB-Inc/gorm",
+      "description": "Development-only fork.",
+      "created_at": "2023-11-22T21:35:49Z",
+      "pushed_at": "2023-11-21T01:09:33Z",
+      "stars": 0,
+      "fork": true,
+      "archived": false
+     },
+     {
+      "name": "py-cppstring-starter",
+      "url": "https://github.com/TileDB-Inc/py-cppstring-starter",
+      "description": "",
+      "created_at": "2023-11-01T18:32:52Z",
+      "pushed_at": "2023-11-01T18:33:06Z",
+      "stars": 0,
+      "fork": false,
+      "archived": false
+     },
+     {
+      "name": "shinybg",
+      "url": "https://github.com/TileDB-Inc/shinybg",
+      "description": "Run and manage Shiny applications as background processes.",
+      "created_at": "2021-05-20T08:54:58Z",
+      "pushed_at": "2023-10-26T23:13:39Z",
+      "stars": 15,
+      "fork": false,
+      "archived": false
+     },
+     {
+      "name": "wkx",
+      "url": "https://github.com/TileDB-Inc/wkx",
+      "description": "A WKT/WKB/EWKT/EWKB/TWKB/GeoJSON parser and serializer.",
+      "created_at": "2023-10-05T14:27:41Z",
+      "pushed_at": "2023-10-06T13:26:37Z",
+      "stars": 0,
+      "fork": true,
+      "archived": false
+     },
+     {
+      "name": "TileDB-SOMA-Nightlies",
+      "url": "https://github.com/TileDB-Inc/TileDB-SOMA-Nightlies",
+      "description": "",
+      "created_at": "2023-09-22T18:06:12Z",
+      "pushed_at": "2023-09-22T14:24:52Z",
+      "stars": 1,
+      "fork": true,
+      "archived": false
+     },
+     {
+      "name": "aws-sdk-cpp-feedstock",
+      "url": "https://github.com/TileDB-Inc/aws-sdk-cpp-feedstock",
+      "description": "A conda-smithy repository for aws-sdk-cpp.",
+      "created_at": "2018-05-04T20:04:28Z",
+      "pushed_at": "2023-09-15T14:35:51Z",
+      "stars": 0,
+      "fork": true,
+      "archived": false
+     },
+     {
+      "name": "github-actions",
+      "url": "https://github.com/TileDB-Inc/github-actions",
+      "description": "",
+      "created_at": "2023-03-08T22:04:28Z",
+      "pushed_at": "2023-09-08T18:00:32Z",
+      "stars": 1,
+      "fork": false,
+      "archived": false
+     },
+     {
+      "name": "TileDB-Tableau-Connector",
+      "url": "https://github.com/TileDB-Inc/TileDB-Tableau-Connector",
+      "description": "Custom Tableau connector for the TileDB-Cloud JDBC driver",
+      "created_at": "2022-10-28T17:54:21Z",
+      "pushed_at": "2023-09-08T12:14:59Z",
+      "stars": 1,
+      "fork": false,
+      "archived": false
+     },
+     {
+      "name": "file-windows",
+      "url": "https://github.com/TileDB-Inc/file-windows",
+      "description": "File and Libmagic build with Visual Studio",
+      "created_at": "2021-11-11T12:04:26Z",
+      "pushed_at": "2023-08-28T09:06:11Z",
+      "stars": 0,
+      "fork": true,
+      "archived": true
+     },
+     {
+      "name": "tornado-dev",
+      "url": "https://github.com/TileDB-Inc/tornado-dev",
+      "description": "Development-only fork of the Tornado server framework.",
+      "created_at": "2023-08-23T15:55:30Z",
+      "pushed_at": "2023-08-23T16:08:59Z",
+      "stars": 0,
+      "fork": true,
+      "archived": false
+     },
+     {
+      "name": "big-ann-benchmarks",
+      "url": "https://github.com/TileDB-Inc/big-ann-benchmarks",
+      "description": "Framework for evaluating ANNS algorithms on billion scale datasets. -- This fork implements runners for: https://github.com/TileDB-Inc/TileDB-Vector-Search",
+      "created_at": "2023-06-18T15:28:54Z",
+      "pushed_at": "2023-08-02T18:49:06Z",
+      "stars": 0,
+      "fork": true,
+      "archived": false
+     },
+     {
+      "name": "tiledb-deps-mirror",
+      "url": "https://github.com/TileDB-Inc/tiledb-deps-mirror",
+      "description": "",
+      "created_at": "2022-07-14T12:28:42Z",
+      "pushed_at": "2023-07-28T19:56:26Z",
+      "stars": 0,
+      "fork": false,
+      "archived": false
+     },
+     {
+      "name": "TileDB-Jupyter-Plot-Widget",
+      "url": "https://github.com/TileDB-Inc/TileDB-Jupyter-Plot-Widget",
+      "description": "TileDB's jupyterlab visualization extension",
+      "created_at": "2020-04-16T21:25:05Z",
+      "pushed_at": "2023-07-28T09:41:51Z",
+      "stars": 0,
+      "fork": false,
+      "archived": false
+     },
+     {
+      "name": "bioimg-compression-demo",
+      "url": "https://github.com/TileDB-Inc/bioimg-compression-demo",
+      "description": "Demonstration and side-by-side comparison of histopathology image conversion from SVS to TileDB",
+      "created_at": "2023-04-27T15:14:02Z",
+      "pushed_at": "2023-04-27T16:56:40Z",
+      "stars": 1,
+      "fork": false,
+      "archived": false
+     },
+     {
+      "name": "TileDB-Cloud-PythonDB",
+      "url": "https://github.com/TileDB-Inc/TileDB-Cloud-PythonDB",
+      "description": "TileDB Connector for Python DB API 2.0 ",
+      "created_at": "2023-02-13T16:55:43Z",
+      "pushed_at": "2023-04-27T16:37:29Z",
+      "stars": 2,
+      "fork": false,
+      "archived": false
+     },
+     {
+      "name": "curl-feedstock",
+      "url": "https://github.com/TileDB-Inc/curl-feedstock",
+      "description": "A conda-smithy repository for curl.",
+      "created_at": "2022-08-22T03:08:53Z",
+      "pushed_at": "2023-03-17T15:19:28Z",
+      "stars": 0,
+      "fork": true,
+      "archived": false
+     },
+     {
+      "name": "homebrew-stable",
+      "url": "https://github.com/TileDB-Inc/homebrew-stable",
+      "description": "Homebrew tap for TileDB",
+      "created_at": "2017-10-27T17:56:18Z",
+      "pushed_at": "2023-03-16T15:59:59Z",
+      "stars": 2,
+      "fork": false,
+      "archived": true
+     },
+     {
+      "name": "staged-recipes",
+      "url": "https://github.com/TileDB-Inc/staged-recipes",
+      "description": "A place to submit conda recipes before they become fully fledged conda-forge feedstocks",
+      "created_at": "2018-03-22T00:18:32Z",
+      "pushed_at": "2023-02-20T14:57:09Z",
+      "stars": 0,
+      "fork": true,
+      "archived": false
+     },
+     {
+      "name": "htslib",
+      "url": "https://github.com/TileDB-Inc/htslib",
+      "description": "C library for high-throughput sequencing data formats",
+      "created_at": "2023-02-07T13:56:07Z",
+      "pushed_at": "2023-02-07T20:14:55Z",
+      "stars": 0,
+      "fork": true,
+      "archived": false
+     },
+     {
+      "name": "SnpEff",
+      "url": "https://github.com/TileDB-Inc/SnpEff",
+      "description": "",
+      "created_at": "2022-08-03T19:51:12Z",
+      "pushed_at": "2023-01-29T01:11:00Z",
+      "stars": 0,
+      "fork": true,
+      "archived": false
+     },
+     {
+      "name": "TileDB-Segy",
+      "url": "https://github.com/TileDB-Inc/TileDB-Segy",
+      "description": "Python library for fast access to seismic data using TileDB",
+      "created_at": "2020-12-07T09:13:09Z",
+      "pushed_at": "2022-12-23T12:26:25Z",
+      "stars": 1,
+      "fork": true,
+      "archived": true
+     },
+     {
+      "name": "jupyterhub",
+      "url": "https://github.com/TileDB-Inc/jupyterhub",
+      "description": "dev branch for jupyterhub",
+      "created_at": "2022-11-07T16:13:38Z",
+      "pushed_at": "2022-11-07T16:15:02Z",
+      "stars": 0,
+      "fork": true,
+      "archived": false
+     }
+    ]
+   },
+   "news": {
+    "terms": [
+     "TileDB",
+     "Tile.ai"
+    ],
+    "items": [],
+    "error": "en: HTTP 503; el: HTTP 503"
+   },
+   "jobs": null,
+   "grants": {
+    "terms": [
+     "TileDB",
+     "Tile.ai"
+    ],
+    "items": []
+   }
+  },
+  "GRDT-017": {
+   "github": null,
+   "news": {
+    "terms": [
+     "Proxy Foods"
+    ],
+    "items": [],
+    "error": "en: HTTP 503; el: HTTP 503"
+   },
+   "jobs": null,
+   "grants": {
+    "terms": [
+     "Proxy Foods"
+    ],
+    "items": []
+   }
+  },
+  "GRDT-018": {
+   "github": {
+    "org": "Intryc",
+    "url": "https://github.com/Intryc",
+    "since": "2026-11-30T17:53:03Z",
+    "repos": [
+     {
+      "name": "intryc-delivery-cli",
+      "url": "https://github.com/Intryc/intryc-delivery-cli",
+      "description": "Validate, upload and publish bulk ticket, call and attachment deliveries to Intryc over S3.",
+      "created_at": "2026-09-07T17:56:43Z",
+      "pushed_at": "2026-11-23T22:36:08Z",
+      "stars": 0,
+      "fork": false,
+      "archived": false
+     }
+    ]
+   },
+   "news": {
+    "terms": [
+     "Intryc"
+    ],
+    "items": [],
+    "error": "en: HTTP 503; el: HTTP 503"
+   },
+   "jobs": {
+    "source": "careers_page",
+    "ref": "https://www.ycombinator.com/companies/intryc/jobs",
+    "postings": [
+     {
+      "id": "https://www.ycombinator.com/companies/intryc/jobs/hJO8Wet-senior-fullstack-ai-software-engineer",
+      "title": "Senior Fullstack AI Software Engineer",
+      "url": "https://www.ycombinator.com/companies/intryc/jobs/hJO8Wet-senior-fullstack-ai-software-engineer",
+      "published": "",
+      "location": ""
+     },
+     {
+      "id": "https://www.ycombinator.com/companies/intryc/jobs/Lr6k3V0-fullstack-software-engineer",
+      "title": "Fullstack Software Engineer",
+      "url": "https://www.ycombinator.com/companies/intryc/jobs/Lr6k3V0-fullstack-software-engineer",
+      "published": "",
+      "location": ""
+     }
+    ]
+   },
+   "grants": {
+    "terms": [
+     "Intryc"
+    ],
+    "items": []
+   }
+  },
+  "GRDT-020": {
+   "github": {
+    "org": "axelera-ai-hub",
+    "url": "https://github.com/axelera-ai-hub",
+    "since": "2026-11-30T17:53:03Z",
+    "repos": [
+     {
+      "name": "wingman",
+      "url": "https://github.com/axelera-ai-hub/wingman",
+      "description": "Official Axelera Wingman releases. Agentic AI workflows for the Voyager SDK and Axelera hardware. Feedback is monitored inside Wingman desktop and Chat.",
+      "created_at": "2026-05-25T09:52:33Z",
+      "pushed_at": "2026-12-07T16:29:08Z",
+      "stars": 2,
+      "fork": false,
+      "archived": false,
+      "window_commits": 3,
+      "window_commits_capped": false,
+      "window_commits_bot": 0,
+      "latest_commit": {
+       "url": "https://github.com/axelera-ai-hub/wingman/commit/d93d76fe167b2a0ffb243294f7fa68363a73ce0e",
+       "message": "release(release): publish v1.8.9 release only repository",
+       "date": "2026-12-06T15:34:53Z"
+      }
+     },
+     {
+      "name": "axelera-aisbc-bsp",
+      "url": "https://github.com/axelera-ai-hub/axelera-aisbc-bsp",
+      "description": "Yocto BSP sources, layers, and build tools for Axelera AISBC boards.",
+      "created_at": "2026-01-22T12:52:50Z",
+      "pushed_at": "2026-12-07T16:22:07Z",
+      "stars": 4,
+      "fork": false,
+      "archived": false
+     },
+     {
+      "name": "axelerate-labs",
+      "url": "https://github.com/axelera-ai-hub/axelerate-labs",
+      "description": "[EXPERIMENTAL] Axelerate Labs offers ready-to-run models for Axelera AI hardware, built on top of the Voyager SDK. Each model is self-contained with its own documentation and requirements.",
+      "created_at": "2026-02-24T14:03:15Z",
+      "pushed_at": "2026-12-02T15:27:05Z",
+      "stars": 5,
+      "fork": false,
+      "archived": false,
+      "window_commits": 2,
+      "window_commits_capped": false,
+      "window_commits_bot": 0,
+      "latest_commit": {
+       "url": "https://github.com/axelera-ai-hub/axelerate-labs/commit/4a381d302908ff09f8e0b77cd449c1cbfa0d6d49",
+       "message": "Revise README",
+       "date": "2026-12-02T15:27:03Z"
+      }
+     },
+     {
+      "name": "aisbc.axelera-doc",
+      "url": "https://github.com/axelera-ai-hub/aisbc.axelera-doc",
+      "description": "Repo for AI SBC contractor axelera-doc gerrit repo mirror",
+      "created_at": "2024-09-10T07:24:33Z",
+      "pushed_at": "2026-11-30T16:01:25Z",
+      "stars": 0,
+      "fork": false,
+      "archived": false
+     },
+     {
+      "name": "ax-inference-server",
+      "url": "https://github.com/axelera-ai-hub/ax-inference-server",
+      "description": "[EXPERIMENTAL] AxInferenceServer is built on the Voyager® SDK for Axelera AI hardware. It combines high-performance inference pipelines and serving with efficient gRPC and OpenAI-compatible client API",
+      "created_at": "2026-11-19T15:46:39Z",
+      "pushed_at": "2026-11-25T16:42:59Z",
+      "stars": 4,
+      "fork": false,
+      "archived": false
+     },
+     {
+      "name": "voyager-sdk",
+      "url": "https://github.com/axelera-ai-hub/voyager-sdk",
+      "description": "To ensure developers can get the most out of our performance-leading hardware, we built the Voyager® SDK which facilitates the development of high-performance applications.",
+      "created_at": "2025-03-06T09:04:51Z",
+      "pushed_at": "2026-11-18T12:41:45Z",
+      "stars": 171,
+      "fork": false,
+      "archived": false
+     },
+     {
+      "name": "ax-ros2-ref",
+      "url": "https://github.com/axelera-ai-hub/ax-ros2-ref",
+      "description": "Experimental reference implementation of Metis-accelerated inference for ROS2",
+      "created_at": "2026-07-28T13:29:06Z",
+      "pushed_at": "2026-11-18T11:12:33Z",
+      "stars": 8,
+      "fork": false,
+      "archived": false
+     },
+     {
+      "name": "aisbc.linux-rockchip",
+      "url": "https://github.com/axelera-ai-hub/aisbc.linux-rockchip",
+      "description": "Repository for aisbc.linux-rockchip",
+      "created_at": "2024-11-26T07:17:57Z",
+      "pushed_at": "2026-11-10T17:51:55Z",
+      "stars": 0,
+      "fork": false,
+      "archived": false
+     },
+     {
+      "name": "meta-axelera",
+      "url": "https://github.com/axelera-ai-hub/meta-axelera",
+      "description": "Yocto BSP layer for Axelera AI accelerators",
+      "created_at": "2026-01-29T09:01:14Z",
+      "pushed_at": "2026-11-09T14:57:51Z",
+      "stars": 4,
+      "fork": false,
+      "archived": false
+     },
+     {
+      "name": "axelera-driver",
+      "url": "https://github.com/axelera-ai-hub/axelera-driver",
+      "description": "Axelera AIPU PCIe Linux Driver",
+      "created_at": "2026-01-12T11:54:17Z",
+      "pushed_at": "2026-10-20T06:09:20Z",
+      "stars": 11,
+      "fork": false,
+      "archived": false
+     },
+     {
+      "name": "aisbc.meta-rockchip",
+      "url": "https://github.com/axelera-ai-hub/aisbc.meta-rockchip",
+      "description": "Repository for aisbc.meta-rockchip",
+      "created_at": "2024-11-26T07:17:59Z",
+      "pushed_at": "2026-07-29T08:15:26Z",
+      "stars": 0,
+      "fork": false,
+      "archived": false
+     },
+     {
+      "name": "aisbc.optee-rockchip",
+      "url": "https://github.com/axelera-ai-hub/aisbc.optee-rockchip",
+      "description": "OP-TEE binaries and samples from Rockchip",
+      "created_at": "2026-06-02T14:16:20Z",
+      "pushed_at": "2026-06-04T11:35:01Z",
+      "stars": 0,
+      "fork": false,
+      "archived": false
+     },
+     {
+      "name": "aisbc.uboot-rockchip",
+      "url": "https://github.com/axelera-ai-hub/aisbc.uboot-rockchip",
+      "description": "Rockhip repository from Amarula",
+      "created_at": "2024-12-09T10:07:23Z",
+      "pushed_at": "2024-12-09T10:21:11Z",
+      "stars": 0,
+      "fork": false,
+      "archived": false
+     },
+     {
+      "name": "aisbc.rockchip-libmali",
+      "url": "https://github.com/axelera-ai-hub/aisbc.rockchip-libmali",
+      "description": "Repository for aisbc.rockchip-libmali",
+      "created_at": "2024-11-26T07:17:51Z",
+      "pushed_at": "2024-11-26T09:30:04Z",
+      "stars": 0,
+      "fork": false,
+      "archived": false
+     },
+     {
+      "name": "aisbc.rk-binary-native",
+      "url": "https://github.com/axelera-ai-hub/aisbc.rk-binary-native",
+      "description": "Repository for aisbc.rk-binary-native",
+      "created_at": "2024-11-26T07:17:53Z",
+      "pushed_at": "2024-11-26T09:24:27Z",
+      "stars": 0,
+      "fork": false,
+      "archived": false
+     },
+     {
+      "name": "aisbc.rockchip-mpp",
+      "url": "https://github.com/axelera-ai-hub/aisbc.rockchip-mpp",
+      "description": "Repository for aisbc.rockchip-mpp",
+      "created_at": "2024-11-26T07:17:55Z",
+      "pushed_at": "2024-11-26T09:24:07Z",
+      "stars": 0,
+      "fork": false,
+      "archived": false
+     },
+     {
+      "name": "aisbc.rockchip-librga",
+      "url": "https://github.com/axelera-ai-hub/aisbc.rockchip-librga",
+      "description": "Repository for aisbc.rockchip-librga",
+      "created_at": "2024-11-26T07:17:48Z",
+      "pushed_at": "2024-11-26T09:24:06Z",
+      "stars": 0,
+      "fork": false,
+      "archived": false
+     },
+     {
+      "name": "aisbc.gstreamer-rockchip",
+      "url": "https://github.com/axelera-ai-hub/aisbc.gstreamer-rockchip",
+      "description": "Repository for aisbc.gstreamer-rockchip",
+      "created_at": "2024-11-26T07:17:50Z",
+      "pushed_at": "2024-11-26T09:24:04Z",
+      "stars": 0,
+      "fork": false,
+      "archived": false
+     }
+    ]
+   },
+   "news": {
+    "terms": [
+     "Axelera AI"
+    ],
+    "items": [],
+    "error": "en: HTTP 503; el: HTTP 429"
+   },
+   "jobs": {
+    "source": "ashby",
+    "ref": "axelera",
+    "postings": [
+     {
+      "id": "eab3ca32-1b9e-4425-8162-1eeebd7a260b",
+      "title": "(Senior) Field Application Engineer - India",
+      "url": "https://jobs.ashbyhq.com/axelera/eab3ca32-1b9e-4425-8162-1eeebd7a260b",
+      "published": "2026-09-03",
+      "location": "India (remote)"
+     },
+     {
+      "id": "0122a0ab-3f54-4ade-a21f-4e30425e1aa2",
+      "title": "Director - Hardware Engineering, AI Infrastructure Systems",
+      "url": "https://jobs.ashbyhq.com/axelera/0122a0ab-3f54-4ade-a21f-4e30425e1aa2",
+      "published": "2026-05-18",
+      "location": "Hybrid/Remote - Europe (incl. UK)"
+     },
+     {
+      "id": "160b96ec-84ee-44df-a30b-c52099559217",
+      "title": "Vice President of Marketing (Global)",
+      "url": "https://jobs.ashbyhq.com/axelera/160b96ec-84ee-44df-a30b-c52099559217",
+      "published": "2026-11-17",
+      "location": "UK (remote)"
+     },
+     {
+      "id": "737807b3-651c-4361-b52f-74592e575a0b",
+      "title": "(Senior) Director of Sales - Enterprise AI",
+      "url": "https://jobs.ashbyhq.com/axelera/737807b3-651c-4361-b52f-74592e575a0b",
+      "published": "2026-09-15",
+      "location": "California (remote)"
+     },
+     {
+      "id": "cac5f1c7-2eb7-4bfe-b67f-dfc23dc59c16",
+      "title": "Hardware Lab Engineer - Internship",
+      "url": "https://jobs.ashbyhq.com/axelera/cac5f1c7-2eb7-4bfe-b67f-dfc23dc59c16",
+      "published": "2026-11-02",
+      "location": "Florence (on-site)"
+     },
+     {
+      "id": "4b57428e-d5a5-4fea-99bf-89bbe872a6d2",
+      "title": "Director - Sales Operations Americas",
+      "url": "https://jobs.ashbyhq.com/axelera/4b57428e-d5a5-4fea-99bf-89bbe872a6d2",
+      "published": "2026-10-28",
+      "location": "United States (remote)"
+     },
+     {
+      "id": "460f2f71-652a-4360-b034-ea290b4120aa",
+      "title": "APAC Marketing Manager/Director - Edge AI Semiconductors",
+      "url": "https://jobs.ashbyhq.com/axelera/460f2f71-652a-4360-b034-ea290b4120aa",
+      "published": "2026-10-30",
+      "location": "India (remote)"
+     },
+     {
+      "id": "277e7aed-8dc8-4135-af68-c0e309346d92",
+      "title": "Public Funding Finance Manager",
+      "url": "https://jobs.ashbyhq.com/axelera/277e7aed-8dc8-4135-af68-c0e309346d92",
+      "published": "2026-11-11",
+      "location": "Italy (remote)"
+     },
+     {
+      "id": "647fd904-6e48-4716-9c4a-fe7375760c06",
+      "title": "Internship - Finance (Dec/Jan start, 6 months)",
+      "url": "https://jobs.ashbyhq.com/axelera/647fd904-6e48-4716-9c4a-fe7375760c06",
+      "published": "2026-11-11",
+      "location": "Eindhoven (hybrid)"
+     },
+     {
+      "id": "eca20539-f18b-4314-9a86-728d47a4dbff",
+      "title": "Office & Community Specialist (8hrs p/w)",
+      "url": "https://jobs.ashbyhq.com/axelera/eca20539-f18b-4314-9a86-728d47a4dbff",
+      "published": "2026-11-12",
+      "location": "Bristol (on-site)"
+     },
+     {
+      "id": "a649edbb-8c8b-4da0-af32-4c65b6640f6f",
+      "title": "Logistics Lead - 3PL Management",
+      "url": "https://jobs.ashbyhq.com/axelera/a649edbb-8c8b-4da0-af32-4c65b6640f6f",
+      "published": "2026-11-27",
+      "location": "Eindhoven (hybrid)"
+     },
+     {
+      "id": "a749999e-4830-4a4f-ac55-e04f58679cf3",
+      "title": "Commercial Counsel — AI Hardware",
+      "url": "https://jobs.ashbyhq.com/axelera/a749999e-4830-4a4f-ac55-e04f58679cf3",
+      "published": "2026-11-23",
+      "location": "Amsterdam (hybrid)"
+     },
+     {
+      "id": "409cbf98-c5e4-4703-bfcd-a5f4e31e078f",
+      "title": "Sales Director – AI Infrastructure & Enterprise (Northern Europe)",
+      "url": "https://jobs.ashbyhq.com/axelera/409cbf98-c5e4-4703-bfcd-a5f4e31e078f",
+      "published": "2026-11-27",
+      "location": "Hybrid/Remote - Europe (incl. UK)"
+     },
+     {
+      "id": "bfe152b3-9086-4e39-b229-e04d0fadad7c",
+      "title": "Senior Electrical Engineer - AI Accelerator Boards",
+      "url": "https://jobs.ashbyhq.com/axelera/bfe152b3-9086-4e39-b229-e04d0fadad7c",
+      "published": "2026-11-27",
+      "location": "Florence (on-site)"
+     },
+     {
+      "id": "764ba33a-a735-466d-8a18-9b5d59a4e5c8",
+      "title": "Product Marketing Director - AI Infrastructure & Enterprise",
+      "url": "https://jobs.ashbyhq.com/axelera/764ba33a-a735-466d-8a18-9b5d59a4e5c8",
+      "published": "2026-12-01",
+      "location": "Hybrid/Remote - Europe (incl. UK)"
+     },
+     {
+      "id": "fbf534ab-87da-4ed2-8578-35bc8e9ef0ac",
+      "title": "Product Manager/Director - AI Inference Accelerators",
+      "url": "https://jobs.ashbyhq.com/axelera/fbf534ab-87da-4ed2-8578-35bc8e9ef0ac",
+      "published": "2026-12-01",
+      "location": "Hybrid/Remote - Europe (incl. UK)"
+     },
+     {
+      "id": "c95abee9-4fdc-4d07-8b63-8e379c634032",
+      "title": "Senior Test Engineer",
+      "url": "https://jobs.ashbyhq.com/axelera/c95abee9-4fdc-4d07-8b63-8e379c634032",
+      "published": "2026-12-04",
+      "location": "Bristol (on-site)"
+     },
+     {
+      "id": "0c5709e3-e4b9-4a25-a013-ada3e9a024ee",
+      "title": "Staff Qualification Engineer",
+      "url": "https://jobs.ashbyhq.com/axelera/0c5709e3-e4b9-4a25-a013-ada3e9a024ee",
+      "published": "2026-12-04",
+      "location": "Bristol (on-site)"
+     }
+    ]
+   },
+   "grants": {
+    "terms": [
+     "Axelera AI"
+    ],
+    "items": []
+   }
+  },
+  "GRDT-021": {
+   "github": {
+    "org": "Think-Silicon",
+    "url": "https://github.com/Think-Silicon",
+    "since": "2026-11-30T17:53:03Z",
+    "repos": [
+     {
+      "name": "lvgl",
+      "url": "https://github.com/Think-Silicon/lvgl",
+      "description": "Embedded graphics library to create beautiful UIs for any MCU, MPU and display type. ",
+      "created_at": "2024-05-16T13:01:45Z",
+      "pushed_at": "2025-04-24T08:25:08Z",
+      "stars": 4,
+      "fork": true,
+      "archived": false
+     },
+     {
+      "name": "DirectFB",
+      "url": "https://github.com/Think-Silicon/DirectFB",
+      "description": "Mirror of git://git.directfb.org/git/directfb/core/DirectFB.git",
+      "created_at": "2020-04-07T11:26:50Z",
+      "pushed_at": "2020-04-07T12:16:06Z",
+      "stars": 1,
+      "fork": true,
+      "archived": false
+     },
+     {
+      "name": "SPIRV-Cross",
+      "url": "https://github.com/Think-Silicon/SPIRV-Cross",
+      "description": "SPIRV-Cross is a practical tool and library for performing reflection on SPIR-V and disassembling SPIR-V back to high level languages.",
+      "created_at": "2016-05-19T10:53:28Z",
+      "pushed_at": "2016-08-04T07:51:28Z",
+      "stars": 1,
+      "fork": true,
+      "archived": false
+     }
+    ]
+   },
+   "news": {
+    "terms": [
+     "Think Silicon"
+    ],
+    "items": [],
+    "error": "en: HTTP 503; el: HTTP 503"
+   },
+   "jobs": null,
+   "grants": {
+    "terms": [
+     "Think Silicon"
+    ],
+    "items": []
+   }
+  },
+  "GRDT-022": {
+   "github": null,
+   "news": {
+    "terms": [
+     "SolidWatts"
+    ],
+    "items": [],
+    "error": "en: HTTP 503; el: HTTP 429"
+   },
+   "jobs": null,
+   "grants": {
+    "terms": [
+     "SolidWatts"
+    ],
+    "items": []
+   }
+  },
+  "GRDT-023": {
+   "github": {
+    "org": "WeatherXM",
+    "url": "https://github.com/WeatherXM",
+    "since": "2026-11-30T17:53:03Z",
+    "repos": [
+     {
+      "name": "wg1200-firmware",
+      "url": "https://github.com/WeatherXM/wg1200-firmware",
+      "description": "",
+      "created_at": "2026-09-25T11:59:04Z",
+      "pushed_at": "2026-12-07T01:24:19Z",
+      "stars": 1,
+      "fork": false,
+      "archived": false,
+      "window_commits": 19,
+      "window_commits_capped": false,
+      "window_commits_bot": 2,
+      "latest_commit": {
+       "url": "https://github.com/WeatherXM/wg1200-firmware/commit/8331d5ba5035d324205261bc8336cbca5e2a3d88",
+       "message": "docs(release): refresh v0.9.4 Web & QEMU LCD screenshots and README [skip ci]",
+       "date": "2026-12-07T01:24:17Z"
+      }
+     },
+     {
+      "name": "web-flasher",
+      "url": "https://github.com/WeatherXM/web-flasher",
+      "description": "Web-based firmware switcher for WeatherXM Stations (D1, D2, H2) to support Meshtastic/Meshcore/TTN/ChirpStack",
+      "created_at": "2026-09-23T13:01:32Z",
+      "pushed_at": "2026-12-07T01:16:32Z",
+      "stars": 2,
+      "fork": false,
+      "archived": false,
+      "window_commits": 6,
+      "window_commits_capped": false,
+      "window_commits_bot": 0,
+      "latest_commit": {
+       "url": "https://github.com/WeatherXM/web-flasher/commit/309f80e5f8407086a5f0686d93f8006d291c63cd",
+       "message": "feat(wg1200): replace v0.9.3 with signed v0.9.4 (68681d6) — boot deadlock fix (#7)",
+       "date": "2026-12-07T01:16:30Z"
+      }
+     },
+     {
+      "name": "muse-gadget-sdk",
+      "url": "https://github.com/WeatherXM/muse-gadget-sdk",
+      "description": "WG1200 weather station gateway as Muse gadget",
+      "created_at": "2026-10-28T17:46:59Z",
+      "pushed_at": "2026-12-01T09:33:33Z",
+      "stars": 0,
+      "fork": true,
+      "archived": false
+     },
+     {
+      "name": "wxm-android",
+      "url": "https://github.com/WeatherXM/wxm-android",
+      "description": "WeatherXM Android app",
+      "created_at": "2023-12-07T12:14:47Z",
+      "pushed_at": "2026-11-30T21:25:44Z",
+      "stars": 18,
+      "fork": false,
+      "archived": false
+     },
+     {
+      "name": "docs",
+      "url": "https://github.com/WeatherXM/docs",
+      "description": "WeatherXM Documentation site",
+      "created_at": "2022-02-15T12:39:20Z",
+      "pushed_at": "2026-11-25T15:19:30Z",
+      "stars": 7,
+      "fork": false,
+      "archived": false
+     },
+     {
+      "name": "weatherxm-fact-mcp",
+      "url": "https://github.com/WeatherXM/weatherxm-fact-mcp",
+      "description": "WeatherXM FACT (Forecast Accuracy Comparison Testbed) — Methodology, Verification Pipeline & Model Context Protocol (MCP) Server scoring 45 NWP & AI weather models against 8,927 physical ground statio",
+      "created_at": "2026-11-08T15:03:26Z",
+      "pushed_at": "2026-11-09T21:29:34Z",
+      "stars": 1,
+      "fork": false,
+      "archived": false
+     },
+     {
+      "name": "DeskOS-MeshCore",
+      "url": "https://github.com/WeatherXM/DeskOS-MeshCore",
+      "description": "Standalone touch-first MeshCore firmware for the WG1200, with messaging, contacts, node tools and offline maps.",
+      "created_at": "2026-09-27T14:53:07Z",
+      "pushed_at": "2026-10-30T20:33:45Z",
+      "stars": 1,
+      "fork": true,
+      "archived": false
+     },
+     {
+      "name": "Meshtastic-firmware",
+      "url": "https://github.com/WeatherXM/Meshtastic-firmware",
+      "description": "The official firmware for Meshtastic, an open-source, off-grid mesh communication system.",
+      "created_at": "2026-07-30T13:58:30Z",
+      "pushed_at": "2026-09-27T10:32:30Z",
+      "stars": 2,
+      "fork": true,
+      "archived": false
+     },
+     {
+      "name": "ws1300-firmware",
+      "url": "https://github.com/WeatherXM/ws1300-firmware",
+      "description": "",
+      "created_at": "2026-09-25T11:59:24Z",
+      "pushed_at": "2026-09-26T22:50:37Z",
+      "stars": 1,
+      "fork": false,
+      "archived": false
+     },
+     {
+      "name": "spv-ai-detect",
+      "url": "https://github.com/WeatherXM/spv-ai-detect",
+      "description": "AI-powered weather station sensor head detection (YOLOv8), TSP-optimized visual sequencing (CLIP + CIELAB), and hardware-accelerated match-cut video production with interactive browser curation & anno",
+      "created_at": "2026-09-06T15:15:43Z",
+      "pushed_at": "2026-09-21T09:42:37Z",
+      "stars": 0,
+      "fork": false,
+      "archived": false
+     },
+     {
+      "name": "solana-bridge",
+      "url": "https://github.com/WeatherXM/solana-bridge",
+      "description": "",
+      "created_at": "2024-06-11T13:02:41Z",
+      "pushed_at": "2026-08-25T11:18:36Z",
+      "stars": 0,
+      "fork": false,
+      "archived": false
+     },
+     {
+      "name": "openclaw-balena",
+      "url": "https://github.com/WeatherXM/openclaw-balena",
+      "description": "",
+      "created_at": "2026-02-02T14:46:47Z",
+      "pushed_at": "2026-06-28T19:35:11Z",
+      "stars": 3,
+      "fork": false,
+      "archived": false
+     },
+     {
+      "name": "cell-capacity",
+      "url": "https://github.com/WeatherXM/cell-capacity",
+      "description": "App to calculate weather station capacity of a cell.",
+      "created_at": "2023-07-21T11:21:17Z",
+      "pushed_at": "2026-06-10T12:58:12Z",
+      "stars": 3,
+      "fork": false,
+      "archived": false
+     },
+     {
+      "name": "wxm-ios",
+      "url": "https://github.com/WeatherXM/wxm-ios",
+      "description": "WeatherXM mobile app for iOS",
+      "created_at": "2024-01-16T13:51:30Z",
+      "pushed_at": "2026-03-06T16:27:13Z",
+      "stars": 8,
+      "fork": false,
+      "archived": false
+     },
+     {
+      "name": "weatherxm-pro-mcp",
+      "url": "https://github.com/WeatherXM/weatherxm-pro-mcp",
+      "description": "This MCP server exposes the WeatherXM PRO APIs as MCP tools, allowing clients to access weather station data, observations, and forecasts through the MCP protocol.",
+      "created_at": "2025-04-24T13:04:53Z",
+      "pushed_at": "2025-04-30T13:23:45Z",
+      "stars": 7,
+      "fork": false,
+      "archived": false
+     },
+     {
+      "name": "weather-bets",
+      "url": "https://github.com/WeatherXM/weather-bets",
+      "description": "This repository includes the Validators, Resolvers and computing required by Weather Bets",
+      "created_at": "2024-10-23T08:18:36Z",
+      "pushed_at": "2025-03-09T16:45:59Z",
+      "stars": 1,
+      "fork": false,
+      "archived": false
+     },
+     {
+      "name": "wxm-weather-icons",
+      "url": "https://github.com/WeatherXM/wxm-weather-icons",
+      "description": "WeatherXM weather icons. Based on: https://github.com/basmilius/weather-icons",
+      "created_at": "2022-09-12T12:53:13Z",
+      "pushed_at": "2024-10-11T13:49:35Z",
+      "stars": 0,
+      "fork": true,
+      "archived": false
+     },
+     {
+      "name": "-DEPRECATED-issue-tracker",
+      "url": "https://github.com/WeatherXM/-DEPRECATED-issue-tracker",
+      "description": "[DEPRECATED] The old Issue Tracker for WeatherXM beta testers.",
+      "created_at": "2022-02-23T11:39:43Z",
+      "pushed_at": "2024-07-30T08:43:43Z",
+      "stars": 16,
+      "fork": false,
+      "archived": false
+     },
+     {
+      "name": "backend-assignment",
+      "url": "https://github.com/WeatherXM/backend-assignment",
+      "description": "",
+      "created_at": "2024-07-08T20:06:54Z",
+      "pushed_at": "2024-07-10T16:23:25Z",
+      "stars": 0,
+      "fork": false,
+      "archived": false
+     },
+     {
+      "name": ".github",
+      "url": "https://github.com/WeatherXM/.github",
+      "description": "",
+      "created_at": "2024-03-08T20:11:00Z",
+      "pushed_at": "2024-03-08T20:11:19Z",
+      "stars": 0,
+      "fork": false,
+      "archived": false
+     },
+     {
+      "name": "LazyLoadingPager",
+      "url": "https://github.com/WeatherXM/LazyLoadingPager",
+      "description": "",
+      "created_at": "2024-02-13T14:29:36Z",
+      "pushed_at": "2024-02-15T15:26:56Z",
+      "stars": 7,
+      "fork": false,
+      "archived": false
+     },
+     {
+      "name": "wxm-data-fetch",
+      "url": "https://github.com/WeatherXM/wxm-data-fetch",
+      "description": "",
+      "created_at": "2023-11-14T06:43:10Z",
+      "pushed_at": "2023-11-17T15:19:41Z",
+      "stars": 0,
+      "fork": false,
+      "archived": false
+     },
+     {
+      "name": "smart-contracts-simulator",
+      "url": "https://github.com/WeatherXM/smart-contracts-simulator",
+      "description": "Smart contracts simulator is responsible about showcasing key features of WeatherXM smart contracts.",
+      "created_at": "2023-04-20T14:53:39Z",
+      "pushed_at": "2023-11-06T09:56:19Z",
+      "stars": 0,
+      "fork": false,
+      "archived": false
+     },
+     {
+      "name": "wxm_m5_flasher",
+      "url": "https://github.com/WeatherXM/wxm_m5_flasher",
+      "description": "Flashing utility for M5 Miner (WG1000)",
+      "created_at": "2023-08-24T12:30:08Z",
+      "pushed_at": "2023-10-08T21:00:13Z",
+      "stars": 1,
+      "fork": false,
+      "archived": false
+     },
+     {
+      "name": "kepler.gl",
+      "url": "https://github.com/WeatherXM/kepler.gl",
+      "description": "Kepler.gl is a powerful open source geospatial analysis tool for large-scale data sets.",
+      "created_at": "2023-03-24T11:01:54Z",
+      "pushed_at": "2023-03-22T02:52:46Z",
+      "stars": 0,
+      "fork": true,
+      "archived": false
+     },
+     {
+      "name": "merkle-tree",
+      "url": "https://github.com/WeatherXM/merkle-tree",
+      "description": "A JavaScript library to generate merkle trees and merkle proofs.",
+      "created_at": "2023-02-10T15:55:32Z",
+      "pushed_at": "2023-01-24T16:48:54Z",
+      "stars": 0,
+      "fork": true,
+      "archived": false
+     },
+     {
+      "name": "cod-demo",
+      "url": "https://github.com/WeatherXM/cod-demo",
+      "description": "Compute on Weather using Compute over Data!",
+      "created_at": "2022-10-31T14:09:28Z",
+      "pushed_at": "2022-11-02T13:59:26Z",
+      "stars": 0,
+      "fork": false,
+      "archived": false
+     }
+    ]
+   },
+   "news": {
+    "terms": [
+     "WeatherXM"
+    ],
+    "items": [],
+    "error": "en: HTTP 503; el: HTTP 503"
+   },
+   "jobs": {
+    "source": "careers_page",
+    "ref": "https://weatherxm.com/careers/",
+    "postings": []
+   },
+   "grants": {
+    "terms": [
+     "WeatherXM"
+    ],
+    "items": []
+   }
+  },
+  "GRDT-024": {
+   "github": null,
+   "news": {
+    "terms": [
+     "Intelligencia AI",
+     "Intelligencia.ai"
+    ],
+    "items": [],
+    "error": "en: HTTP 503; el: HTTP 429"
+   },
+   "jobs": {
+    "source": "careers_page",
+    "ref": "https://www.intelligencia.ai/careers/",
+    "postings": [
+     {
+      "id": "https://www.intelligencia.ai/career/business-development-director-life-sciences/",
+      "title": "Associate Director / Director, Business Development",
+      "url": "https://www.intelligencia.ai/career/business-development-director-life-sciences/",
+      "published": "",
+      "location": ""
+     },
+     {
+      "id": "https://www.intelligencia.ai/career/applied-ai-scientist/",
+      "title": "Applied AI Scientist",
+      "url": "https://www.intelligencia.ai/career/applied-ai-scientist/",
+      "published": "",
+      "location": ""
+     }
+    ]
+   },
+   "grants": {
+    "terms": [
+     "Intelligencia AI",
+     "Intelligencia.ai"
+    ],
+    "items": []
+   }
+  },
+  "GRDT-025": {
+   "github": {
+    "org": "ovidVR",
+    "url": "https://github.com/ovidVR",
+    "since": "2026-11-30T17:53:03Z",
+    "repos": [
+     {
+      "name": "NetgenMSHExporter",
+      "url": "https://github.com/ovidVR/NetgenMSHExporter",
+      "description": "",
+      "created_at": "2026-06-09T08:01:19Z",
+      "pushed_at": "2026-06-11T11:19:26Z",
+      "stars": 0,
+      "fork": false,
+      "archived": false
+     },
+     {
+      "name": "TexGaussian",
+      "url": "https://github.com/ovidVR/TexGaussian",
+      "description": "[CVPR 2025] TexGaussian: Generating High-quality PBR Material via Octree-based 3D Gaussian Splatting",
+      "created_at": "2025-07-04T12:22:47Z",
+      "pushed_at": "2026-01-20T19:41:55Z",
+      "stars": 0,
+      "fork": true,
+      "archived": false
+     },
+     {
+      "name": "Hunyuan3D-2GP",
+      "url": "https://github.com/ovidVR/Hunyuan3D-2GP",
+      "description": "Low GPU Memory (aka GPU Poor) Version of Hunyuan3D-2",
+      "created_at": "2025-07-18T11:34:43Z",
+      "pushed_at": "2026-01-20T10:21:39Z",
+      "stars": 1,
+      "fork": true,
+      "archived": false
+     }
+    ]
+   },
+   "news": {
+    "terms": [
+     "ORamaVR"
+    ],
+    "items": [],
+    "error": "en: HTTP 503; el: HTTP 429"
+   },
+   "jobs": {
+    "source": "careers_page",
+    "ref": "https://oramavr.com/careers",
+    "postings": []
+   },
+   "grants": {
+    "terms": [
+     "ORamaVR"
+    ],
+    "items": []
+   }
+  },
+  "GRDT-026": {
+   "github": null,
+   "news": {
+    "terms": [
+     "Anodyne Nanotech",
+     "Hero Patch"
+    ],
+    "items": [],
+    "error": "en: HTTP 503; el: HTTP 503"
+   },
+   "jobs": null,
+   "grants": {
+    "terms": [
+     "Anodyne Nanotech",
+     "Hero Patch"
+    ],
+    "items": []
+   }
+  },
+  "GRDT-027": {
+   "github": null,
+   "news": {
+    "terms": [
+     "Anacalypsis Therapeutics"
+    ],
+    "items": [],
+    "error": "en: HTTP 503; el: HTTP 503"
+   },
+   "jobs": {
+    "source": "careers_page",
+    "ref": "https://anacalypsistherapeutics.com/?page_id=1421",
+    "postings": []
+   },
+   "grants": {
+    "terms": [
+     "Anacalypsis Therapeutics"
+    ],
+    "items": []
+   }
+  },
+  "GRDT-029": {
+   "github": null,
+   "news": {
+    "terms": [
+     "Koios Care"
+    ],
+    "items": [],
+    "error": "en: HTTP 503; el: HTTP 429"
+   },
+   "jobs": null,
+   "grants": {
+    "terms": [
+     "Koios Care"
+    ],
+    "items": []
+   }
+  },
+  "GRDT-030": {
+   "github": null,
+   "news": {
+    "terms": [
+     "Delian Alliance",
+     "Delian Industries"
+    ],
+    "items": [],
+    "error": "en: HTTP 503; el: HTTP 503"
+   },
+   "jobs": {
+    "source": "ashby",
+    "ref": "delian",
+    "postings": [
+     {
+      "id": "89747b1f-662e-4f6b-8d0a-dbb936e8ef66",
+      "title": "Integration Engineer (UAV Platforms)",
+      "url": "https://jobs.ashbyhq.com/delian/89747b1f-662e-4f6b-8d0a-dbb936e8ef66",
+      "published": "2026-09-23",
+      "location": "Lviv"
+     },
+     {
+      "id": "2e79be38-7d4f-460c-828b-ec4fb1cd515d",
+      "title": "Engineering Program Manager",
+      "url": "https://jobs.ashbyhq.com/delian/2e79be38-7d4f-460c-828b-ec4fb1cd515d",
+      "published": "2026-09-25",
+      "location": "Athens"
+     }
+    ]
+   },
+   "grants": {
+    "terms": [
+     "Delian Alliance",
+     "Delian Industries"
+    ],
+    "items": []
+   }
+  },
+  "GRDT-031": {
+   "github": {
+    "org": "hackthebox",
+    "url": "https://github.com/hackthebox",
+    "since": "2026-11-30T17:53:03Z",
+    "repos": [
+     {
+      "name": "php-fpm_exporter",
+      "url": "https://github.com/hackthebox/php-fpm_exporter",
+      "description": "A Prometheus exporter for PHP-FPM.",
+      "created_at": "2024-12-03T17:25:24Z",
+      "pushed_at": "2026-12-07T16:14:56Z",
+      "stars": 7,
+      "fork": true,
+      "archived": false
+     },
+     {
+      "name": "laravel-iam-auth",
+      "url": "https://github.com/hackthebox/laravel-iam-auth",
+      "description": "AWS IAM authentication for Laravel: RDS database connections and SDK credential caching for PHP-FPM",
+      "created_at": "2026-03-06T01:14:22Z",
+      "pushed_at": "2026-12-04T21:24:59Z",
+      "stars": 5,
+      "fork": false,
+      "archived": false,
+      "window_commits": 3,
+      "window_commits_capped": false,
+      "window_commits_bot": 0,
+      "latest_commit": {
+       "url": "https://github.com/hackthebox/laravel-iam-auth/commit/0e61d6206469c26e612aafc3add88b4e6a9fed5e",
+       "message": "docs(changelog): add 3.1.0 compare link (#20)",
+       "date": "2026-12-04T21:24:56Z"
+      }
+     },
+     {
+      "name": "Hackster",
+      "url": "https://github.com/hackthebox/Hackster",
+      "description": "HTB official Discord bot",
+      "created_at": "2023-05-02T20:05:55Z",
+      "pushed_at": "2026-12-01T11:58:44Z",
+      "stars": 68,
+      "fork": false,
+      "archived": false,
+      "window_commits": 1,
+      "window_commits_capped": false,
+      "window_commits_bot": 0,
+      "latest_commit": {
+       "url": "https://github.com/hackthebox/Hackster/commit/707b6719fd2c6a22466cc2072e84b5caf54a1a99",
+       "message": "Update CODEOWNERS to include new contributors",
+       "date": "2026-12-01T11:58:43Z"
+      }
+     },
+     {
+      "name": "typesense-helm",
+      "url": "https://github.com/hackthebox/typesense-helm",
+      "description": "Helm chart for deploying Typesense on Kubernetes with HA clustering, Prometheus metrics, and Gateway API support. Not affiliated with the Typesense project.",
+      "created_at": "2026-03-19T12:55:38Z",
+      "pushed_at": "2026-11-25T22:12:19Z",
+      "stars": 3,
+      "fork": false,
+      "archived": false
+     },
+     {
+      "name": "terraform-provider-mailgun",
+      "url": "https://github.com/hackthebox/terraform-provider-mailgun",
+      "description": "Terraform provider for Mailgun, built on the Terraform Plugin Framework and the mailgun-go/v5 SDK.",
+      "created_at": "2025-03-17T12:09:58Z",
+      "pushed_at": "2026-11-25T15:31:04Z",
+      "stars": 4,
+      "fork": false,
+      "archived": false
+     },
+     {
+      "name": "cyber-apocalypse-ctf-2026",
+      "url": "https://github.com/hackthebox/cyber-apocalypse-ctf-2026",
+      "description": "Official writeups for Cyber Apocalypse CTF 2026: The Salt Crown",
+      "created_at": "2026-08-03T11:19:11Z",
+      "pushed_at": "2026-10-23T13:35:05Z",
+      "stars": 15,
+      "fork": false,
+      "archived": false
+     },
+     {
+      "name": "public-templates",
+      "url": "https://github.com/hackthebox/public-templates",
+      "description": "Templates for submissions",
+      "created_at": "2021-04-21T17:50:07Z",
+      "pushed_at": "2026-10-14T14:14:30Z",
+      "stars": 115,
+      "fork": false,
+      "archived": false
+     },
+     {
+      "name": "holmes-2026",
+      "url": "https://github.com/hackthebox/holmes-2026",
+      "description": "",
+      "created_at": "2026-09-14T12:50:39Z",
+      "pushed_at": "2026-09-27T10:21:16Z",
+      "stars": 0,
+      "fork": false,
+      "archived": false
+     },
+     {
+      "name": "loki",
+      "url": "https://github.com/hackthebox/loki",
+      "description": "Like Prometheus, but for logs.",
+      "created_at": "2025-07-04T19:08:42Z",
+      "pushed_at": "2026-08-19T04:11:30Z",
+      "stars": 0,
+      "fork": true,
+      "archived": false
+     },
+     {
+      "name": "openvpn-status",
+      "url": "https://github.com/hackthebox/openvpn-status",
+      "description": "Parse OpenVPN status logs in Python",
+      "created_at": "2021-03-02T11:19:04Z",
+      "pushed_at": "2026-05-23T10:24:26Z",
+      "stars": 7,
+      "fork": true,
+      "archived": true
+     },
+     {
+      "name": "university-ctf-2025",
+      "url": "https://github.com/hackthebox/university-ctf-2025",
+      "description": "Official writeups for University CTF 2025: Tinsel Trouble",
+      "created_at": "2026-01-20T18:03:27Z",
+      "pushed_at": "2026-01-27T12:18:57Z",
+      "stars": 3,
+      "fork": false,
+      "archived": true
+     },
+     {
+      "name": "advent-of-the-relics",
+      "url": "https://github.com/hackthebox/advent-of-the-relics",
+      "description": "",
+      "created_at": "2025-12-19T09:48:11Z",
+      "pushed_at": "2026-01-08T19:26:18Z",
+      "stars": 38,
+      "fork": false,
+      "archived": false
+     },
+     {
+      "name": "holmes-2025",
+      "url": "https://github.com/hackthebox/holmes-2025",
+      "description": "",
+      "created_at": "2025-09-26T18:13:00Z",
+      "pushed_at": "2025-11-28T11:12:19Z",
+      "stars": 21,
+      "fork": false,
+      "archived": true
+     },
+     {
+      "name": "stack-smash-2025",
+      "url": "https://github.com/hackthebox/stack-smash-2025",
+      "description": "Public write-ups for Hack The Box StackSmash CTF 2025",
+      "created_at": "2025-07-30T18:39:35Z",
+      "pushed_at": "2025-07-31T11:29:16Z",
+      "stars": 5,
+      "fork": false,
+      "archived": true
+     },
+     {
+      "name": "bug-bounty-ctf",
+      "url": "https://github.com/hackthebox/bug-bounty-ctf",
+      "description": "Writeups for Hack The Box Bug Bounty CTF 2025",
+      "created_at": "2025-07-01T13:45:47Z",
+      "pushed_at": "2025-07-02T13:10:13Z",
+      "stars": 5,
+      "fork": false,
+      "archived": true
+     },
+     {
+      "name": "business-ctf-2025",
+      "url": "https://github.com/hackthebox/business-ctf-2025",
+      "description": "Official Writeups for HackTheBox Business CTF 2025: Operation Blackout",
+      "created_at": "2025-05-26T18:41:52Z",
+      "pushed_at": "2025-06-05T10:25:23Z",
+      "stars": 72,
+      "fork": false,
+      "archived": true
+     },
+     {
+      "name": "laravel-segment",
+      "url": "https://github.com/hackthebox/laravel-segment",
+      "description": "Laravel Segment is an opinionated, approach to integrating Segment into your Laravel application.",
+      "created_at": "2025-05-08T10:51:21Z",
+      "pushed_at": "2025-05-08T10:52:22Z",
+      "stars": 0,
+      "fork": true,
+      "archived": false
+     },
+     {
+      "name": "cyber-apocalypse-2025",
+      "url": "https://github.com/hackthebox/cyber-apocalypse-2025",
+      "description": "Official writeups for Cyber Apocalypse CTF 2025: Tales from Eldoria",
+      "created_at": "2025-03-26T12:47:36Z",
+      "pushed_at": "2025-04-01T15:34:08Z",
+      "stars": 209,
+      "fork": false,
+      "archived": true
+     },
+     {
+      "name": "university-ctf-2024",
+      "url": "https://github.com/hackthebox/university-ctf-2024",
+      "description": "Official writeups for Hack The Box University CTF 2024",
+      "created_at": "2024-12-16T12:04:29Z",
+      "pushed_at": "2025-02-13T09:22:26Z",
+      "stars": 27,
+      "fork": false,
+      "archived": true
+     },
+     {
+      "name": "hhv-ctf-2024",
+      "url": "https://github.com/hackthebox/hhv-ctf-2024",
+      "description": "Official writeups for Defcon Hardware Hacking Village CTF 2024",
+      "created_at": "2024-10-24T18:07:05Z",
+      "pushed_at": "2024-12-04T17:12:54Z",
+      "stars": 7,
+      "fork": false,
+      "archived": true
+     },
+     {
+      "name": "hacktheboo-2024",
+      "url": "https://github.com/hackthebox/hacktheboo-2024",
+      "description": "Official writeups for Hack The Boo CTF 2024",
+      "created_at": "2024-10-22T14:19:27Z",
+      "pushed_at": "2024-12-04T17:12:51Z",
+      "stars": 56,
+      "fork": false,
+      "archived": true
+     },
+     {
+      "name": "business-ctf-2024",
+      "url": "https://github.com/hackthebox/business-ctf-2024",
+      "description": "Official writeups for Business CTF 2024: The Vault Of Hope",
+      "created_at": "2024-05-22T12:26:50Z",
+      "pushed_at": "2024-12-04T17:12:50Z",
+      "stars": 162,
+      "fork": false,
+      "archived": true
+     },
+     {
+      "name": "cyber-apocalypse-2024",
+      "url": "https://github.com/hackthebox/cyber-apocalypse-2024",
+      "description": "Official writeups for Cyber Apocalypse CTF 2024: Hacker Royale",
+      "created_at": "2024-03-14T13:15:33Z",
+      "pushed_at": "2024-12-04T17:12:36Z",
+      "stars": 221,
+      "fork": false,
+      "archived": true
+     },
+     {
+      "name": "uni-ctf-2023",
+      "url": "https://github.com/hackthebox/uni-ctf-2023",
+      "description": "Official writeups for University CTF 2023: Brains & Bytes",
+      "created_at": "2023-12-10T21:08:28Z",
+      "pushed_at": "2024-12-04T17:12:23Z",
+      "stars": 104,
+      "fork": false,
+      "archived": true
+     },
+     {
+      "name": "htboo-ctf-2023",
+      "url": "https://github.com/hackthebox/htboo-ctf-2023",
+      "description": "Official writeups for Hack The Boo CTF 2023",
+      "created_at": "2023-10-22T15:15:00Z",
+      "pushed_at": "2024-12-04T17:12:14Z",
+      "stars": 46,
+      "fork": false,
+      "archived": true
+     },
+     {
+      "name": "Troubleshooting",
+      "url": "https://github.com/hackthebox/Troubleshooting",
+      "description": "This script is to troubleshoot network connectivity and VPN connections on a user's VM.",
+      "created_at": "2024-08-05T15:23:59Z",
+      "pushed_at": "2024-08-23T13:21:20Z",
+      "stars": 6,
+      "fork": false,
+      "archived": false
+     },
+     {
+      "name": "campaigns",
+      "url": "https://github.com/hackthebox/campaigns",
+      "description": "",
+      "created_at": "2024-05-24T11:41:39Z",
+      "pushed_at": "2024-05-24T11:45:39Z",
+      "stars": 1,
+      "fork": false,
+      "archived": false
+     },
+     {
+      "name": "PMKID",
+      "url": "https://github.com/hackthebox/PMKID",
+      "description": "A module for the WiFi Pineapple to facilitate the PMKID attack.",
+      "created_at": "2018-09-06T18:04:50Z",
+      "pushed_at": "2022-04-18T20:41:09Z",
+      "stars": 56,
+      "fork": false,
+      "archived": true
+     }
+    ]
+   },
+   "news": {
+    "terms": [
+     "Hack The Box"
+    ],
+    "items": [],
+    "error": "en: HTTP 503; el: HTTP 503"
+   },
+   "jobs": {
+    "source": "workable",
+    "ref": "hack-the-box-ltd",
+    "postings": [
+     {
+      "id": "E30AB6D0C1",
+      "title": "APAC Renewals, Senior Specialist",
+      "url": "https://apply.workable.com/j/E30AB6D0C1",
+      "published": "2026-11-13",
+      "location": "Philippines"
+     },
+     {
+      "id": "88C197ADA7",
+      "title": "Customer Success Manager",
+      "url": "https://apply.workable.com/j/88C197ADA7",
+      "published": "2026-10-23",
+      "location": "United States"
+     },
+     {
+      "id": "B3348D3D04",
+      "title": "Customer Success, Senior Manager",
+      "url": "https://apply.workable.com/j/B3348D3D04",
+      "published": "2026-11-13",
+      "location": "United States"
+     },
+     {
+      "id": "542B039B4E",
+      "title": "Data Engineering Manager",
+      "url": "https://apply.workable.com/j/542B039B4E",
+      "published": "2026-11-23",
+      "location": "Greece; Poland; Germany; United Kingdom"
+     },
+     {
+      "id": "7A449BDBFB",
+      "title": "Defensive Content Engineer",
+      "url": "https://apply.workable.com/j/7A449BDBFB",
+      "published": "2026-11-17",
+      "location": "Greece; United Kingdom"
+     },
+     {
+      "id": "FBD643CA7D",
+      "title": "Federal Renewals, Senior Specialist",
+      "url": "https://apply.workable.com/j/FBD643CA7D",
+      "published": "2026-11-13",
+      "location": "United States"
+     },
+     {
+      "id": "F3D2F44CB4",
+      "title": "Join Hack The Box (Global)",
+      "url": "https://apply.workable.com/j/F3D2F44CB4",
+      "published": "2021-07-20",
+      "location": "London, United Kingdom"
+     },
+     {
+      "id": "FD8D2293E7",
+      "title": "Senior Business Development Representative (DACH)",
+      "url": "https://apply.workable.com/j/FD8D2293E7",
+      "published": "2026-12-07",
+      "location": "London, United Kingdom; United Kingdom"
+     },
+     {
+      "id": "42F31D8F08",
+      "title": "Senior Content Engineer",
+      "url": "https://apply.workable.com/j/42F31D8F08",
+      "published": "2026-09-03",
+      "location": "United Kingdom; Greece"
+     },
+     {
+      "id": "03B2235D64",
+      "title": "Senior Content Engineer, Labs",
+      "url": "https://apply.workable.com/j/03B2235D64",
+      "published": "2026-10-27",
+      "location": "Palaio Faliro, Greece"
+     },
+     {
+      "id": "98998E0FAB",
+      "title": "Senior Data Engineer",
+      "url": "https://apply.workable.com/j/98998E0FAB",
+      "published": "2026-05-07",
+      "location": "Palaio Faliro, Greece; Warsaw, Poland; Berlin, Germany; London, United Kingdom"
+     },
+     {
+      "id": "8F60385E9A",
+      "title": "Senior Elixir Engineer",
+      "url": "https://apply.workable.com/j/8F60385E9A",
+      "published": "2026-11-24",
+      "location": "Greece; Germany; Romania; Poland; Sweden"
+     },
+     {
+      "id": "294EABF367",
+      "title": "Senior Enterprise Account Executive",
+      "url": "https://apply.workable.com/j/294EABF367",
+      "published": "2026-11-05",
+      "location": "New York, United States"
+     },
+     {
+      "id": "A9D7D96D26",
+      "title": "Senior Talent Acquisition Specialist",
+      "url": "https://apply.workable.com/j/A9D7D96D26",
+      "published": "2026-11-09",
+      "location": "United States"
+     },
+     {
+      "id": "55C0F42D59",
+      "title": "Site Reliability Engineer",
+      "url": "https://apply.workable.com/j/55C0F42D59",
+      "published": "2026-06-15",
+      "location": "Palaio Faliro, Greece"
+     },
+     {
+      "id": "7D92B8D68E",
+      "title": "Solutions Engineer",
+      "url": "https://apply.workable.com/j/7D92B8D68E",
+      "published": "2026-10-01",
+      "location": "United Kingdom; Greece"
+     },
+     {
+      "id": "D85A121E7A",
+      "title": "Tech Customer Support",
+      "url": "https://apply.workable.com/j/D85A121E7A",
+      "published": "2026-07-16",
+      "location": "Malaysia; Philippines"
+     }
+    ]
+   },
+   "grants": {
+    "terms": [
+     "Hack The Box"
+    ],
+    "items": []
+   }
+  },
+  "GRDT-032": {
+   "github": null,
+   "news": {
+    "terms": [
+     "Sotiria Technology"
+    ],
+    "items": [],
+    "error": "en: HTTP 503; el: HTTP 503"
+   },
+   "jobs": null,
+   "grants": {
+    "terms": [
+     "Sotiria Technology"
+    ],
+    "items": []
+   }
+  },
+  "GRDT-033": {
+   "github": null,
+   "news": {
+    "terms": [
+     "Prisma Electronics"
+    ],
+    "items": [],
+    "error": "en: HTTP 503; el: HTTP 503"
+   },
+   "jobs": {
+    "source": "careers_page",
+    "ref": "https://prismael.com/index.php/en/profil-en/careers",
+    "postings": []
+   },
+   "grants": {
+    "terms": [
+     "Prisma Electronics"
+    ],
+    "items": []
+   }
+  },
+  "GRDT-034": {
+   "github": {
+    "org": "opencosmos",
+    "url": "https://github.com/opencosmos",
+    "since": "2026-11-30T17:53:03Z",
+    "repos": [
+     {
+      "name": "stac-extensions",
+      "url": "https://github.com/opencosmos/stac-extensions",
+      "description": "",
+      "created_at": "2026-07-07T10:36:03Z",
+      "pushed_at": "2026-11-10T09:31:48Z",
+      "stars": 0,
+      "fork": false,
+      "archived": false
+     },
+     {
+      "name": "datacosmos-sdk",
+      "url": "https://github.com/opencosmos/datacosmos-sdk",
+      "description": "Python SDK for interacting with and developing applications for DataCosmos",
+      "created_at": "2022-12-12T09:21:57Z",
+      "pushed_at": "2026-08-07T19:56:02Z",
+      "stars": 4,
+      "fork": false,
+      "archived": false
+     },
+     {
+      "name": "NayaOne-Hackaton",
+      "url": "https://github.com/opencosmos/NayaOne-Hackaton",
+      "description": "Tutorial material for the 2024 NayaOne Hackaton",
+      "created_at": "2024-09-23T11:01:09Z",
+      "pushed_at": "2024-09-25T13:48:09Z",
+      "stars": 0,
+      "fork": false,
+      "archived": false
+     },
+     {
+      "name": "qbcan-resources",
+      "url": "https://github.com/opencosmos/qbcan-resources",
+      "description": "",
+      "created_at": "2018-09-23T21:20:46Z",
+      "pushed_at": "2018-09-23T21:31:28Z",
+      "stars": 1,
+      "fork": false,
+      "archived": false
+     },
+     {
+      "name": "qbkit-demos",
+      "url": "https://github.com/opencosmos/qbkit-demos",
+      "description": "New qbkit demos [incomplete]",
+      "created_at": "2018-04-29T20:10:13Z",
+      "pushed_at": "2018-06-11T09:34:45Z",
+      "stars": 0,
+      "fork": false,
+      "archived": false
+     },
+     {
+      "name": "qb01-beacon-decoder",
+      "url": "https://github.com/opencosmos/qb01-beacon-decoder",
+      "description": "Beacon decoder for qb01 and automated log of all beacons received by control software (note: source \"opencosmos\" includes beacons received via several university ground stations)",
+      "created_at": "2017-05-18T16:07:10Z",
+      "pushed_at": "2018-04-18T07:09:22Z",
+      "stars": 3,
+      "fork": false,
+      "archived": false
+     },
+     {
+      "name": "qbkit-pi-cam-source",
+      "url": "https://github.com/opencosmos/qbkit-pi-cam-source",
+      "description": "[DEPRECATED, DO NOT USE] Source code for the qbkit Pi camera demo (qbkit software and payload/π software)",
+      "created_at": "2017-08-06T23:00:59Z",
+      "pushed_at": "2017-11-30T16:00:16Z",
+      "stars": 1,
+      "fork": false,
+      "archived": false
+     },
+     {
+      "name": "qbkit-pi-cam-test",
+      "url": "https://github.com/opencosmos/qbkit-pi-cam-test",
+      "description": "[DEPRECATED, DO NOT USE] qbkit demonstration, using Raspberry Pi with Pi camera as the payload.",
+      "created_at": "2017-08-06T22:26:28Z",
+      "pushed_at": "2017-11-30T16:00:01Z",
+      "stars": 2,
+      "fork": false,
+      "archived": false
+     },
+     {
+      "name": "ocpgescape",
+      "url": "https://github.com/opencosmos/ocpgescape",
+      "description": "sprintf-style postgres query escaping and helper functions",
+      "created_at": "2017-05-05T14:17:20Z",
+      "pushed_at": "2017-07-20T15:07:13Z",
+      "stars": 0,
+      "fork": true,
+      "archived": false
+     },
+     {
+      "name": "gpredict-regrpc-relay_bridge",
+      "url": "https://github.com/opencosmos/gpredict-regrpc-relay_bridge",
+      "description": "",
+      "created_at": "2017-03-10T13:19:54Z",
+      "pushed_at": "2017-06-16T16:10:57Z",
+      "stars": 0,
+      "fork": true,
+      "archived": false
+     },
+     {
+      "name": "qbcan-source",
+      "url": "https://github.com/opencosmos/qbcan-source",
+      "description": "Source code of Open Cosmos' qbcan CanSat kit",
+      "created_at": "2017-02-25T10:04:02Z",
+      "pushed_at": "2017-05-03T12:32:51Z",
+      "stars": 2,
+      "fork": false,
+      "archived": false
+     },
+     {
+      "name": "tcpcat",
+      "url": "https://github.com/opencosmos/tcpcat",
+      "description": "There are too many netcats out there and they don't do what I want, so I created tcpcat",
+      "created_at": "2017-03-14T17:48:37Z",
+      "pushed_at": "2017-03-14T17:48:07Z",
+      "stars": 0,
+      "fork": true,
+      "archived": false
+     },
+     {
+      "name": "resolve",
+      "url": "https://github.com/opencosmos/resolve",
+      "description": "C: IPv4/IPv6 hostname/address/service/port resolver",
+      "created_at": "2017-03-01T00:35:20Z",
+      "pushed_at": "2017-03-01T00:35:09Z",
+      "stars": 0,
+      "fork": true,
+      "archived": false
+     },
+     {
+      "name": "qbcan-releaser",
+      "url": "https://github.com/opencosmos/qbcan-releaser",
+      "description": "Source code of Open Cosmos' qbcan (CanSat) releaser",
+      "created_at": "2017-02-25T09:42:44Z",
+      "pushed_at": "2017-02-25T09:45:36Z",
+      "stars": 0,
+      "fork": false,
+      "archived": false
+     },
+     {
+      "name": "uhd",
+      "url": "https://github.com/opencosmos/uhd",
+      "description": "The USRP™ Hardware Driver Repository",
+      "created_at": "2017-01-30T10:53:40Z",
+      "pushed_at": "2017-01-30T11:19:43Z",
+      "stars": 0,
+      "fork": true,
+      "archived": false
+     },
+     {
+      "name": "sequencer.js",
+      "url": "https://github.com/opencosmos/sequencer.js",
+      "description": "Enables simple request/response over out-of-order packet channels.  Basically a JS port of Jawait",
+      "created_at": "2017-03-10T02:28:08Z",
+      "pushed_at": "2016-12-16T16:44:04Z",
+      "stars": 0,
+      "fork": true,
+      "archived": false
+     },
+     {
+      "name": "jawait",
+      "url": "https://github.com/opencosmos/jawait",
+      "description": "Old experiment project (along with kaiu) that's suddenly found some use.  Makes asynchronous non-blocking things block.",
+      "created_at": "2017-03-10T02:27:59Z",
+      "pushed_at": "2016-11-22T15:31:56Z",
+      "stars": 0,
+      "fork": true,
+      "archived": false
+     },
+     {
+      "name": "snake-challenge",
+      "url": "https://github.com/opencosmos/snake-challenge",
+      "description": "Voluntary coding challenge to find awesome C developers who enjoy a challenge.  Totally optional.",
+      "created_at": "2017-02-18T02:05:40Z",
+      "pushed_at": "2016-05-29T15:39:21Z",
+      "stars": 2,
+      "fork": true,
+      "archived": false
+     },
+     {
+      "name": "satellite-js",
+      "url": "https://github.com/opencosmos/satellite-js",
+      "description": "Modular set of functions for SGP4 and SDP4 propagation of TLEs.",
+      "created_at": "2017-02-18T02:05:35Z",
+      "pushed_at": "2016-01-14T00:03:47Z",
+      "stars": 1,
+      "fork": true,
+      "archived": false
+     }
+    ]
+   },
+   "news": {
+    "terms": [
+     "Open Cosmos"
+    ],
+    "items": [],
+    "error": "en: HTTP 503; el: HTTP 503"
+   },
+   "jobs": {
+    "source": "careers_page",
+    "ref": "https://open-cosmos.com/careers",
+    "postings": []
+   },
+   "grants": {
+    "terms": [
+     "Open Cosmos"
+    ],
+    "items": []
+   }
+  },
+  "GRDT-037": {
+   "github": null,
+   "news": {
+    "terms": [
+     "DeepSea Technologies"
+    ],
+    "items": [],
+    "error": "en: HTTP 503; el: HTTP 503"
+   },
+   "jobs": {
+    "source": "recruitee",
+    "ref": "deepsea",
+    "postings": []
+   },
+   "grants": {
+    "terms": [
+     "DeepSea Technologies"
+    ],
+    "items": []
+   }
+  },
+  "GRDT-038": {
+   "github": {
+    "org": "corsmed",
+    "url": "https://github.com/corsmed",
+    "since": "2026-11-30T17:53:03Z",
+    "repos": [
+     {
+      "name": "go-txdb",
+      "url": "https://github.com/corsmed/go-txdb",
+      "description": "Immutable transaction isolated sql driver for golang",
+      "created_at": "2023-10-18T08:20:17Z",
+      "pushed_at": "2023-08-08T12:20:57Z",
+      "stars": 0,
+      "fork": true,
+      "archived": false
+     },
+     {
+      "name": "Viewers-corsmed",
+      "url": "https://github.com/corsmed/Viewers-corsmed",
+      "description": "OHIF zero-footprint DICOM viewer and oncology specific Lesion Tracker, plus shared extension packages",
+      "created_at": "2023-07-14T11:17:39Z",
+      "pushed_at": "2023-07-13T13:13:20Z",
+      "stars": 0,
+      "fork": true,
+      "archived": false
+     }
+    ]
+   },
+   "news": {
+    "terms": [
+     "Corsmed"
+    ],
+    "items": [],
+    "error": "en: HTTP 503; el: HTTP 503"
+   },
+   "jobs": {
+    "source": "careers_page",
+    "ref": "https://careers.corsmed.com",
+    "postings": [
+     {
+      "id": "https://careers.corsmed.com/jobs/8450115-clinical-operations-lead",
+      "title": "Clinical Operations Lead Product & Development · Stockholm · Hybrid",
+      "url": "https://careers.corsmed.com/jobs/8450115-clinical-operations-lead",
+      "published": "",
+      "location": ""
+     },
+     {
+      "id": "https://careers.corsmed.com/jobs/7773589-mri-application-specialist",
+      "title": "MRI Application Specialist Sales, Marketing & Operations · Stockholm · Fully Remote",
+      "url": "https://careers.corsmed.com/jobs/7773589-mri-application-specialist",
+      "published": "",
+      "location": ""
+     },
+     {
+      "id": "https://careers.corsmed.com/jobs/1027370-quantitative-mri-r-d-engineer-mid-senior",
+      "title": "Quantitative MRI R&D Engineer (Mid / Senior) Research & Development · Stockholm · Fully Remote",
+      "url": "https://careers.corsmed.com/jobs/1027370-quantitative-mri-r-d-engineer-mid-senior",
+      "published": "",
+      "location": ""
+     }
+    ]
+   },
+   "grants": {
+    "terms": [
+     "Corsmed"
+    ],
+    "items": []
+   }
+  },
+  "GRDT-039": {
+   "github": null,
+   "news": {
+    "terms": [
+     "Better Origin"
+    ],
+    "items": [],
+    "error": "en: HTTP 503; el: HTTP 503"
+   },
+   "jobs": {
+    "source": "workable",
+    "ref": "better-origin",
+    "postings": []
+   },
+   "grants": {
+    "terms": [
+     "Better Origin"
+    ],
+    "items": []
+   }
+  },
+  "GRDT-040": {
+   "github": null,
+   "news": {
+    "terms": [
+     "Bioemtech"
+    ],
+    "items": [],
+    "error": "en: HTTP 503; el: HTTP 503"
+   },
+   "jobs": {
+    "source": "careers_page",
+    "ref": "https://bioemtech.com/career/",
+    "postings": []
+   },
+   "grants": {
+    "terms": [
+     "Bioemtech"
+    ],
+    "items": []
+   }
+  },
+  "GRDT-041": {
+   "github": null,
+   "news": {
+    "terms": [
+     "Feel Therapeutics"
+    ],
+    "items": [],
+    "error": "en: HTTP 503; el: HTTP 503"
+   },
+   "jobs": {
+    "source": "careers_page",
+    "ref": "https://feeltherapeutics.com/careers",
+    "postings": []
+   },
+   "grants": {
+    "terms": [
+     "Feel Therapeutics"
+    ],
+    "items": []
+   }
+  },
+  "GRDT-042": {
+   "github": null,
+   "news": {
+    "terms": [
+     "Brainomix"
+    ],
+    "items": [],
+    "error": "en: HTTP 503; el: HTTP 503"
+   },
+   "jobs": {
+    "source": "workable",
+    "ref": "brainomix-2",
+    "postings": []
+   },
+   "grants": {
+    "terms": [
+     "Brainomix"
+    ],
+    "items": []
+   }
+  },
+  "GRDT-043": {
+   "github": null,
+   "news": {
+    "terms": [
+     "Achira"
+    ],
+    "items": [],
+    "error": "en: HTTP 503; el: HTTP 503"
+   },
+   "jobs": {
+    "source": "ashby",
+    "ref": "achira",
+    "postings": [
+     {
+      "id": "ae3f3253-d9f0-4581-ab27-513f570df5ad",
+      "title": "SWE - Distributed",
+      "url": "https://jobs.ashbyhq.com/achira/ae3f3253-d9f0-4581-ab27-513f570df5ad",
+      "published": "2025-10-07",
+      "location": "San Francisco Office"
+     },
+     {
+      "id": "f7893ad8-8da1-4ae3-b56b-151feb17d324",
+      "title": "Machine Learning Research Engineer (MLRE) - GPUs",
+      "url": "https://jobs.ashbyhq.com/achira/f7893ad8-8da1-4ae3-b56b-151feb17d324",
+      "published": "2026-04-29",
+      "location": "San Francisco Office"
+     },
+     {
+      "id": "bb70d7b1-6da0-4271-85b6-caec85254dea",
+      "title": "Machine Learning Research Engineer (MLRE) - Workflows/Systems",
+      "url": "https://jobs.ashbyhq.com/achira/bb70d7b1-6da0-4271-85b6-caec85254dea",
+      "published": "2026-04-29",
+      "location": "San Francisco Office"
+     },
+     {
+      "id": "08b9b6bd-9f8f-4a7d-9fdd-48bb19affe20",
+      "title": "Machine Learning Research Engineer (MLRE) - Research",
+      "url": "https://jobs.ashbyhq.com/achira/08b9b6bd-9f8f-4a7d-9fdd-48bb19affe20",
+      "published": "2026-04-29",
+      "location": "San Francisco Office"
+     },
+     {
+      "id": "083f473d-0204-4822-a62b-ea2dcfab50d4",
+      "title": "Machine Learning Research Scientist (MLRS) - Generative AI",
+      "url": "https://jobs.ashbyhq.com/achira/083f473d-0204-4822-a62b-ea2dcfab50d4",
+      "published": "2026-06-30",
+      "location": "San Francisco Office"
+     },
+     {
+      "id": "fd1bf203-29bc-454a-9140-378a21bbc173",
+      "title": "Machine Learning Research Scientist (MLRS) - Representation Learning for Molecular AI",
+      "url": "https://jobs.ashbyhq.com/achira/fd1bf203-29bc-454a-9140-378a21bbc173",
+      "published": "2026-06-30",
+      "location": "San Francisco Office"
+     },
+     {
+      "id": "54d4c7fa-0668-4680-a654-87518e548d6a",
+      "title": "Internship - Expression of Interest",
+      "url": "https://jobs.ashbyhq.com/achira/54d4c7fa-0668-4680-a654-87518e548d6a",
+      "published": "2026-12-03",
+      "location": "San Francisco Office"
+     },
+     {
+      "id": "82e633fe-6841-4ce2-a3c6-8793facaceca",
+      "title": "Future Roles – Expression of Interest",
+      "url": "https://jobs.ashbyhq.com/achira/82e633fe-6841-4ce2-a3c6-8793facaceca",
+      "published": "2026-12-03",
+      "location": "San Francisco Office"
+     },
+     {
+      "id": "498866ec-90a2-4240-81f0-d180d6335ed0",
+      "title": "Machine Learning Research Scientist (MLRS) - AI for Chemistry",
+      "url": "https://jobs.ashbyhq.com/achira/498866ec-90a2-4240-81f0-d180d6335ed0",
+      "published": "2026-12-04",
+      "location": "San Francisco Office"
+     },
+     {
+      "id": "b555c17a-789e-445c-95e4-dd1ebf83f0d6",
+      "title": "Machine Learning Research Engineer (MLRE) — Data",
+      "url": "https://jobs.ashbyhq.com/achira/b555c17a-789e-445c-95e4-dd1ebf83f0d6",
+      "published": "2026-12-04",
+      "location": "San Francisco Office"
+     }
+    ]
+   },
+   "grants": {
+    "terms": [
+     "Achira"
+    ],
+    "items": []
+   }
+  },
+  "GRDT-044": {
+   "github": {
+    "org": "causaly",
+    "url": "https://github.com/causaly",
+    "since": "2026-11-30T17:53:03Z",
+    "repos": [
+     {
+      "name": "zod-validation-error",
+      "url": "https://github.com/causaly/zod-validation-error",
+      "description": "Wrap zod validation errors in user-friendly readable messages",
+      "created_at": "2022-08-30T09:06:34Z",
+      "pushed_at": "2026-12-07T09:04:49Z",
+      "stars": 1028,
+      "fork": false,
+      "archived": false,
+      "window_commits": 8,
+      "window_commits_capped": false,
+      "window_commits_bot": 8,
+      "latest_commit": {
+       "url": "https://github.com/causaly/zod-validation-error/commit/66eefd4db626270fd91e22ba4133ab743174687d",
+       "message": "chore: bump glob and sucrase (#712)",
+       "date": "2026-12-07T09:04:46Z"
+      }
+     },
+     {
+      "name": "pairing",
+      "url": "https://github.com/causaly/pairing",
+      "description": "Number pairing functions with support for BigInt numbers.",
+      "created_at": "2022-03-11T13:25:00Z",
+      "pushed_at": "2026-12-07T09:02:29Z",
+      "stars": 3,
+      "fork": false,
+      "archived": false,
+      "window_commits": 2,
+      "window_commits_capped": false,
+      "window_commits_bot": 2,
+      "latest_commit": {
+       "url": "https://github.com/causaly/pairing/commit/0772383c9d4fc175a0fdc737c9b64c2cb490f32a",
+       "message": "chore: bump prettier from 3.10.1 to 3.10.2 (#199)",
+       "date": "2026-12-07T09:02:19Z"
+      }
+     },
+     {
+      "name": "html-to-pdf",
+      "url": "https://github.com/causaly/html-to-pdf",
+      "description": "A Node.js service that converts HTML content to PDF",
+      "created_at": "2025-07-06T22:59:54Z",
+      "pushed_at": "2026-11-26T10:07:54Z",
+      "stars": 1,
+      "fork": false,
+      "archived": false
+     },
+     {
+      "name": "aint",
+      "url": "https://github.com/causaly/aint",
+      "description": "",
+      "created_at": "2021-12-21T13:31:09Z",
+      "pushed_at": "2026-10-27T16:12:31Z",
+      "stars": 10,
+      "fork": false,
+      "archived": false
+     },
+     {
+      "name": "jest-fp-ts-matchers",
+      "url": "https://github.com/causaly/jest-fp-ts-matchers",
+      "description": "Collection of monad matchers to ease testing with Jest",
+      "created_at": "2022-05-31T07:39:01Z",
+      "pushed_at": "2026-10-27T14:51:15Z",
+      "stars": 8,
+      "fork": false,
+      "archived": false
+     },
+     {
+      "name": "fp-ts-timeout",
+      "url": "https://github.com/causaly/fp-ts-timeout",
+      "description": "Timeout functionality for fp-ts async structures",
+      "created_at": "2024-10-02T10:05:21Z",
+      "pushed_at": "2026-10-27T14:51:00Z",
+      "stars": 2,
+      "fork": false,
+      "archived": false
+     },
+     {
+      "name": "array-fp-utils",
+      "url": "https://github.com/causaly/array-fp-utils",
+      "description": "Array utilities for functional programming in TypeScript.",
+      "created_at": "2022-09-28T14:10:47Z",
+      "pushed_at": "2026-10-27T14:50:40Z",
+      "stars": 3,
+      "fork": false,
+      "archived": false
+     },
+     {
+      "name": "zod-non-empty-array",
+      "url": "https://github.com/causaly/zod-non-empty-array",
+      "description": "Make zod compatible with fp-ts NonEmptyArray",
+      "created_at": "2023-04-25T07:49:06Z",
+      "pushed_at": "2026-10-27T14:50:16Z",
+      "stars": 1,
+      "fork": false,
+      "archived": false
+     },
+     {
+      "name": "analytics-skill",
+      "url": "https://github.com/causaly/analytics-skill",
+      "description": "",
+      "created_at": "2026-07-02T12:28:55Z",
+      "pushed_at": "2026-07-21T11:09:31Z",
+      "stars": 0,
+      "fork": false,
+      "archived": false
+     },
+     {
+      "name": "cloud-foundation-fabric",
+      "url": "https://github.com/causaly/cloud-foundation-fabric",
+      "description": "End-to-end modular samples and landing zones toolkit for Terraform on GCP.",
+      "created_at": "2024-10-15T08:00:28Z",
+      "pushed_at": "2026-03-03T14:10:44Z",
+      "stars": 0,
+      "fork": true,
+      "archived": true
+     },
+     {
+      "name": "migration-engine",
+      "url": "https://github.com/causaly/migration-engine",
+      "description": "",
+      "created_at": "2024-01-03T19:51:38Z",
+      "pushed_at": "2024-03-26T07:01:47Z",
+      "stars": 1,
+      "fork": false,
+      "archived": true
+     },
+     {
+      "name": "cloud-build-notifiers",
+      "url": "https://github.com/causaly/cloud-build-notifiers",
+      "description": "Notifier images for Cloud Build, complete with build status filtering and Google Secret Manager integration",
+      "created_at": "2022-06-23T14:34:28Z",
+      "pushed_at": "2022-06-24T08:59:31Z",
+      "stars": 0,
+      "fork": true,
+      "archived": true
+     },
+     {
+      "name": "type-fest",
+      "url": "https://github.com/causaly/type-fest",
+      "description": "A collection of essential TypeScript types",
+      "created_at": "2022-06-02T12:42:16Z",
+      "pushed_at": "2022-06-24T05:49:31Z",
+      "stars": 1,
+      "fork": true,
+      "archived": true
+     },
+     {
+      "name": "elasticsearch-scroll-stream",
+      "url": "https://github.com/causaly/elasticsearch-scroll-stream",
+      "description": "Elasticsearch Scroll query results as a Readable Node.js Stream",
+      "created_at": "2019-06-18T13:29:20Z",
+      "pushed_at": "2019-06-19T09:40:32Z",
+      "stars": 0,
+      "fork": true,
+      "archived": true
+     }
+    ]
+   },
+   "news": {
+    "terms": [
+     "Causaly"
+    ],
+    "items": [],
+    "error": "en: HTTP 503; el: HTTP 503"
+   },
+   "jobs": {
+    "source": "ashby",
+    "ref": "causaly",
+    "postings": [
+     {
+      "id": "80555fe6-2996-468a-b73b-b65a48f98bdf",
+      "title": "Senior AI Engineer",
+      "url": "https://jobs.ashbyhq.com/causaly/80555fe6-2996-468a-b73b-b65a48f98bdf",
+      "published": "2026-03-04",
+      "location": "Athens"
+     },
+     {
+      "id": "3d59ad95-ac8a-4ca5-bbee-432d2b3a3221",
+      "title": "Director of People",
+      "url": "https://jobs.ashbyhq.com/causaly/3d59ad95-ac8a-4ca5-bbee-432d2b3a3221",
+      "published": "2026-10-29",
+      "location": "London"
+     },
+     {
+      "id": "50ddf463-09bd-46b4-ada3-a092aaecefc9",
+      "title": "Partnerships Development Manager",
+      "url": "https://jobs.ashbyhq.com/causaly/50ddf463-09bd-46b4-ada3-a092aaecefc9",
+      "published": "2026-10-07",
+      "location": "New York"
+     },
+     {
+      "id": "bbf17b46-dee4-4ae8-aa83-ce5e37ac6ab4",
+      "title": "Strategic Client Partner, US",
+      "url": "https://jobs.ashbyhq.com/causaly/bbf17b46-dee4-4ae8-aa83-ce5e37ac6ab4",
+      "published": "2026-09-08",
+      "location": "New York"
+     },
+     {
+      "id": "e08def44-2478-4bf5-baa1-e123851074bf",
+      "title": "Manager, Demand Generation",
+      "url": "https://jobs.ashbyhq.com/causaly/e08def44-2478-4bf5-baa1-e123851074bf",
+      "published": "2026-10-07",
+      "location": "London"
+     },
+     {
+      "id": "bde799b5-97ce-485c-a224-a535c7894f4b",
+      "title": "Senior Agent Harness Engineer",
+      "url": "https://jobs.ashbyhq.com/causaly/bde799b5-97ce-485c-a224-a535c7894f4b",
+      "published": "2026-11-18",
+      "location": "London"
+     },
+     {
+      "id": "5eee069d-409e-4b69-b59f-232657085570",
+      "title": "Senior Agent Harness Engineer",
+      "url": "https://jobs.ashbyhq.com/causaly/5eee069d-409e-4b69-b59f-232657085570",
+      "published": "2026-11-18",
+      "location": "Athens"
+     },
+     {
+      "id": "c85520a1-6cc9-46b9-b52f-529093b3f44f",
+      "title": "Strategy & Solutions Lead",
+      "url": "https://jobs.ashbyhq.com/causaly/c85520a1-6cc9-46b9-b52f-529093b3f44f",
+      "published": "2026-11-03",
+      "location": "London"
+     },
+     {
+      "id": "0d240789-10ba-4a84-89fc-76f7e62079c0",
+      "title": "Senior AI Engineer",
+      "url": "https://jobs.ashbyhq.com/causaly/0d240789-10ba-4a84-89fc-76f7e62079c0",
+      "published": "2026-03-04",
+      "location": "London"
+     },
+     {
+      "id": "4f603e59-5574-4c9e-98ae-a97a47461558",
+      "title": "Strategy & Solutions Lead",
+      "url": "https://jobs.ashbyhq.com/causaly/4f603e59-5574-4c9e-98ae-a97a47461558",
+      "published": "2026-11-03",
+      "location": "New York"
+     },
+     {
+      "id": "289042bd-5e9a-48d8-a4f9-d6e3a141f132",
+      "title": "Director of Application Engineering",
+      "url": "https://jobs.ashbyhq.com/causaly/289042bd-5e9a-48d8-a4f9-d6e3a141f132",
+      "published": "2026-11-12",
+      "location": "London"
+     },
+     {
+      "id": "0be80b07-5bf4-4f29-9301-8a254ce84cb7",
+      "title": "IT Engineer",
+      "url": "https://jobs.ashbyhq.com/causaly/0be80b07-5bf4-4f29-9301-8a254ce84cb7",
+      "published": "2026-11-24",
+      "location": "London"
+     }
+    ]
+   },
+   "grants": {
+    "terms": [
+     "Causaly"
+    ],
+    "items": []
+   }
+  },
+  "GRDT-045": {
+   "github": null,
+   "news": {
+    "terms": [
+     "Circuits Integrated Hellas"
+    ],
+    "items": [],
+    "error": "en: HTTP 503; el: HTTP 503"
+   },
+   "jobs": {
+    "source": "careers_page",
+    "ref": "https://www.circuitsintegrated.com/careers/",
+    "postings": []
+   },
+   "grants": {
+    "terms": [
+     "Circuits Integrated Hellas"
+    ],
+    "items": []
+   }
+  },
+  "GRDT-046": {
+   "github": {
+    "org": "BOTAsys",
+    "url": "https://github.com/BOTAsys",
+    "since": "2026-11-30T17:53:03Z",
+    "repos": [
+     {
+      "name": "ardupilot",
+      "url": "https://github.com/BOTAsys/ardupilot",
+      "description": "ArduPlane, ArduCopter, ArduRover, ArduSub source",
+      "created_at": "2022-04-28T07:43:12Z",
+      "pushed_at": "2022-08-03T14:29:20Z",
+      "stars": 0,
+      "fork": true,
+      "archived": false
+     },
+     {
+      "name": "BotaSerialDriver",
+      "url": "https://github.com/BOTAsys/BotaSerialDriver",
+      "description": "",
+      "created_at": "2022-06-05T12:03:38Z",
+      "pushed_at": "2022-07-06T14:15:43Z",
+      "stars": 1,
+      "fork": false,
+      "archived": false
+     },
+     {
+      "name": "matlab",
+      "url": "https://github.com/BOTAsys/matlab",
+      "description": "Matlab functions, scripts and snippets for using with our products",
+      "created_at": "2019-08-23T10:16:38Z",
+      "pushed_at": "2022-04-14T08:18:58Z",
+      "stars": 2,
+      "fork": false,
+      "archived": false
+     },
+     {
+      "name": "TelemetryViewerConfig",
+      "url": "https://github.com/BOTAsys/TelemetryViewerConfig",
+      "description": "",
+      "created_at": "2021-05-04T12:10:47Z",
+      "pushed_at": "2022-03-14T17:06:13Z",
+      "stars": 1,
+      "fork": false,
+      "archived": false
+     },
+     {
+      "name": "labview",
+      "url": "https://github.com/BOTAsys/labview",
+      "description": "",
+      "created_at": "2020-12-18T11:46:22Z",
+      "pushed_at": "2022-03-14T17:03:42Z",
+      "stars": 1,
+      "fork": false,
+      "archived": false
+     },
+     {
+      "name": "force_torque_tools",
+      "url": "https://github.com/BOTAsys/force_torque_tools",
+      "description": "Tools for gravity compensation and force-torque sensor calibration.",
+      "created_at": "2021-04-30T09:38:49Z",
+      "pushed_at": "2021-05-07T12:21:58Z",
+      "stars": 4,
+      "fork": true,
+      "archived": true
+     },
+     {
+      "name": "rosdistro",
+      "url": "https://github.com/BOTAsys/rosdistro",
+      "description": "This repo maintains a lists of repositories for each ROS distribution",
+      "created_at": "2020-10-20T11:19:40Z",
+      "pushed_at": "2020-10-20T10:41:56Z",
+      "stars": 0,
+      "fork": true,
+      "archived": false
+     }
+    ]
+   },
+   "news": {
+    "terms": [
+     "Bota Systems"
+    ],
+    "items": [],
+    "error": "en: HTTP 503; el: HTTP 503"
+   },
+   "jobs": {
+    "source": "breezy",
+    "ref": "bota-systems-ag",
+    "postings": [
+     {
+      "id": "27991c05c350",
+      "title": "Business Development Engineer - Humanoids",
+      "url": "https://bota-systems-ag.breezy.hr/p/27991c05c350-business-development-engineer-humanoids",
+      "published": "2026-12-01",
+      "location": "Zurich, CH"
+     },
+     {
+      "id": "ec77a09e3c19",
+      "title": "Business Development Engineer - Photonics",
+      "url": "https://bota-systems-ag.breezy.hr/p/ec77a09e3c19-business-development-engineer-photonics",
+      "published": "2026-12-01",
+      "location": "Zurich, CH"
+     },
+     {
+      "id": "0a5471d8da90",
+      "title": "Business Development Engineer - Surgical and Medical Robotics",
+      "url": "https://bota-systems-ag.breezy.hr/p/0a5471d8da90-business-development-engineer-surgical-and-medical-robotics",
+      "published": "2026-12-07",
+      "location": "Zurich, CH"
+     },
+     {
+      "id": "4b76219793d9",
+      "title": "Production Lead",
+      "url": "https://bota-systems-ag.breezy.hr/p/4b76219793d9-production-lead",
+      "published": "2026-12-01",
+      "location": "Athens, GR"
+     },
+     {
+      "id": "dec8e7aa8502",
+      "title": "Robotics Engineer - Learning for Manipulation",
+      "url": "https://bota-systems-ag.breezy.hr/p/dec8e7aa8502-robotics-engineer-learning-for-manipulation",
+      "published": "2026-12-01",
+      "location": "Zürich, CH"
+     },
+     {
+      "id": "e3bfb182504e",
+      "title": "Support Engineer - Robotics & Sensing",
+      "url": "https://bota-systems-ag.breezy.hr/p/e3bfb182504e-support-engineer-robotics-sensing",
+      "published": "2026-12-02",
+      "location": "Zürich, CH"
+     },
+     {
+      "id": "c37c1d58cd62",
+      "title": "Technical Content Marketing Engineer",
+      "url": "https://bota-systems-ag.breezy.hr/p/c37c1d58cd62-technical-content-marketing-engineer",
+      "published": "2026-12-07",
+      "location": "Zurich, CH"
+     }
+    ]
+   },
+   "grants": {
+    "terms": [
+     "Bota Systems"
+    ],
+    "items": []
+   }
+  },
+  "GRDT-047": {
+   "github": null,
+   "news": {
+    "terms": [
+     "Centaur Analytics"
+    ],
+    "items": [],
+    "error": "en: HTTP 503; el: HTTP 503"
+   },
+   "jobs": {
+    "source": "careers_page",
+    "ref": "https://centaur.ag/careers/",
+    "postings": []
+   },
+   "grants": {
+    "terms": [
+     "Centaur Analytics"
+    ],
+    "items": []
+   }
+  },
+  "GRDT-048": {
+   "github": {
+    "org": "codebgp",
+    "url": "https://github.com/codebgp",
+    "since": "2026-11-30T17:53:03Z",
+    "repos": [
+     {
+      "name": "graphql-tools",
+      "url": "https://github.com/codebgp/graphql-tools",
+      "description": "GQL schema(s) that are publicly available",
+      "created_at": "2022-08-24T11:59:34Z",
+      "pushed_at": "2023-07-27T09:42:56Z",
+      "stars": 0,
+      "fork": false,
+      "archived": false
+     },
+     {
+      "name": "pg2kafka",
+      "url": "https://github.com/codebgp/pg2kafka",
+      "description": "Ship changes in Postgres 🐘 to Kafka 📖",
+      "created_at": "2021-06-07T12:26:12Z",
+      "pushed_at": "2023-05-29T07:22:09Z",
+      "stars": 0,
+      "fork": true,
+      "archived": false
+     },
+     {
+      "name": "bogons",
+      "url": "https://github.com/codebgp/bogons",
+      "description": "Methodology to identify and measure bogon ASes and prefixes, and related scripts/configuration files.",
+      "created_at": "2023-04-27T07:28:10Z",
+      "pushed_at": "2023-05-23T06:08:11Z",
+      "stars": 4,
+      "fork": false,
+      "archived": false
+     },
+     {
+      "name": "api-cli",
+      "url": "https://github.com/codebgp/api-cli",
+      "description": "API CLI for accessing Code BGP resources via the GQL API.",
+      "created_at": "2022-12-15T09:44:14Z",
+      "pushed_at": "2023-02-24T12:20:38Z",
+      "stars": 0,
+      "fork": false,
+      "archived": false
+     },
+     {
+      "name": "gobmp",
+      "url": "https://github.com/codebgp/gobmp",
+      "description": "go based implementation of BGP's BMP protocol ",
+      "created_at": "2021-07-02T09:28:29Z",
+      "pushed_at": "2022-12-14T14:15:14Z",
+      "stars": 0,
+      "fork": true,
+      "archived": false
+     },
+     {
+      "name": "go-graphql-client",
+      "url": "https://github.com/codebgp/go-graphql-client",
+      "description": "Package graphql provides a GraphQL client implementation.",
+      "created_at": "2022-02-17T11:34:04Z",
+      "pushed_at": "2022-02-21T16:13:00Z",
+      "stars": 0,
+      "fork": true,
+      "archived": false
+     },
+     {
+      "name": "backend-assignment",
+      "url": "https://github.com/codebgp/backend-assignment",
+      "description": "A PCH client to fetch store and serve BGP summary updates",
+      "created_at": "2021-10-06T11:22:43Z",
+      "pushed_at": "2021-10-06T11:19:05Z",
+      "stars": 0,
+      "fork": true,
+      "archived": false
+     },
+     {
+      "name": "codebgp.github.io",
+      "url": "https://github.com/codebgp/codebgp.github.io",
+      "description": "Website redirector from Github Website to Company website codebgp.com",
+      "created_at": "2021-01-25T11:05:32Z",
+      "pushed_at": "2021-04-20T07:53:58Z",
+      "stars": 0,
+      "fork": false,
+      "archived": false
+     }
+    ]
+   },
+   "news": {
+    "terms": [
+     "Code BGP"
+    ],
+    "items": [],
+    "error": "en: HTTP 503; el: HTTP 503"
+   },
+   "jobs": null,
+   "grants": {
+    "terms": [
+     "Code BGP"
+    ],
+    "items": []
+   }
+  },
+  "GRDT-049": {
+   "github": {
+    "org": "icomatuk",
+    "url": "https://github.com/icomatuk",
+    "since": "2026-11-30T17:53:03Z",
+    "repos": []
+   },
+   "news": {
+    "terms": [
+     "iCOMAT"
+    ],
+    "items": [],
+    "error": "en: HTTP 503; el: HTTP 503"
+   },
+   "jobs": {
+    "source": "careers_page",
+    "ref": "https://www.icomat.co.uk/careers",
+    "postings": []
+   },
+   "grants": {
+    "terms": [
+     "iCOMAT"
+    ],
+    "items": []
+   }
+  },
+  "GRDT-050": {
+   "github": {
+    "org": "marinetraffic",
+    "url": "https://github.com/marinetraffic",
+    "since": "2026-11-30T17:53:03Z",
+    "repos": [
+     {
+      "name": "mt-ais-toolbox",
+      "url": "https://github.com/marinetraffic/mt-ais-toolbox",
+      "description": "Marinetraffic AIS density map toolbox",
+      "created_at": "2022-06-09T11:48:35Z",
+      "pushed_at": "2023-01-26T14:49:35Z",
+      "stars": 132,
+      "fork": false,
+      "archived": false
+     }
+    ]
+   },
+   "news": {
+    "terms": [
+     "MarineTraffic"
+    ],
+    "items": [],
+    "error": "en: HTTP 503; el: HTTP 503"
+   },
+   "jobs": null,
+   "grants": {
+    "terms": [
+     "MarineTraffic"
+    ],
+    "items": []
+   }
+  },
+  "GRDT-051": {
+   "github": null,
+   "news": {
+    "terms": [
+     "Core Innovation and Technology",
+     "Core Innovation"
+    ],
+    "items": [],
+    "error": "en: HTTP 503; el: HTTP 503"
+   },
+   "jobs": {
+    "source": "careers_page",
+    "ref": "https://www.core-innovation.com/careers",
+    "postings": []
+   },
+   "grants": {
+    "terms": [
+     "Core Innovation and Technology",
+     "Core Innovation"
+    ],
+    "items": []
+   }
+  },
+  "GRDT-056": {
+   "github": null,
+   "news": {
+    "terms": [
+     "Pallma AI",
+     "Verno Labs"
+    ],
+    "items": [],
+    "error": "en: HTTP 503; el: HTTP 503"
+   },
+   "jobs": null,
+   "grants": {
+    "terms": [
+     "Pallma AI",
+     "Verno Labs"
+    ],
+    "items": []
+   }
+  },
+  "GRDT-057": {
+   "github": null,
+   "news": {
+    "terms": [
+     "ClearDrop"
+    ],
+    "items": [],
+    "error": "en: HTTP 503; el: HTTP 503"
+   },
+   "jobs": null,
+   "grants": {
+    "terms": [
+     "ClearDrop"
+    ],
+    "items": []
+   }
+  },
+  "GRDT-059": {
+   "github": null,
+   "news": {
+    "terms": [
+     "Purposeful health",
+     "Purposeful.eu"
+    ],
+    "items": [],
+    "error": "en: HTTP 503; el: HTTP 503"
+   },
+   "jobs": null,
+   "grants": {
+    "terms": [
+     "Purposeful health",
+     "Purposeful.eu"
+    ],
+    "items": []
+   }
+  },
+  "GRDT-063": {
+   "github": null,
+   "news": {
+    "terms": [
+     "Navenio"
+    ],
+    "items": [],
+    "error": "en: HTTP 503; el: HTTP 503"
+   },
+   "jobs": {
+    "source": "careers_page",
+    "ref": "https://navenio.com/join-us/",
+    "postings": []
+   },
+   "grants": {
+    "terms": [
+     "Navenio"
+    ],
+    "items": []
+   }
+  },
+  "GRDT-064": {
+   "github": null,
+   "news": {
+    "terms": [
+     "Terra Robotics"
+    ],
+    "items": [],
+    "error": "en: HTTP 503; el: HTTP 503"
+   },
+   "jobs": null,
+   "grants": {
+    "terms": [
+     "Terra Robotics"
+    ],
+    "items": []
+   }
+  },
+  "GRDT-065": {
+   "github": {
+    "org": "neurohive-eu",
+    "url": "https://github.com/neurohive-eu",
+    "since": "2026-11-30T17:53:03Z",
+    "repos": []
+   },
+   "news": {
+    "terms": [
+     "Neurohive"
+    ],
+    "items": [],
+    "error": "en: HTTP 503; el: HTTP 503"
+   },
+   "jobs": null,
+   "grants": {
+    "terms": [
+     "Neurohive"
+    ],
+    "items": []
+   }
+  },
+  "GRDT-066": {
+   "github": null,
+   "news": {
+    "terms": [
+     "PlugSecure"
+    ],
+    "items": [],
+    "error": "en: HTTP 503; el: HTTP 503"
+   },
+   "jobs": {
+    "source": "careers_page",
+    "ref": "https://plugsecure.com/careers",
+    "postings": []
+   },
+   "grants": {
+    "terms": [
+     "PlugSecure"
+    ],
+    "items": []
+   }
+  },
+  "GRDT-067": {
+   "github": null,
+   "news": {
+    "terms": [
+     "Pinepeak"
+    ],
+    "items": [],
+    "error": "en: HTTP 503; el: HTTP 503"
+   },
+   "jobs": null,
+   "grants": {
+    "terms": [
+     "Pinepeak"
+    ],
+    "items": []
+   }
+  },
+  "GRDT-068": {
+   "github": null,
+   "news": {
+    "terms": [
+     "Mind The Hack"
+    ],
+    "items": [],
+    "error": "en: HTTP 503; el: HTTP 503"
+   },
+   "jobs": {
+    "source": "careers_page",
+    "ref": "https://mindthehack.ai/company/careers",
+    "postings": []
+   },
+   "grants": {
+    "terms": [
+     "Mind The Hack"
+    ],
+    "items": []
+   }
+  },
+  "GRDT-069": {
+   "github": null,
+   "news": {
+    "terms": [
+     "Hoplon AI",
+     "Hoplon"
+    ],
+    "items": [],
+    "error": "en: HTTP 503; el: HTTP 503"
+   },
+   "jobs": null,
+   "grants": {
+    "terms": [
+     "Hoplon AI",
+     "Hoplon"
+    ],
+    "items": []
+   }
+  },
+  "GRDT-070": {
+   "github": null,
+   "news": {
+    "terms": [
+     "Satways"
+    ],
+    "items": [],
+    "error": "en: HTTP 503; el: HTTP 503"
+   },
+   "jobs": {
+    "source": "careers_page",
+    "ref": "https://www.satways.net/career/",
+    "postings": []
+   },
+   "grants": {
+    "terms": [
+     "Satways"
+    ],
+    "items": []
+   }
+  },
+  "GRDT-071": {
+   "github": null,
+   "news": {
+    "terms": [
+     "Attisat"
+    ],
+    "items": [],
+    "error": "en: HTTP 503; el: HTTP 503"
+   },
+   "jobs": null,
+   "grants": {
+    "terms": [
+     "Attisat"
+    ],
+    "items": []
+   }
+  },
+  "GRDT-072": {
+   "github": null,
+   "news": {
+    "terms": [
+     "Seervision"
+    ],
+    "items": [],
+    "error": "en: HTTP 503; el: HTTP 503"
+   },
+   "jobs": null,
+   "grants": {
+    "terms": [
+     "Seervision"
+    ],
+    "items": []
+   }
+  },
+  "GRDT-073": {
+   "github": null,
+   "news": {
+    "terms": [
+     "Intelistyle"
+    ],
+    "items": [],
+    "error": "en: HTTP 503; el: HTTP 503"
+   },
+   "jobs": null,
+   "grants": {
+    "terms": [
+     "Intelistyle"
+    ],
+    "items": []
+   }
+  },
+  "GRDT-074": {
+   "github": null,
+   "news": {
+    "terms": [
+     "Pleioflow"
+    ],
+    "items": [],
+    "error": "en: HTTP 503; el: HTTP 503"
+   },
+   "jobs": null,
+   "grants": {
+    "terms": [
+     "Pleioflow"
+    ],
+    "items": []
+   }
+  },
+  "GRDT-082": {
+   "github": {
+    "org": "squaredev-io",
+    "url": "https://github.com/squaredev-io",
+    "since": "2026-11-30T17:53:03Z",
+    "repos": [
+     {
+      "name": "gh-workflows",
+      "url": "https://github.com/squaredev-io/gh-workflows",
+      "description": "",
+      "created_at": "2022-08-23T11:41:25Z",
+      "pushed_at": "2026-06-27T16:19:47Z",
+      "stars": 1,
+      "fork": false,
+      "archived": false
+     },
+     {
+      "name": "chameleon-front-end-public",
+      "url": "https://github.com/squaredev-io/chameleon-front-end-public",
+      "description": "A user-friendly decision support platform that integrates GIS, UAVs, AI, and remote sensing to help farmers and land managers make data-driven decisions.",
+      "created_at": "2025-09-18T10:40:10Z",
+      "pushed_at": "2025-09-18T11:11:33Z",
+      "stars": 0,
+      "fork": false,
+      "archived": false
+     },
+     {
+      "name": "xai-tango",
+      "url": "https://github.com/squaredev-io/xai-tango",
+      "description": "",
+      "created_at": "2024-08-05T12:09:14Z",
+      "pushed_at": "2025-03-26T17:52:28Z",
+      "stars": 0,
+      "fork": false,
+      "archived": false
+     },
+     {
+      "name": "the-village",
+      "url": "https://github.com/squaredev-io/the-village",
+      "description": "",
+      "created_at": "2024-06-18T08:41:07Z",
+      "pushed_at": "2024-07-11T11:30:18Z",
+      "stars": 0,
+      "fork": false,
+      "archived": false
+     },
+     {
+      "name": "timepulse",
+      "url": "https://github.com/squaredev-io/timepulse",
+      "description": "A set of tools to help with timeseries flow",
+      "created_at": "2023-11-07T10:35:10Z",
+      "pushed_at": "2024-04-29T11:59:37Z",
+      "stars": 4,
+      "fork": false,
+      "archived": false
+     },
+     {
+      "name": "squaredev",
+      "url": "https://github.com/squaredev-io/squaredev",
+      "description": "The platform for developers building applications powered by LLMs",
+      "created_at": "2023-10-24T11:04:35Z",
+      "pushed_at": "2023-12-18T10:18:04Z",
+      "stars": 32,
+      "fork": false,
+      "archived": false
+     },
+     {
+      "name": "embeddings-engine",
+      "url": "https://github.com/squaredev-io/embeddings-engine",
+      "description": "Create, store and enable embeddings related features like semantic search, RAG, recommendation, image to image and more",
+      "created_at": "2023-11-11T18:35:17Z",
+      "pushed_at": "2023-11-16T16:08:51Z",
+      "stars": 3,
+      "fork": false,
+      "archived": true
+     },
+     {
+      "name": ".github",
+      "url": "https://github.com/squaredev-io/.github",
+      "description": "",
+      "created_at": "2022-12-12T16:50:19Z",
+      "pushed_at": "2023-10-24T11:17:21Z",
+      "stars": 0,
+      "fork": false,
+      "archived": false
+     },
+     {
+      "name": "whitebox",
+      "url": "https://github.com/squaredev-io/whitebox",
+      "description": "[Not Actively Maintained] Whitebox is an open source E2E ML monitoring platform with edge capabilities that plays nicely with kubernetes",
+      "created_at": "2022-09-09T12:02:53Z",
+      "pushed_at": "2023-07-11T22:37:38Z",
+      "stars": 179,
+      "fork": false,
+      "archived": false
+     },
+     {
+      "name": "helm-charts",
+      "url": "https://github.com/squaredev-io/helm-charts",
+      "description": "",
+      "created_at": "2022-12-02T11:14:33Z",
+      "pushed_at": "2022-12-02T11:59:07Z",
+      "stars": 0,
+      "fork": false,
+      "archived": false
+     },
+     {
+      "name": "matte",
+      "url": "https://github.com/squaredev-io/matte",
+      "description": "Matte is a UI component library on top of MUI and other react libraries.",
+      "created_at": "2020-12-08T21:13:46Z",
+      "pushed_at": "2022-10-21T10:56:13Z",
+      "stars": 19,
+      "fork": false,
+      "archived": false
+     },
+     {
+      "name": "GFM-UAT",
+      "url": "https://github.com/squaredev-io/GFM-UAT",
+      "description": "",
+      "created_at": "2022-06-02T09:40:43Z",
+      "pushed_at": "2022-06-02T09:40:44Z",
+      "stars": 0,
+      "fork": false,
+      "archived": true
+     },
+     {
+      "name": "static",
+      "url": "https://github.com/squaredev-io/static",
+      "description": "Publicly available files for Squaredev",
+      "created_at": "2021-10-17T17:01:30Z",
+      "pushed_at": "2021-12-06T11:58:25Z",
+      "stars": 0,
+      "fork": false,
+      "archived": false
+     }
+    ]
+   },
+   "news": {
+    "terms": [
+     "SquareDev"
+    ],
+    "items": [],
+    "error": "en: HTTP 503; el: HTTP 503"
+   },
+   "jobs": {
+    "source": "workable",
+    "ref": "squaredev",
+    "postings": [
+     {
+      "id": "95D53A7417",
+      "title": "Software Engineer - Agentic AI (Mid)",
+      "url": "https://apply.workable.com/j/95D53A7417",
+      "published": "2026-11-18",
+      "location": "Athens, Greece"
+     },
+     {
+      "id": "1E5AFC6F04",
+      "title": "Software Engineer - Agentic AI (Senior)",
+      "url": "https://apply.workable.com/j/1E5AFC6F04",
+      "published": "2026-11-18",
+      "location": "Athens, Greece"
+     }
+    ]
+   },
+   "grants": {
+    "terms": [
+     "SquareDev"
+    ],
+    "items": []
+   }
+  },
+  "GRDT-083": {
+   "github": null,
+   "news": {
+    "terms": [
+     "QRBIT"
+    ],
+    "items": [],
+    "error": "en: HTTP 503; el: HTTP 503"
+   },
+   "jobs": null,
+   "grants": {
+    "terms": [
+     "QRBIT"
+    ],
+    "items": []
+   }
+  },
+  "GRDT-084": {
+   "github": {
+    "org": "solidkosmos",
+    "url": "https://github.com/solidkosmos",
+    "since": "2026-11-30T17:53:03Z",
+    "repos": [
+     {
+      "name": "solidkosmos.github.io",
+      "url": "https://github.com/solidkosmos/solidkosmos.github.io",
+      "description": "",
+      "created_at": "2026-11-10T10:39:03Z",
+      "pushed_at": "2026-12-07T12:36:19Z",
+      "stars": 0,
+      "fork": false,
+      "archived": false,
+      "window_commits": 5,
+      "window_commits_capped": false,
+      "window_commits_bot": 0,
+      "latest_commit": {
+       "url": "https://github.com/solidkosmos/solidkosmos.github.io/commit/e3b52bf90cd5af8fc615bda9b02317778dea23c7",
+       "message": "The connect example of the API reference uses port 3210",
+       "date": "2026-12-07T12:36:17Z"
+      }
+     },
+     {
+      "name": "sk-raft-client",
+      "url": "https://github.com/solidkosmos/sk-raft-client",
+      "description": "FPGA fault injection and SEU emulation for AMD-Xilinx devices. Python client and examples for the SK-RAFT server. Inject faults through JTAG into the configuration memory, BRAM, flip-flops and LUTRAM ",
+      "created_at": "2026-10-20T09:45:50Z",
+      "pushed_at": "2026-12-07T12:33:27Z",
+      "stars": 5,
+      "fork": false,
+      "archived": false,
+      "window_commits": 24,
+      "window_commits_capped": false,
+      "window_commits_bot": 0,
+      "latest_commit": {
+       "url": "https://github.com/solidkosmos/sk-raft-client/commit/86984a0ef8958a4a794fc56f59cd3ae8cccbb89c",
+       "message": "Merge pull request #22 from solidkosmos/dev",
+       "date": "2026-12-04T10:17:10Z"
+      }
+     }
+    ]
+   },
+   "news": {
+    "terms": [
+     "SolidKosmos"
+    ],
+    "items": [],
+    "error": "en: HTTP 503; el: HTTP 503"
+   },
+   "jobs": null,
+   "grants": {
+    "terms": [
+     "SolidKosmos"
+    ],
+    "items": []
+   }
+  },
+  "GRDT-085": {
+   "github": null,
+   "news": {
+    "terms": [
+     "Trimsignal"
+    ],
+    "items": [],
+    "error": "en: HTTP 503; el: HTTP 503"
+   },
+   "jobs": null,
+   "grants": {
+    "terms": [
+     "Trimsignal"
+    ],
+    "items": []
+   }
+  },
+  "GRDT-086": {
+   "github": null,
+   "news": {
+    "terms": [
+     "EMTech Space"
+    ],
+    "items": [],
+    "error": "en: HTTP 503; el: HTTP 503"
+   },
+   "jobs": {
+    "source": "careers_page",
+    "ref": "https://emtech.space/careers/",
+    "postings": []
+   },
+   "grants": {
+    "terms": [
+     "EMTech Space"
+    ],
+    "items": []
+   }
+  },
+  "GRDT-087": {
+   "github": null,
+   "news": {
+    "terms": [
+     "OQ Technology"
+    ],
+    "items": [],
+    "error": "en: HTTP 503; el: HTTP 503"
+   },
+   "jobs": {
+    "source": "careers_page",
+    "ref": "https://www.oqtechnology.com/careers",
+    "postings": []
+   },
+   "grants": {
+    "terms": [
+     "OQ Technology"
+    ],
+    "items": []
+   }
+  },
+  "GRDT-088": {
+   "github": null,
+   "news": {
+    "terms": [
+     "Solmeyea"
+    ],
+    "items": [],
+    "error": "en: HTTP 503; el: HTTP 503"
+   },
+   "jobs": null,
+   "grants": {
+    "terms": [
+     "Solmeyea"
+    ],
+    "items": []
+   }
+  }
+ }
+}

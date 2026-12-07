@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-11-30T17:53:03Z",
- "window_start": "2026-11-23T16:55:10Z",
+ "generated_at": "2026-12-07T17:57:35Z",
+ "window_start": "2026-11-30T17:53:03Z",
  "first_run": false,
  "changes": [
   {
@@ -8,24 +8,60 @@
    "company": "WeatherXM",
    "category": "Energy & Climate Tech",
    "signal": "github",
+   "kind": "commits",
+   "count": 17,
+   "title": "19 commits to wg1200-firmware (2 by bots)",
+   "url": "https://github.com/WeatherXM/wg1200-firmware/commit/8331d5ba5035d324205261bc8336cbca5e2a3d88",
+   "date": "2026-12-07",
+   "detail": "latest: docs(release): refresh v0.9.4 Web & QEMU LCD screenshots and README [skip ci]"
+  },
+  {
+   "company_id": "GRDT-023",
+   "company": "WeatherXM",
+   "category": "Energy & Climate Tech",
+   "signal": "github",
+   "kind": "commits",
+   "count": 6,
+   "title": "6 commits to web-flasher",
+   "url": "https://github.com/WeatherXM/web-flasher/commit/309f80e5f8407086a5f0686d93f8006d291c63cd",
+   "date": "2026-12-07",
+   "detail": "latest: feat(wg1200): replace v0.9.3 with signed v0.9.4 (68681d6) — boot deadlock fix (#7)"
+  },
+  {
+   "company_id": "GRDT-023",
+   "company": "WeatherXM",
+   "category": "Energy & Climate Tech",
+   "signal": "github",
    "kind": "stars",
    "count": 1,
-   "title": "+1 stars across repos (now 78)",
+   "title": "+1 stars across repos (now 79)",
    "url": "https://github.com/WeatherXM",
-   "date": "2026-11-30",
+   "date": "2026-12-07",
    "detail": ""
   },
   {
-   "company_id": "GRDT-064",
-   "company": "Terra Robotics",
-   "category": "Robotics & Drones",
-   "signal": "press",
-   "kind": "press",
+   "company_id": "GRDT-016",
+   "company": "TileDB (rebranded Tile.ai)",
+   "category": "AI & Machine Learning",
+   "signal": "github",
+   "kind": "stars",
    "count": 1,
-   "title": "dormakaba, Terra Robotics Test Access Solutions for Autonomous Robots",
-   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNTEZmODhFeUZ5LVk5QzVoMWxPU2l4X0Qtb0tLX21lOTFCRVc5eF9vcHZid0VpUjJ1SXJqWXdBVF90OXM0eXVFNGxoYTJzcnB2WE9JVmQ0WWF2Q3h4bGh4ZXJUSTdBclhrcEFjV3FObEgzZzZiTzdvYjFjbkxRdlQ2RlBPd2h3eVFLSzdnM25seklNSDdwYUJvNTFJd01WN2xqRnVYNHRqVVNoUEZhMlUzYWd3ZzY0bi1ka1JBcFotVzRWRTkwalJSeXJPUllxRVYxcnZUZU90S1JZYWxYbVcyMW5YX3ZsQjFYVXc5Zk1R?oc=5",
-   "date": "2026-11-30",
-   "detail": "Security Info Watch"
+   "title": "+1 stars across repos (now 3015)",
+   "url": "https://github.com/TileDB-Inc",
+   "date": "2026-12-07",
+   "detail": ""
+  },
+  {
+   "company_id": "GRDT-082",
+   "company": "SquareDev",
+   "category": "AI & Machine Learning",
+   "signal": "jobs",
+   "kind": "closed_role",
+   "count": 1,
+   "title": "Role closed: Software Engineer - AI Development (Junior / Mid)",
+   "url": "https://apply.workable.com/j/D988F46BFD",
+   "date": "2026-12-07",
+   "detail": "no longer listed"
   },
   {
    "company_id": "GRDT-084",
@@ -33,23 +69,23 @@
    "category": "Semiconductors & Hardware",
    "signal": "github",
    "kind": "commits",
-   "count": 12,
-   "title": "12 commits to solidkosmos.github.io",
-   "url": "https://github.com/solidkosmos/solidkosmos.github.io/commit/91c14a18c6acfd5145876834c713ca47ec82b9bb",
-   "date": "2026-11-30",
-   "detail": "latest: Updated the docs: no server 1.0.3 reference, and the start of the server with and without the Jupyter flag"
+   "count": 5,
+   "title": "5 commits to solidkosmos.github.io",
+   "url": "https://github.com/solidkosmos/solidkosmos.github.io/commit/e3b52bf90cd5af8fc615bda9b02317778dea23c7",
+   "date": "2026-12-07",
+   "detail": "latest: The connect example of the API reference uses port 3210"
   },
   {
-   "company_id": "GRDT-084",
-   "company": "SolidKosmos",
-   "category": "Semiconductors & Hardware",
+   "company_id": "GRDT-014",
+   "company": "Satori Analytics",
+   "category": "AI & Machine Learning",
    "signal": "github",
-   "kind": "commits",
-   "count": 44,
-   "title": "44 commits to sk-raft-client",
-   "url": "https://github.com/solidkosmos/sk-raft-client/commit/19d2203dec3a266ba1623ecaba264e46fb288050",
-   "date": "2026-11-30",
-   "detail": "latest: Merge pull request #16 from solidkosmos/dev"
+   "kind": "stars",
+   "count": 2,
+   "title": "+2 stars across repos (now 33)",
+   "url": "https://github.com/Satori-Analytics",
+   "date": "2026-12-07",
+   "detail": ""
   },
   {
    "company_id": "GRDT-014",
@@ -58,33 +94,93 @@
    "signal": "jobs",
    "kind": "closed_role",
    "count": 1,
-   "title": "Role closed: Presales Engineer (Data & AI)",
-   "url": "https://apply.workable.com/j/5719338304",
-   "date": "2026-11-30",
+   "title": "Role closed: Cloud & DevOps Lead (Azure)",
+   "url": "https://apply.workable.com/j/E51C28B92E",
+   "date": "2026-12-07",
+   "detail": "no longer listed"
+  },
+  {
+   "company_id": "GRDT-012",
+   "company": "Moveo.AI",
+   "category": "AI & Machine Learning",
+   "signal": "github",
+   "kind": "commits",
+   "count": 1,
+   "title": "1 commit to integration-guides",
+   "url": "https://github.com/moveo-ai/integration-guides/commit/2315e32669534dfe76472f5a3b3424c2d02b9bd6",
+   "date": "2026-12-07",
+   "detail": "latest: fix(security): patch 2 critical and 14 high vulnerabilities in integration-guides (#70)"
+  },
+  {
+   "company_id": "GRDT-018",
+   "company": "Intryc",
+   "category": "AI & Machine Learning",
+   "signal": "jobs",
+   "kind": "new_role",
+   "count": 1,
+   "title": "New role: Senior Fullstack AI Software Engineer (careers page, heuristic)",
+   "url": "https://www.ycombinator.com/companies/intryc/jobs/hJO8Wet-senior-fullstack-ai-software-engineer",
+   "date": "2026-12-07",
+   "detail": ""
+  },
+  {
+   "company_id": "GRDT-018",
+   "company": "Intryc",
+   "category": "AI & Machine Learning",
+   "signal": "jobs",
+   "kind": "closed_role",
+   "count": 1,
+   "title": "Role closed: Senior Fullstack Software Engineer (careers page, heuristic)",
+   "url": "https://www.ycombinator.com/companies/intryc/jobs/hJO8Wet-senior-fullstack-software-engineer",
+   "date": "2026-12-07",
+   "detail": "no longer listed"
+  },
+  {
+   "company_id": "GRDT-024",
+   "company": "Intelligencia",
+   "category": "Health & Biotech",
+   "signal": "jobs",
+   "kind": "new_role",
+   "count": 1,
+   "title": "New role: Associate Director / Director, Business Development (careers page, heuristic)",
+   "url": "https://www.intelligencia.ai/career/business-development-director-life-sciences/",
+   "date": "2026-12-07",
+   "detail": ""
+  },
+  {
+   "company_id": "GRDT-031",
+   "company": "Hack The Box",
+   "category": "Space & Defense",
+   "signal": "jobs",
+   "kind": "new_role",
+   "count": 1,
+   "title": "New role: Senior Business Development Representative (DACH)",
+   "url": "https://apply.workable.com/j/FD8D2293E7",
+   "date": "2026-12-07",
+   "detail": "London, United Kingdom; United Kingdom"
+  },
+  {
+   "company_id": "GRDT-031",
+   "company": "Hack The Box",
+   "category": "Space & Defense",
+   "signal": "jobs",
+   "kind": "closed_role",
+   "count": 1,
+   "title": "Role closed: Senior Infrastructure Engineer",
+   "url": "https://apply.workable.com/j/8CFC867ABF",
+   "date": "2026-12-07",
    "detail": "no longer listed"
   },
   {
    "company_id": "GRDT-031",
    "company": "Hack The Box",
    "category": "Space & Defense",
-   "signal": "github",
-   "kind": "stars",
-   "count": 2,
-   "title": "+2 stars across repos (now 1263)",
-   "url": "https://github.com/hackthebox",
-   "date": "2026-11-30",
-   "detail": ""
-  },
-  {
-   "company_id": "GRDT-030",
-   "company": "Delian Alliance Industries",
-   "category": "Space & Defense",
    "signal": "jobs",
    "kind": "closed_role",
    "count": 1,
-   "title": "Role closed: ML Engineering Trainee",
-   "url": "https://jobs.ashbyhq.com/delian/cd528f11-82b8-4fb9-b348-0efc31b3247f",
-   "date": "2026-11-30",
+   "title": "Role closed: Senior Product Manager",
+   "url": "https://apply.workable.com/j/936D9902E6",
+   "date": "2026-12-07",
    "detail": "no longer listed"
   },
   {
@@ -94,46 +190,226 @@
    "signal": "github",
    "kind": "commits",
    "count": 0,
-   "title": "4 commits to pairing (4 by bots)",
-   "url": "https://github.com/causaly/pairing/commit/a290701434bf20f10526b07becfc9707187bf98e",
-   "date": "2026-11-30",
-   "detail": "latest: chore: bump @types/node from 24.19.2 to 24.19.4 (#197)"
+   "title": "8 commits to zod-validation-error (8 by bots)",
+   "url": "https://github.com/causaly/zod-validation-error/commit/66eefd4db626270fd91e22ba4133ab743174687d",
+   "date": "2026-12-07",
+   "detail": "latest: chore: bump glob and sucrase (#712)"
   },
   {
    "company_id": "GRDT-044",
    "company": "Causaly",
    "category": "Health & Biotech",
-   "signal": "jobs",
-   "kind": "closed_role",
-   "count": 1,
-   "title": "Role closed: Senior Software Engineer - Agentic Workflows",
-   "url": "https://jobs.ashbyhq.com/causaly/b197dd4a-dded-4f35-ab09-3bf757b64d2a",
-   "date": "2026-11-30",
-   "detail": "no longer listed"
+   "signal": "github",
+   "kind": "commits",
+   "count": 0,
+   "title": "2 commits to pairing (2 by bots)",
+   "url": "https://github.com/causaly/pairing/commit/0772383c9d4fc175a0fdc737c9b64c2cb490f32a",
+   "date": "2026-12-07",
+   "detail": "latest: chore: bump prettier from 3.10.1 to 3.10.2 (#199)"
   },
   {
    "company_id": "GRDT-044",
    "company": "Causaly",
    "category": "Health & Biotech",
+   "signal": "github",
+   "kind": "stars",
+   "count": 1,
+   "title": "+1 stars across repos (now 1058)",
+   "url": "https://github.com/causaly",
+   "date": "2026-12-07",
+   "detail": ""
+  },
+  {
+   "company_id": "GRDT-046",
+   "company": "Bota Systems",
+   "category": "Robotics & Drones",
    "signal": "jobs",
    "kind": "closed_role",
    "count": 1,
-   "title": "Role closed: Staff Software Engineer - Agentic Workflows",
-   "url": "https://jobs.ashbyhq.com/causaly/99f31334-aef3-4e52-a969-1a2a08368016",
-   "date": "2026-11-30",
+   "title": "Role closed: Junior Embedded Systems & Electronic Engineer",
+   "url": "https://bota-systems-ag.breezy.hr/p/4e0087cbf6b4-junior-embedded-systems-electronic-engineer",
+   "date": "2026-12-07",
    "detail": "no longer listed"
   },
   {
-   "company_id": "GRDT-013",
-   "company": "Bitloops",
+   "company_id": "GRDT-020",
+   "company": "Axelera AI",
+   "category": "Semiconductors & Hardware",
+   "signal": "github",
+   "kind": "stars",
+   "count": 4,
+   "title": "+4 stars across repos (now 209)",
+   "url": "https://github.com/axelera-ai-hub",
+   "date": "2026-12-07",
+   "detail": ""
+  },
+  {
+   "company_id": "GRDT-020",
+   "company": "Axelera AI",
+   "category": "Semiconductors & Hardware",
+   "signal": "jobs",
+   "kind": "closed_role",
+   "count": 1,
+   "title": "Role closed: Developer Relations and Community Manager",
+   "url": "https://jobs.ashbyhq.com/axelera/f3749590-0c0a-424b-a714-19bb82d1e321",
+   "date": "2026-12-07",
+   "detail": "no longer listed"
+  },
+  {
+   "company_id": "GRDT-020",
+   "company": "Axelera AI",
+   "category": "Semiconductors & Hardware",
+   "signal": "jobs",
+   "kind": "closed_role",
+   "count": 1,
+   "title": "Role closed: Partner Marketing Manager, Global Accounts",
+   "url": "https://jobs.ashbyhq.com/axelera/06e3a556-7131-4b1b-b6e2-1892e81a28b2",
+   "date": "2026-12-07",
+   "detail": "no longer listed"
+  },
+  {
+   "company_id": "GRDT-043",
+   "company": "Achira AI",
+   "category": "Health & Biotech",
+   "signal": "jobs",
+   "kind": "closed_role",
+   "count": 1,
+   "title": "Role closed: People Operations Manager",
+   "url": "https://jobs.ashbyhq.com/achira/9314b18b-c0ef-4125-a2a2-5fb1e9329b3c",
+   "date": "2026-12-07",
+   "detail": "no longer listed"
+  },
+  {
+   "company_id": "GRDT-020",
+   "company": "Axelera AI",
+   "category": "Semiconductors & Hardware",
+   "signal": "github",
+   "kind": "commits",
+   "count": 3,
+   "title": "3 commits to wingman",
+   "url": "https://github.com/axelera-ai-hub/wingman/commit/d93d76fe167b2a0ffb243294f7fa68363a73ce0e",
+   "date": "2026-12-06",
+   "detail": "latest: release(release): publish v1.8.9 release only repository"
+  },
+  {
+   "company_id": "GRDT-084",
+   "company": "SolidKosmos",
+   "category": "Semiconductors & Hardware",
+   "signal": "github",
+   "kind": "commits",
+   "count": 24,
+   "title": "24 commits to sk-raft-client",
+   "url": "https://github.com/solidkosmos/sk-raft-client/commit/86984a0ef8958a4a794fc56f59cd3ae8cccbb89c",
+   "date": "2026-12-04",
+   "detail": "latest: Merge pull request #22 from solidkosmos/dev"
+  },
+  {
+   "company_id": "GRDT-014",
+   "company": "Satori Analytics",
+   "category": "AI & Machine Learning",
+   "signal": "jobs",
+   "kind": "new_role",
+   "count": 1,
+   "title": "New role: Data Scientist",
+   "url": "https://apply.workable.com/j/622205B002",
+   "date": "2026-12-04",
+   "detail": "Athens, Greece"
+  },
+  {
+   "company_id": "GRDT-031",
+   "company": "Hack The Box",
+   "category": "Space & Defense",
+   "signal": "github",
+   "kind": "commits",
+   "count": 3,
+   "title": "3 commits to laravel-iam-auth",
+   "url": "https://github.com/hackthebox/laravel-iam-auth/commit/0e61d6206469c26e612aafc3add88b4e6a9fed5e",
+   "date": "2026-12-04",
+   "detail": "latest: docs(changelog): add 3.1.0 compare link (#20)"
+  },
+  {
+   "company_id": "GRDT-020",
+   "company": "Axelera AI",
+   "category": "Semiconductors & Hardware",
+   "signal": "jobs",
+   "kind": "new_role",
+   "count": 1,
+   "title": "New role: Senior Test Engineer",
+   "url": "https://jobs.ashbyhq.com/axelera/c95abee9-4fdc-4d07-8b63-8e379c634032",
+   "date": "2026-12-04",
+   "detail": "Bristol (on-site)"
+  },
+  {
+   "company_id": "GRDT-020",
+   "company": "Axelera AI",
+   "category": "Semiconductors & Hardware",
+   "signal": "jobs",
+   "kind": "new_role",
+   "count": 1,
+   "title": "New role: Staff Qualification Engineer",
+   "url": "https://jobs.ashbyhq.com/axelera/0c5709e3-e4b9-4a25-a013-ada3e9a024ee",
+   "date": "2026-12-04",
+   "detail": "Bristol (on-site)"
+  },
+  {
+   "company_id": "GRDT-043",
+   "company": "Achira AI",
+   "category": "Health & Biotech",
+   "signal": "jobs",
+   "kind": "new_role",
+   "count": 1,
+   "title": "New role: Machine Learning Research Scientist (MLRS) - AI for Chemistry",
+   "url": "https://jobs.ashbyhq.com/achira/498866ec-90a2-4240-81f0-d180d6335ed0",
+   "date": "2026-12-04",
+   "detail": "San Francisco Office"
+  },
+  {
+   "company_id": "GRDT-043",
+   "company": "Achira AI",
+   "category": "Health & Biotech",
+   "signal": "jobs",
+   "kind": "new_role",
+   "count": 1,
+   "title": "New role: Machine Learning Research Engineer (MLRE) — Data",
+   "url": "https://jobs.ashbyhq.com/achira/b555c17a-789e-445c-95e4-dd1ebf83f0d6",
+   "date": "2026-12-04",
+   "detail": "San Francisco Office"
+  },
+  {
+   "company_id": "GRDT-043",
+   "company": "Achira AI",
+   "category": "Health & Biotech",
+   "signal": "jobs",
+   "kind": "new_role",
+   "count": 1,
+   "title": "New role: Internship - Expression of Interest",
+   "url": "https://jobs.ashbyhq.com/achira/54d4c7fa-0668-4680-a654-87518e548d6a",
+   "date": "2026-12-03",
+   "detail": "San Francisco Office"
+  },
+  {
+   "company_id": "GRDT-043",
+   "company": "Achira AI",
+   "category": "Health & Biotech",
+   "signal": "jobs",
+   "kind": "new_role",
+   "count": 1,
+   "title": "New role: Future Roles – Expression of Interest",
+   "url": "https://jobs.ashbyhq.com/achira/82e633fe-6841-4ce2-a3c6-8793facaceca",
+   "date": "2026-12-03",
+   "detail": "San Francisco Office"
+  },
+  {
+   "company_id": "GRDT-016",
+   "company": "TileDB (rebranded Tile.ai)",
    "category": "AI & Machine Learning",
    "signal": "github",
-   "kind": "stars",
-   "count": 3,
-   "title": "+3 stars across repos (now 2098)",
-   "url": "https://github.com/bitloops",
-   "date": "2026-11-30",
-   "detail": ""
+   "kind": "commits",
+   "count": 6,
+   "title": "6 commits to tiledb-vcf-feedstock",
+   "url": "https://github.com/TileDB-Inc/tiledb-vcf-feedstock/commit/a10107f8bb117f60a38d6a8d6cbbc184a7c05828",
+   "date": "2026-12-02",
+   "detail": "latest: Merge pull request #160 from jdblischak/drop-old-py"
   },
   {
    "company_id": "GRDT-020",
@@ -141,83 +417,35 @@
    "category": "Semiconductors & Hardware",
    "signal": "github",
    "kind": "commits",
-   "count": 3,
-   "title": "3 commits to aisbc.axelera-doc",
-   "url": "https://github.com/axelera-ai-hub/aisbc.axelera-doc/commit/5eb177b217a9b042d99801be2e9ef5c7786da2f2",
-   "date": "2026-11-30",
-   "detail": "latest: flashing: Use wic when moving to different partition layout"
+   "count": 2,
+   "title": "2 commits to axelerate-labs",
+   "url": "https://github.com/axelera-ai-hub/axelerate-labs/commit/4a381d302908ff09f8e0b77cd449c1cbfa0d6d49",
+   "date": "2026-12-02",
+   "detail": "latest: Revise README"
   },
   {
-   "company_id": "GRDT-020",
-   "company": "Axelera AI",
-   "category": "Semiconductors & Hardware",
-   "signal": "github",
-   "kind": "stars",
-   "count": 5,
-   "title": "+5 stars across repos (now 200)",
-   "url": "https://github.com/axelera-ai-hub",
-   "date": "2026-11-30",
-   "detail": ""
-  },
-  {
-   "company_id": "GRDT-020",
-   "company": "Axelera AI",
-   "category": "Semiconductors & Hardware",
-   "signal": "jobs",
-   "kind": "closed_role",
-   "count": 1,
-   "title": "Role closed: SwissChips Connect - recruiting registration form",
-   "url": "https://jobs.ashbyhq.com/axelera/ec5f231d-3525-4ce6-8db0-76ed170433e8",
-   "date": "2026-11-30",
-   "detail": "no longer listed"
-  },
-  {
-   "company_id": "GRDT-023",
-   "company": "WeatherXM",
-   "category": "Energy & Climate Tech",
+   "company_id": "GRDT-016",
+   "company": "TileDB (rebranded Tile.ai)",
+   "category": "AI & Machine Learning",
    "signal": "github",
    "kind": "commits",
-   "count": 8,
-   "title": "8 commits to web-flasher",
-   "url": "https://github.com/WeatherXM/web-flasher/commit/ccdc481918ce9613c70afb094b5826e35dea2d95",
-   "date": "2026-11-29",
-   "detail": "latest: feat(ws2001): publish V5.3 preview (drop V5.2), update docs, add BLE commands page"
+   "count": 1,
+   "title": "1 commit to conda-forge-nightly-controller",
+   "url": "https://github.com/TileDB-Inc/conda-forge-nightly-controller/commit/72dae7aa6912ff31639e09c8304b6859ad7c0392",
+   "date": "2026-12-01",
+   "detail": "latest: Activity to enable GitHub Actions worfklows"
   },
   {
-   "company_id": "GRDT-020",
-   "company": "Axelera AI",
-   "category": "Semiconductors & Hardware",
+   "company_id": "GRDT-031",
+   "company": "Hack The Box",
+   "category": "Space & Defense",
    "signal": "github",
    "kind": "commits",
-   "count": 4,
-   "title": "4 commits to wingman",
-   "url": "https://github.com/axelera-ai-hub/wingman/commit/a44928487ce1e4b5b8b51f4ef9085f34a70249a8",
-   "date": "2026-11-28",
-   "detail": "latest: release(release): publish v1.8.6 release only repository"
-  },
-  {
-   "company_id": "GRDT-023",
-   "company": "WeatherXM",
-   "category": "Energy & Climate Tech",
-   "signal": "press",
-   "kind": "press",
    "count": 1,
-   "title": "WeatherXM Price (WXM/USD) Today | Live Price, Market Cap & Chart",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1hZ2RWNEJZX19GVUw0eFdkQnBHLXVwaWktdmVKaG4wTXA1X0ZfSzB2U2hGTWRxNkxmTzdNTmJsVmpWUmtRZHkyNFdxRWkycndjbnRocQ?oc=5",
-   "date": "2026-11-27",
-   "detail": "Binance"
-  },
-  {
-   "company_id": "GRDT-022",
-   "company": "SolidWatts",
-   "category": "Semiconductors & Hardware",
-   "signal": "press",
-   "kind": "press",
-   "count": 1,
-   "title": "SolidWatts brings semiconductors to industrial heating",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOTTlVbExxbklaRnVvVTlOT2ktUGc1TGRfOFR5aDhqeTNKbjFzQi10M3lBbjgwUFI0RzBNdjBOZ045R2ZuczJ3ZVpJbUpXTFlvWFl2bDlUTFhFZmloaXJTLWJndzdEWGRTVkc3VFk2bW51a2xZYU9jamRKamNTOUhqQTNCemRUQ3pHYXVrN3BBNGl2QQ?oc=5",
-   "date": "2026-11-27",
-   "detail": "Dealroom"
+   "title": "1 commit to Hackster",
+   "url": "https://github.com/hackthebox/Hackster/commit/707b6719fd2c6a22466cc2072e84b5caf54a1a99",
+   "date": "2026-12-01",
+   "detail": "latest: Update CODEOWNERS to include new contributors"
   },
   {
    "company_id": "GRDT-020",
@@ -226,21 +454,9 @@
    "signal": "jobs",
    "kind": "new_role",
    "count": 1,
-   "title": "New role: Logistics Lead - 3PL Management",
-   "url": "https://jobs.ashbyhq.com/axelera/a649edbb-8c8b-4da0-af32-4c65b6640f6f",
-   "date": "2026-11-27",
-   "detail": "Eindhoven (hybrid)"
-  },
-  {
-   "company_id": "GRDT-020",
-   "company": "Axelera AI",
-   "category": "Semiconductors & Hardware",
-   "signal": "jobs",
-   "kind": "new_role",
-   "count": 1,
-   "title": "New role: Sales Director – AI Infrastructure & Enterprise (Northern Europe)",
-   "url": "https://jobs.ashbyhq.com/axelera/409cbf98-c5e4-4703-bfcd-a5f4e31e078f",
-   "date": "2026-11-27",
+   "title": "New role: Product Marketing Director - AI Infrastructure & Enterprise",
+   "url": "https://jobs.ashbyhq.com/axelera/764ba33a-a735-466d-8a18-9b5d59a4e5c8",
+   "date": "2026-12-01",
    "detail": "Hybrid/Remote - Europe (incl. UK)"
   },
   {
@@ -250,226 +466,10 @@
    "signal": "jobs",
    "kind": "new_role",
    "count": 1,
-   "title": "New role: Senior Electrical Engineer - AI Accelerator Boards",
-   "url": "https://jobs.ashbyhq.com/axelera/bfe152b3-9086-4e39-b229-e04d0fadad7c",
-   "date": "2026-11-27",
-   "detail": "Florence (on-site)"
-  },
-  {
-   "company_id": "GRDT-044",
-   "company": "Causaly",
-   "category": "Health & Biotech",
-   "signal": "github",
-   "kind": "commits",
-   "count": 2,
-   "title": "2 commits to html-to-pdf",
-   "url": "https://github.com/causaly/html-to-pdf/commit/3fa6f658338e26004290075022fa5f3f0319ef12",
-   "date": "2026-11-26",
-   "detail": "latest: Merge pull request #83 from causaly/ar-4738-keep-data-images-when-html-to-pdf-renders-a-pdf"
-  },
-  {
-   "company_id": "GRDT-042",
-   "company": "Brainomix",
-   "category": "Health & Biotech",
-   "signal": "press",
-   "kind": "press",
-   "count": 1,
-   "title": "Brainomix to present new research on advanced stroke imaging biomarkers at RSNA 2026",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOR1F6UlZlUmZad2QxZ190eHFicHRGaDBpRDJhSTJPTWJzT005TTJHdXNBeC13WFpDMWdmX3dyQkYwLTBsdHRHcUhJUGFoY0phS2lyamgxNE40TUprN0ZEcDk3UDNIejdBVGN4VUxEM3dqeXJxRFh1b3drbG42cG8xWWZQUjU5RHR5MEhJYmZsWTBwc29Xc0ZZX0daeU9ZbmZ5LWNFc1FnV1M2UHVrX0NvYVpBeG1zMWZDVXNhWg?oc=5",
-   "date": "2026-11-26",
-   "detail": "NeuroNews International"
-  },
-  {
-   "company_id": "GRDT-023",
-   "company": "WeatherXM",
-   "category": "Energy & Climate Tech",
-   "signal": "github",
-   "kind": "commits",
-   "count": 1,
-   "title": "1 commit to docs",
-   "url": "https://github.com/WeatherXM/docs/commit/6263c3f08d8a41b84e197da2f59c30ca383a7b78",
-   "date": "2026-11-25",
-   "detail": "latest: docs(seo,aeo): GSC-driven Pro API FAQ, WXM price-tracker section & B2B QoD overview (#280)"
-  },
-  {
-   "company_id": "GRDT-001",
-   "company": "Perceptual Robotics",
-   "category": "Robotics & Drones",
-   "signal": "press",
-   "kind": "press",
-   "count": 1,
-   "title": "Από τα drones στην τεχνητή νοημοσύνη: Το στοίχημα της Perceptual Robotics για τη βιομηχανία",
-   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPU2w4enhIVkFCc3ByMW11N09mR09EVnViVU1DUnROTjlpcmJ3emRsMENUMHhteDEwZ1ZGd3JtNno3blFwNmNzTTBOd2NzLWVmaVk4Z0xFcFhXV0NLd29XU3VHYWsyQ0F5VlNJU1lYbkRocjRKSm0zdzJ6Mm9ZR2lKX0lvNEZmb1dnSHBaZHZzY2dDQ1oxdDhsWWhjZUNyUXpyQmFnQXRiQnAtOEJPdTZ3NldaMFktZ2pZRGJfWVNYNUpLejBHQkxDdmE2a0YtMHNPZWR4alFfMVA?oc=5",
-   "date": "2026-11-25",
-   "detail": "Epixeiro"
-  },
-  {
-   "company_id": "GRDT-031",
-   "company": "Hack The Box",
-   "category": "Space & Defense",
-   "signal": "github",
-   "kind": "commits",
-   "count": 1,
-   "title": "1 commit to typesense-helm",
-   "url": "https://github.com/hackthebox/typesense-helm/commit/a7872f0c18e6fbfb5040d6cd48b4be2d9d832f4f",
-   "date": "2026-11-25",
-   "detail": "latest: fix: keep peer hostnames under Typesense's 64-character limit (#15)"
-  },
-  {
-   "company_id": "GRDT-031",
-   "company": "Hack The Box",
-   "category": "Space & Defense",
-   "signal": "github",
-   "kind": "commits",
-   "count": 3,
-   "title": "3 commits to terraform-provider-mailgun",
-   "url": "https://github.com/hackthebox/terraform-provider-mailgun/commit/28cb4a7e68d0dcdf82638daa01ce7abe50938486",
-   "date": "2026-11-25",
-   "detail": "latest: docs(changelog): prepare v1.3.0 (#120)"
-  },
-  {
-   "company_id": "GRDT-020",
-   "company": "Axelera AI",
-   "category": "Semiconductors & Hardware",
-   "signal": "github",
-   "kind": "commits",
-   "count": 2,
-   "title": "2 commits to ax-inference-server",
-   "url": "https://github.com/axelera-ai-hub/ax-inference-server/commit/bf27075047ee0f40f2af25a7eecff0480898151b",
-   "date": "2026-11-25",
-   "detail": "latest: Add explainer video"
-  },
-  {
-   "company_id": "GRDT-016",
-   "company": "TileDB (rebranded Tile.ai)",
-   "category": "AI & Machine Learning",
-   "signal": "github",
-   "kind": "commits",
-   "count": 2,
-   "title": "2 commits to tiledb-vcf-feedstock",
-   "url": "https://github.com/TileDB-Inc/tiledb-vcf-feedstock/commit/21c07405550910415a5fe217486f46e36baf62f9",
-   "date": "2026-11-24",
-   "detail": "latest: Merge pull request #161 from TileDB-Inc/alancleary/pin-vcf-region"
-  },
-  {
-   "company_id": "GRDT-016",
-   "company": "TileDB (rebranded Tile.ai)",
-   "category": "AI & Machine Learning",
-   "signal": "github",
-   "kind": "commits",
-   "count": 1,
-   "title": "1 commit to TileDB-VCF",
-   "url": "https://github.com/TileDB-Inc/TileDB-VCF/commit/f7e575a23ca0525f259781d416e7ea319474f09f",
-   "date": "2026-11-24",
-   "detail": "latest: Pinned the test config's bucket region (#904)"
-  },
-  {
-   "company_id": "GRDT-031",
-   "company": "Hack The Box",
-   "category": "Space & Defense",
-   "signal": "press",
-   "kind": "press",
-   "count": 1,
-   "title": "Hack The Box Wins Multiple 2026 Cybersecurity Industry Awards for Advancing Cybersecurity Workforce Readiness",
-   "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQYW8yU1pZMUlVWG1RWThTWUwxZ2twNk9zN0Z5bi1EYXBmSUtJY3JJSGE5ZzBUdmpJRHRZb29ZZGt1VmRweTZwR0JKYkRXUUF2WUVtQnZkWEhOY3dCV29SSXg3VlZBWEx0T2diTThRUmh3ZWVDdFNwR241YUhWelpEQXdJeHlvM2hHSnZuWDVtSWFCUkRMcGZ3NkpFRWNFTjhIYU1rUm1rM1Q1VFJ4eGp1NmxqVDlEc3ZydXVnbFR3dlZtYWY5cHFMZDZLUjZabmxkZnk4Q0dKckgwWV9lTFpuYUo0cWRKZXRqN0Fyc0UwVkw5RmNxR1BVeXpB?oc=5",
-   "date": "2026-11-24",
-   "detail": "Business Wire"
-  },
-  {
-   "company_id": "GRDT-031",
-   "company": "Hack The Box",
-   "category": "Space & Defense",
-   "signal": "jobs",
-   "kind": "new_role",
-   "count": 1,
-   "title": "New role: Senior Elixir Engineer",
-   "url": "https://apply.workable.com/j/8F60385E9A",
-   "date": "2026-11-24",
-   "detail": "Greece; Germany; Romania; Poland; Sweden"
-  },
-  {
-   "company_id": "GRDT-086",
-   "company": "EMTech Space",
-   "category": "Space & Defense",
-   "signal": "press",
-   "kind": "press",
-   "count": 1,
-   "title": "Greek company Emtech Space exports space technology to the UK",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOenJEZ194LWQzZUhiSFFfMks0ZHRlNENVUEo0X2k3bklOVEIzNWR2V1hOYUNVbUNwZjVOYTZQRWpEWm5acksxakh4QThGaHAxdHRoR1hCejViRkVRYXBnMmFqVm96b2xGUUJkWFF0enRKaW43WWlsNEZocHIwQ0RHLTIyWGMzYmNac1JhT2EtV0M4Vnl6dk5rclhSZGd1a1ZDMzl0N1pCYVBOUQ?oc=5",
-   "date": "2026-11-24",
-   "detail": "η ναυτεμπορικη"
-  },
-  {
-   "company_id": "GRDT-086",
-   "company": "EMTech Space",
-   "category": "Space & Defense",
-   "signal": "press",
-   "kind": "press",
-   "count": 1,
-   "title": "Open Cosmos – EMTECH SPACE: Ελληνική, διαστημική τεχνολογία!",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOR1F3Z2RzY1dwazJZd3hobXJUUDlaQ3VYQnFYYm5KaEtJUm9fV2lheUlaYW9NS25rVFU1aVZKc1hWVXlQNms0YmVjWHlpWlQxWWNjUGJnYUVRaFJaR0V5T1EwRHhKalJFdk9hZDlJTTVOVWZBdXZWTkFDcTE3cVRfUS1nMzIyek12Mk9nTzhB?oc=5",
-   "date": "2026-11-24",
-   "detail": "Defence-point.gr"
-  },
-  {
-   "company_id": "GRDT-086",
-   "company": "EMTech Space",
-   "category": "Space & Defense",
-   "signal": "press",
-   "kind": "press",
-   "count": 1,
-   "title": "Η ελληνική Emtech Space εξάγει διαστημική τεχνολογία στο Ηνωμένο Βασίλειο",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNUE1qRDI5NHpmU2Ytbkx5VklHQzMzUzdpMjAyendudWZHWlR6bWNDZ1Z3R1RFZl9NaElacVBwSFNfdFFFWWZfcS1mUHJCRmp2OFZjN1o1SS1QUkZud05fdEw5NTB6MEpzMGtGRDgtOWpobUhlNXVCOHJwb012RTB4VGppbk1XcnphMVVjVHFFMmJfT1p5MWhQby16bjlGUnlXM1hxdGJUcHJiVGNDd0EydFlqTlNPQllITWdhRg?oc=5",
-   "date": "2026-11-24",
-   "detail": "η ναυτεμπορικη"
-  },
-  {
-   "company_id": "GRDT-044",
-   "company": "Causaly",
-   "category": "Health & Biotech",
-   "signal": "jobs",
-   "kind": "new_role",
-   "count": 1,
-   "title": "New role: IT Engineer",
-   "url": "https://jobs.ashbyhq.com/causaly/0be80b07-5bf4-4f29-9301-8a254ce84cb7",
-   "date": "2026-11-24",
-   "detail": "London"
-  },
-  {
-   "company_id": "GRDT-046",
-   "company": "Bota Systems",
-   "category": "Robotics & Drones",
-   "signal": "jobs",
-   "kind": "new_role",
-   "count": 1,
-   "title": "New role: Production Lead",
-   "url": "https://bota-systems-ag.breezy.hr/p/4b76219793d9-production-lead",
-   "date": "2026-11-24",
-   "detail": "Athens, GR"
-  },
-  {
-   "company_id": "GRDT-020",
-   "company": "Axelera AI",
-   "category": "Semiconductors & Hardware",
-   "signal": "press",
-   "kind": "press",
-   "count": 1,
-   "title": "Axelera AI Seeks $400M to Challenge Nvidia Dominance",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQRHlKTXRONHJvQmFpUURIRXFFSS16NnFCME5TSXNQaWI3ekowSWR6MXZjTmVzdy1BNUxzcW5XaW1wYzU4TWNSR2Q4YkFNdWw1amY1dDlJcFZkb0dEcW90NGpqUmhJa0JhNEFpaDdLUEl0ZkxqN2k1SUoxNF9LTW4yR1c5SzBkNE9aQXU0UHcyZmY?oc=5",
-   "date": "2026-11-24",
-   "detail": "n24.com.tr"
-  },
-  {
-   "company_id": "GRDT-020",
-   "company": "Axelera AI",
-   "category": "Semiconductors & Hardware",
-   "signal": "press",
-   "kind": "press",
-   "count": 1,
-   "title": "Axelera AI seeks $400 million as chipmaker expands AI semiconductor development",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPMlRTM0RscjZYZU45dlNSWl9XVkFCVnVVNHdxWWRMREw1UGpMODlqUVpSTnVtVHF5aVcyWDNGSWFTUmU3M1dzVjZiV0pHTGZBekstYWVfRl9oNlFGYU5BNmFZX0ZQMFNBeHlrc1VLWEpJLVpuM2xaRXNYdUZCdzdmYU9sYnQwVm1tQzdfNWR3RGF1TDBxQnc?oc=5",
-   "date": "2026-11-24",
-   "detail": "Traders Union"
+   "title": "New role: Product Manager/Director - AI Inference Accelerators",
+   "url": "https://jobs.ashbyhq.com/axelera/fbf534ab-87da-4ed2-8578-35bc8e9ef0ac",
+   "date": "2026-12-01",
+   "detail": "Hybrid/Remote - Europe (incl. UK)"
   },
   {
    "company_id": "GRDT-020",
@@ -478,22 +478,10 @@
    "signal": "github",
    "kind": "new_repo",
    "count": 1,
-   "title": "New public repo ax-inference-server",
-   "url": "https://github.com/axelera-ai-hub/ax-inference-server",
-   "date": "2026-11-19",
-   "detail": "[EXPERIMENTAL] AxInferenceServer is built on the Voyager® SDK for Axelera AI hardware. It combines high-performance inference pipelines and serving with efficient gRPC and OpenAI-compatible client API"
-  },
-  {
-   "company_id": "GRDT-016",
-   "company": "TileDB (rebranded Tile.ai)",
-   "category": "AI & Machine Learning",
-   "signal": "github",
-   "kind": "new_repo",
-   "count": 1,
-   "title": "New public repo jupyterhub",
-   "url": "https://github.com/TileDB-Inc/jupyterhub",
-   "date": "2022-11-07",
-   "detail": "dev branch for jupyterhub"
+   "title": "New public repo axelerate-labs",
+   "url": "https://github.com/axelera-ai-hub/axelerate-labs",
+   "date": "2026-02-24",
+   "detail": "[EXPERIMENTAL] Axelerate Labs offers ready-to-run models for Axelera AI hardware, built on top of the Voyager SDK. Each model is self-contained with its own documentation and requirements."
   }
  ],
  "companies": [
@@ -511,20 +499,20 @@
    "github_org": "",
    "careers_url": "https://apply.workable.com/perceptual-robotics/",
    "jobs_source": "workable",
-   "jobs_error": "",
-   "open_roles": 0,
+   "jobs_error": "job board did not answer",
+   "open_roles": null,
    "repos": 0,
    "stars": 0,
    "last_push": "",
    "github_error": "",
-   "news_error": "",
+   "news_error": "en: HTTP 503; el: HTTP 503",
    "grants_error": "",
    "eu_projects": 0,
    "eu_contribution": 0.0,
    "latest_grant": null,
    "latest_funding": null,
-   "momentum": 1.0,
-   "rank": 11
+   "momentum": 0.5,
+   "rank": 16
   },
   {
    "company_id": "GRDT-002",
@@ -544,16 +532,16 @@
    "open_roles": null,
    "repos": 8,
    "stars": 7,
-   "last_push": "2026-11-23",
+   "last_push": "2026-12-04",
    "github_error": "",
-   "news_error": "",
+   "news_error": "en: HTTP 503; el: HTTP 503",
    "grants_error": "",
    "eu_projects": 0,
    "eu_contribution": 0.0,
    "latest_grant": null,
    "latest_funding": null,
    "momentum": 0.0,
-   "rank": 27
+   "rank": 24
   },
   {
    "company_id": "GRDT-003",
@@ -576,14 +564,14 @@
    "stars": 0,
    "last_push": "",
    "github_error": "",
-   "news_error": "",
+   "news_error": "en: HTTP 503; el: HTTP 503",
    "grants_error": "",
    "eu_projects": 0,
    "eu_contribution": 0.0,
    "latest_grant": null,
    "latest_funding": null,
    "momentum": 0.0,
-   "rank": 57
+   "rank": 55
   },
   {
    "company_id": "GRDT-004",
@@ -605,14 +593,14 @@
    "stars": 0,
    "last_push": "",
    "github_error": "",
-   "news_error": "",
+   "news_error": "en: HTTP 503; el: HTTP 503",
    "grants_error": "",
    "eu_projects": 0,
    "eu_contribution": 0.0,
    "latest_grant": null,
    "latest_funding": null,
-   "momentum": 0.12,
-   "rank": 25
+   "momentum": 0.0,
+   "rank": 68
   },
   {
    "company_id": "GRDT-005",
@@ -632,14 +620,14 @@
    "stars": 0,
    "last_push": "",
    "github_error": "",
-   "news_error": "",
+   "news_error": "en: HTTP 503; el: HTTP 503",
    "grants_error": "",
    "eu_projects": 0,
    "eu_contribution": 0.0,
    "latest_grant": null,
    "latest_funding": null,
    "momentum": 0.0,
-   "rank": 61
+   "rank": 59
   },
   {
    "company_id": "GRDT-006",
@@ -661,14 +649,14 @@
    "stars": 0,
    "last_push": "",
    "github_error": "",
-   "news_error": "",
+   "news_error": "en: HTTP 503; el: HTTP 503",
    "grants_error": "",
    "eu_projects": 0,
    "eu_contribution": 0.0,
    "latest_grant": null,
    "latest_funding": null,
    "momentum": 0.0,
-   "rank": 32
+   "rank": 29
   },
   {
    "company_id": "GRDT-007",
@@ -688,14 +676,14 @@
    "stars": 0,
    "last_push": "",
    "github_error": "",
-   "news_error": "",
+   "news_error": "en: HTTP 503; el: HTTP 503",
    "grants_error": "",
    "eu_projects": 0,
    "eu_contribution": 0.0,
    "latest_grant": null,
    "latest_funding": null,
    "momentum": 0.0,
-   "rank": 43
+   "rank": 41
   },
   {
    "company_id": "GRDT-008",
@@ -715,14 +703,14 @@
    "stars": 0,
    "last_push": "",
    "github_error": "",
-   "news_error": "",
+   "news_error": "en: HTTP 503; el: HTTP 503",
    "grants_error": "",
    "eu_projects": 0,
    "eu_contribution": 0.0,
    "latest_grant": null,
    "latest_funding": null,
    "momentum": 0.0,
-   "rank": 28
+   "rank": 25
   },
   {
    "company_id": "GRDT-009",
@@ -742,14 +730,14 @@
    "stars": 0,
    "last_push": "",
    "github_error": "",
-   "news_error": "",
+   "news_error": "en: HTTP 503; el: HTTP 503",
    "grants_error": "",
    "eu_projects": 0,
    "eu_contribution": 0.0,
    "latest_grant": null,
    "latest_funding": null,
    "momentum": 0.0,
-   "rank": 62
+   "rank": 60
   },
   {
    "company_id": "GRDT-010",
@@ -769,14 +757,14 @@
    "stars": 0,
    "last_push": "",
    "github_error": "",
-   "news_error": "",
+   "news_error": "en: HTTP 503; el: HTTP 503",
    "grants_error": "",
    "eu_projects": 0,
    "eu_contribution": 0.0,
    "latest_grant": null,
    "latest_funding": null,
-   "momentum": 0.25,
-   "rank": 18
+   "momentum": 0.12,
+   "rank": 20
   },
   {
    "company_id": "GRDT-011",
@@ -796,14 +784,14 @@
    "stars": 0,
    "last_push": "",
    "github_error": "",
-   "news_error": "",
+   "news_error": "en: HTTP 503; el: HTTP 503",
    "grants_error": "",
    "eu_projects": 0,
    "eu_contribution": 0.0,
    "latest_grant": null,
    "latest_funding": null,
    "momentum": 0.0,
-   "rank": 68
+   "rank": 67
   },
   {
    "company_id": "GRDT-012",
@@ -821,18 +809,18 @@
    "jobs_source": "careers_page",
    "jobs_error": "",
    "open_roles": null,
-   "repos": 5,
+   "repos": 4,
    "stars": 9,
-   "last_push": "2026-11-11",
+   "last_push": "2026-12-07",
    "github_error": "",
-   "news_error": "",
+   "news_error": "en: HTTP 503; el: HTTP 503",
    "grants_error": "",
    "eu_projects": 0,
    "eu_contribution": 0.0,
    "latest_grant": null,
    "latest_funding": null,
-   "momentum": 0.25,
-   "rank": 20
+   "momentum": 1.12,
+   "rank": 10
   },
   {
    "company_id": "GRDT-013",
@@ -852,14 +840,14 @@
    "stars": 2098,
    "last_push": "2026-11-14",
    "github_error": "",
-   "news_error": "",
+   "news_error": "en: HTTP 503; el: HTTP 503",
    "grants_error": "",
    "eu_projects": 0,
    "eu_contribution": 0.0,
    "latest_grant": null,
    "latest_funding": null,
    "momentum": 0.0,
-   "rank": 35
+   "rank": 32
   },
   {
    "company_id": "GRDT-014",
@@ -876,17 +864,17 @@
    "jobs_error": "",
    "open_roles": 8,
    "repos": 28,
-   "stars": 31,
-   "last_push": "2026-11-27",
+   "stars": 33,
+   "last_push": "2026-12-04",
    "github_error": "",
-   "news_error": "",
+   "news_error": "en: HTTP 503; el: HTTP 503",
    "grants_error": "",
    "eu_projects": 0,
    "eu_contribution": 0.0,
    "latest_grant": null,
    "latest_funding": null,
-   "momentum": 0.38,
-   "rank": 17
+   "momentum": 1.12,
+   "rank": 11
   },
   {
    "company_id": "GRDT-015",
@@ -906,14 +894,14 @@
    "stars": 2,
    "last_push": "2024-10-16",
    "github_error": "",
-   "news_error": "",
+   "news_error": "en: HTTP 503; el: HTTP 503",
    "grants_error": "",
    "eu_projects": 0,
    "eu_contribution": 0.0,
    "latest_grant": null,
    "latest_funding": null,
-   "momentum": 0.25,
-   "rank": 19
+   "momentum": 0.12,
+   "rank": 21
   },
   {
    "company_id": "GRDT-016",
@@ -932,22 +920,17 @@
    "jobs_error": "",
    "open_roles": null,
    "repos": 100,
-   "stars": 3014,
-   "last_push": "2026-11-30",
+   "stars": 3015,
+   "last_push": "2026-12-07",
    "github_error": "",
-   "news_error": "",
+   "news_error": "en: HTTP 503; el: HTTP 503",
    "grants_error": "",
    "eu_projects": 0,
    "eu_contribution": 0.0,
    "latest_grant": null,
-   "latest_funding": {
-    "title": "TileDB Rebrands as Tile.ai, Names George Llado CEO and Raises Strategic Funding",
-    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQMGtrSnd0Nkdqa08yd3lKZ1RrcVFtSzhzR29aamFmTk1FQnVwNF9iTl9lV21jT3JTLVRHZ3cyRXh6czNsNE1XY2duUzROVzNCWVYwUllqT3lKVmg5VmV0QlE2cXRHS0pCRVBWd1Z6OTNKQncxSldDV1JQZGRVRF9YQXFMQkdvWmVZU09SOU9pLUZRd2pfU19WckhCaUdOeHByWnBzVExENUZLNGlYSG85Nm1Id2lwdEk0?oc=5",
-    "date": "2026-09-16",
-    "source": "citybiz"
-   },
+   "latest_funding": null,
    "momentum": 3.88,
-   "rank": 7
+   "rank": 6
   },
   {
    "company_id": "GRDT-017",
@@ -967,14 +950,14 @@
    "stars": 0,
    "last_push": "",
    "github_error": "",
-   "news_error": "",
+   "news_error": "en: HTTP 503; el: HTTP 503",
    "grants_error": "",
    "eu_projects": 0,
    "eu_contribution": 0.0,
    "latest_grant": null,
    "latest_funding": null,
    "momentum": 0.0,
-   "rank": 58
+   "rank": 56
   },
   {
    "company_id": "GRDT-018",
@@ -994,14 +977,14 @@
    "stars": 0,
    "last_push": "2026-11-23",
    "github_error": "",
-   "news_error": "",
+   "news_error": "en: HTTP 503; el: HTTP 503",
    "grants_error": "",
    "eu_projects": 0,
    "eu_contribution": 0.0,
    "latest_grant": null,
    "latest_funding": null,
-   "momentum": 0.0,
-   "rank": 46
+   "momentum": 1.0,
+   "rank": 12
   },
   {
    "company_id": "GRDT-020",
@@ -1016,23 +999,18 @@
    "careers_url": "https://axelera.ai/careers?hsLang=en",
    "jobs_source": "ashby",
    "jobs_error": "",
-   "open_roles": 16,
-   "repos": 17,
-   "stars": 200,
-   "last_push": "2026-11-30",
+   "open_roles": 18,
+   "repos": 18,
+   "stars": 209,
+   "last_push": "2026-12-07",
    "github_error": "",
-   "news_error": "",
+   "news_error": "en: HTTP 503; el: HTTP 429",
    "grants_error": "",
    "eu_projects": 0,
    "eu_contribution": 0.0,
    "latest_grant": null,
-   "latest_funding": {
-    "title": "Axelera AI Funding: $400M Talks After $250M+ Round",
-    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNbng2MnpEV25rVC1wc3lNLXFld21sdE9hRERGdnljVHZIcXNkQnB2WjlydEpveUpxX2RoVXhkSnlTOWNxT3R4S1U4bHRKajJhWjgybkNEeXRTSFRxOUVYYUZpMjdYTVRzdzZHOWlFRWRKNXNfclY1eVFUYXNUY0lXTlFnTnEzWU5vLTcycnBoRFZWcjg?oc=5",
-    "date": "2026-11-23",
-    "source": "shattered.io"
-   },
-   "momentum": 13.38,
+   "latest_funding": null,
+   "momentum": 13.5,
    "rank": 1
   },
   {
@@ -1055,14 +1033,14 @@
    "stars": 6,
    "last_push": "2025-04-24",
    "github_error": "",
-   "news_error": "",
+   "news_error": "en: HTTP 503; el: HTTP 503",
    "grants_error": "",
    "eu_projects": 0,
    "eu_contribution": 0.0,
    "latest_grant": null,
    "latest_funding": null,
    "momentum": 0.0,
-   "rank": 66
+   "rank": 65
   },
   {
    "company_id": "GRDT-022",
@@ -1085,14 +1063,14 @@
    "stars": 0,
    "last_push": "",
    "github_error": "",
-   "news_error": "",
+   "news_error": "en: HTTP 503; el: HTTP 429",
    "grants_error": "",
    "eu_projects": 0,
    "eu_contribution": 0.0,
    "latest_grant": null,
    "latest_funding": null,
-   "momentum": 1.0,
-   "rank": 12
+   "momentum": 0.5,
+   "rank": 17
   },
   {
    "company_id": "GRDT-023",
@@ -1109,17 +1087,17 @@
    "jobs_error": "",
    "open_roles": null,
    "repos": 27,
-   "stars": 78,
-   "last_push": "2026-11-29",
+   "stars": 79,
+   "last_push": "2026-12-07",
    "github_error": "",
-   "news_error": "",
+   "news_error": "en: HTTP 503; el: HTTP 503",
    "grants_error": "",
    "eu_projects": 0,
    "eu_contribution": 0.0,
    "latest_grant": null,
    "latest_funding": null,
-   "momentum": 4.75,
-   "rank": 4
+   "momentum": 5.25,
+   "rank": 3
   },
   {
    "company_id": "GRDT-024",
@@ -1136,19 +1114,19 @@
    "careers_url": "https://www.intelligencia.ai/careers/",
    "jobs_source": "careers_page",
    "jobs_error": "",
-   "open_roles": 1,
+   "open_roles": 2,
    "repos": 0,
    "stars": 0,
    "last_push": "",
    "github_error": "",
-   "news_error": "",
+   "news_error": "en: HTTP 503; el: HTTP 429",
    "grants_error": "",
    "eu_projects": 0,
    "eu_contribution": 0.0,
    "latest_grant": null,
    "latest_funding": null,
-   "momentum": 0.5,
-   "rank": 15
+   "momentum": 1.25,
+   "rank": 9
   },
   {
    "company_id": "GRDT-025",
@@ -1172,14 +1150,14 @@
    "stars": 1,
    "last_push": "2026-06-11",
    "github_error": "",
-   "news_error": "",
+   "news_error": "en: HTTP 503; el: HTTP 429",
    "grants_error": "",
    "eu_projects": 0,
    "eu_contribution": 0.0,
    "latest_grant": null,
    "latest_funding": null,
    "momentum": 0.0,
-   "rank": 52
+   "rank": 50
   },
   {
    "company_id": "GRDT-026",
@@ -1203,14 +1181,14 @@
    "stars": 0,
    "last_push": "",
    "github_error": "",
-   "news_error": "",
+   "news_error": "en: HTTP 503; el: HTTP 503",
    "grants_error": "",
    "eu_projects": 0,
    "eu_contribution": 0.0,
    "latest_grant": null,
    "latest_funding": null,
    "momentum": 0.0,
-   "rank": 30
+   "rank": 27
   },
   {
    "company_id": "GRDT-027",
@@ -1232,19 +1210,14 @@
    "stars": 0,
    "last_push": "",
    "github_error": "",
-   "news_error": "",
+   "news_error": "en: HTTP 503; el: HTTP 503",
    "grants_error": "",
    "eu_projects": 0,
    "eu_contribution": 0.0,
    "latest_grant": null,
-   "latest_funding": {
-    "title": "Anacalypsis Therapeutics: Pre-seed χρηματοδότηση από την Metavallon VC",
-    "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPbV9KaTBjNVUySTFuckZ0Z29sSmI5cTZ3QjVNZDVibG1vTGRRRFVvdkdMNEN3aXdaOWYtemoyNUU3ajFxRXN6aVpkd01teWpWM0pPa1BVejlFQk01UGhFZlFlU3RuTnZ0VklmZG51cVQ2a1gwWjQ1ZzdvT3AwUF9PbjJKbHotTHphSk8tWm1BeWhRdjdvMFZabVRLQXBDVERvWTJ0aU5MblJfYTdqX2xnbWR5cEpuaTBKZE91cFhMcFQwT002R0k1SmpaMWhpMXhEVmF0cmxCSXd4M2pYSzA0TDd0OGxRbldDYkVCdnBuQ0Njcm5tdEpzcw?oc=5",
-    "date": "2026-09-21",
-    "source": "STARTUPPER"
-   },
+   "latest_funding": null,
    "momentum": 0.0,
-   "rank": 29
+   "rank": 26
   },
   {
    "company_id": "GRDT-029",
@@ -1266,14 +1239,14 @@
    "stars": 0,
    "last_push": "",
    "github_error": "",
-   "news_error": "",
+   "news_error": "en: HTTP 503; el: HTTP 429",
    "grants_error": "",
    "eu_projects": 0,
    "eu_contribution": 0.0,
    "latest_grant": null,
    "latest_funding": null,
    "momentum": 0.0,
-   "rank": 47
+   "rank": 44
   },
   {
    "company_id": "GRDT-030",
@@ -1295,14 +1268,14 @@
    "stars": 0,
    "last_push": "",
    "github_error": "",
-   "news_error": "",
+   "news_error": "en: HTTP 503; el: HTTP 503",
    "grants_error": "",
    "eu_projects": 0,
    "eu_contribution": 0.0,
    "latest_grant": null,
    "latest_funding": null,
-   "momentum": 0.5,
-   "rank": 14
+   "momentum": 0.25,
+   "rank": 19
   },
   {
    "company_id": "GRDT-031",
@@ -1319,19 +1292,19 @@
    "careers_url": "https://jobs.hackthebox.com",
    "jobs_source": "workable",
    "jobs_error": "",
-   "open_roles": 18,
+   "open_roles": 17,
    "repos": 28,
    "stars": 1263,
-   "last_push": "2026-11-25",
+   "last_push": "2026-12-07",
    "github_error": "",
-   "news_error": "",
+   "news_error": "en: HTTP 503; el: HTTP 503",
    "grants_error": "",
    "eu_projects": 0,
    "eu_contribution": 0.0,
    "latest_grant": null,
    "latest_funding": null,
-   "momentum": 5.25,
-   "rank": 2
+   "momentum": 4.5,
+   "rank": 4
   },
   {
    "company_id": "GRDT-032",
@@ -1351,14 +1324,14 @@
    "stars": 0,
    "last_push": "",
    "github_error": "",
-   "news_error": "",
+   "news_error": "en: HTTP 503; el: HTTP 503",
    "grants_error": "",
    "eu_projects": 0,
    "eu_contribution": 0.0,
    "latest_grant": null,
    "latest_funding": null,
-   "momentum": 0.25,
-   "rank": 23
+   "momentum": 0.0,
+   "rank": 64
   },
   {
    "company_id": "GRDT-033",
@@ -1378,14 +1351,14 @@
    "stars": 0,
    "last_push": "",
    "github_error": "",
-   "news_error": "",
+   "news_error": "en: HTTP 503; el: HTTP 503",
    "grants_error": "",
    "eu_projects": 0,
    "eu_contribution": 0.0,
    "latest_grant": null,
    "latest_funding": null,
-   "momentum": 0.25,
-   "rank": 22
+   "momentum": 0.12,
+   "rank": 23
   },
   {
    "company_id": "GRDT-034",
@@ -1405,19 +1378,14 @@
    "stars": 16,
    "last_push": "2026-11-10",
    "github_error": "",
-   "news_error": "",
+   "news_error": "en: HTTP 503; el: HTTP 503",
    "grants_error": "",
    "eu_projects": 0,
    "eu_contribution": 0.0,
    "latest_grant": null,
-   "latest_funding": {
-    "title": "Open Cosmos Secures €300M to Build Europe's 192-Satellite LEO Constellation",
-    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1WVnU2RHVfcFFZSGtDOGVTTk83UXZzUjFOU3VONTVWcE9kbXo5dk56eGk3QnpjX3hCc1pSLUIyWnpsX09rLVN3RmpPSG5jdjc4QVlkck5KYUMxLTViRkdZandMY2oyZUYyZzdPWGpnV3dNX2MyYWhyMQ?oc=5",
-    "date": "2026-10-07",
-    "source": "ADS Advance"
-   },
-   "momentum": 0.25,
-   "rank": 21
+   "latest_funding": null,
+   "momentum": 0.12,
+   "rank": 22
   },
   {
    "company_id": "GRDT-037",
@@ -1437,14 +1405,14 @@
    "stars": 0,
    "last_push": "",
    "github_error": "",
-   "news_error": "",
+   "news_error": "en: HTTP 503; el: HTTP 503",
    "grants_error": "",
    "eu_projects": 0,
    "eu_contribution": 0.0,
    "latest_grant": null,
    "latest_funding": null,
    "momentum": 0.0,
-   "rank": 41
+   "rank": 39
   },
   {
    "company_id": "GRDT-038",
@@ -1466,14 +1434,14 @@
    "stars": 0,
    "last_push": "2023-08-08",
    "github_error": "",
-   "news_error": "",
+   "news_error": "en: HTTP 503; el: HTTP 503",
    "grants_error": "",
    "eu_projects": 0,
    "eu_contribution": 0.0,
    "latest_grant": null,
    "latest_funding": null,
-   "momentum": 0.12,
-   "rank": 24
+   "momentum": 0.0,
+   "rank": 38
   },
   {
    "company_id": "GRDT-039",
@@ -1495,14 +1463,14 @@
    "stars": 0,
    "last_push": "",
    "github_error": "",
-   "news_error": "",
+   "news_error": "en: HTTP 503; el: HTTP 503",
    "grants_error": "",
    "eu_projects": 0,
    "eu_contribution": 0.0,
    "latest_grant": null,
    "latest_funding": null,
    "momentum": 0.0,
-   "rank": 33
+   "rank": 30
   },
   {
    "company_id": "GRDT-040",
@@ -1524,14 +1492,14 @@
    "stars": 0,
    "last_push": "",
    "github_error": "",
-   "news_error": "",
+   "news_error": "en: HTTP 503; el: HTTP 503",
    "grants_error": "",
    "eu_projects": 0,
    "eu_contribution": 0.0,
    "latest_grant": null,
    "latest_funding": null,
    "momentum": 0.0,
-   "rank": 34
+   "rank": 31
   },
   {
    "company_id": "GRDT-041",
@@ -1554,14 +1522,14 @@
    "stars": 0,
    "last_push": "",
    "github_error": "",
-   "news_error": "",
+   "news_error": "en: HTTP 503; el: HTTP 503",
    "grants_error": "",
    "eu_projects": 0,
    "eu_contribution": 0.0,
    "latest_grant": null,
    "latest_funding": null,
    "momentum": 0.0,
-   "rank": 42
+   "rank": 40
   },
   {
    "company_id": "GRDT-042",
@@ -1581,14 +1549,14 @@
    "stars": 0,
    "last_push": "",
    "github_error": "",
-   "news_error": "",
+   "news_error": "en: HTTP 503; el: HTTP 503",
    "grants_error": "",
    "eu_projects": 0,
    "eu_contribution": 0.0,
    "latest_grant": null,
    "latest_funding": null,
-   "momentum": 1.12,
-   "rank": 10
+   "momentum": 0.5,
+   "rank": 15
   },
   {
    "company_id": "GRDT-043",
@@ -1603,19 +1571,19 @@
    "careers_url": "https://achira.ai/careers",
    "jobs_source": "ashby",
    "jobs_error": "",
-   "open_roles": 7,
+   "open_roles": 10,
    "repos": 0,
    "stars": 0,
    "last_push": "",
    "github_error": "",
-   "news_error": "",
+   "news_error": "en: HTTP 503; el: HTTP 503",
    "grants_error": "",
    "eu_projects": 0,
    "eu_contribution": 0.0,
    "latest_grant": null,
    "latest_funding": null,
-   "momentum": 0.0,
-   "rank": 26
+   "momentum": 4.0,
+   "rank": 5
   },
   {
    "company_id": "GRDT-044",
@@ -1634,17 +1602,17 @@
    "jobs_error": "",
    "open_roles": 12,
    "repos": 14,
-   "stars": 1057,
-   "last_push": "2026-11-30",
+   "stars": 1058,
+   "last_push": "2026-12-07",
    "github_error": "",
-   "news_error": "",
+   "news_error": "en: HTTP 503; el: HTTP 503",
    "grants_error": "",
    "eu_projects": 0,
    "eu_contribution": 0.0,
    "latest_grant": null,
    "latest_funding": null,
-   "momentum": 4.5,
-   "rank": 6
+   "momentum": 2.12,
+   "rank": 8
   },
   {
    "company_id": "GRDT-045",
@@ -1666,14 +1634,14 @@
    "stars": 0,
    "last_push": "",
    "github_error": "",
-   "news_error": "",
+   "news_error": "en: HTTP 503; el: HTTP 503",
    "grants_error": "",
    "eu_projects": 0,
    "eu_contribution": 0.0,
    "latest_grant": null,
    "latest_funding": null,
    "momentum": 0.0,
-   "rank": 37
+   "rank": 34
   },
   {
    "company_id": "GRDT-046",
@@ -1690,19 +1658,19 @@
    "careers_url": "https://bota-systems-ag.breezy.hr/",
    "jobs_source": "breezy",
    "jobs_error": "",
-   "open_roles": 8,
+   "open_roles": 7,
    "repos": 7,
    "stars": 9,
    "last_push": "2022-08-03",
    "github_error": "",
-   "news_error": "",
+   "news_error": "en: HTTP 503; el: HTTP 503",
    "grants_error": "",
    "eu_projects": 0,
    "eu_contribution": 0.0,
    "latest_grant": null,
    "latest_funding": null,
-   "momentum": 1.62,
-   "rank": 8
+   "momentum": 0.5,
+   "rank": 14
   },
   {
    "company_id": "GRDT-047",
@@ -1724,14 +1692,14 @@
    "stars": 0,
    "last_push": "",
    "github_error": "",
-   "news_error": "",
+   "news_error": "en: HTTP 503; el: HTTP 503",
    "grants_error": "",
    "eu_projects": 0,
    "eu_contribution": 0.0,
    "latest_grant": null,
    "latest_funding": null,
    "momentum": 0.0,
-   "rank": 36
+   "rank": 33
   },
   {
    "company_id": "GRDT-048",
@@ -1753,14 +1721,14 @@
    "stars": 4,
    "last_push": "2023-07-27",
    "github_error": "",
-   "news_error": "",
+   "news_error": "en: HTTP 503; el: HTTP 503",
    "grants_error": "",
    "eu_projects": 0,
    "eu_contribution": 0.0,
    "latest_grant": null,
    "latest_funding": null,
    "momentum": 0.0,
-   "rank": 39
+   "rank": 36
   },
   {
    "company_id": "GRDT-049",
@@ -1782,7 +1750,7 @@
    "stars": 0,
    "last_push": "",
    "github_error": "",
-   "news_error": "",
+   "news_error": "en: HTTP 503; el: HTTP 503",
    "grants_error": "",
    "eu_projects": 0,
    "eu_contribution": 0.0,
@@ -1809,14 +1777,14 @@
    "stars": 132,
    "last_push": "2023-01-26",
    "github_error": "",
-   "news_error": "",
+   "news_error": "en: HTTP 503; el: HTTP 503",
    "grants_error": "",
    "eu_projects": 0,
    "eu_contribution": 0.0,
    "latest_grant": null,
    "latest_funding": null,
    "momentum": 0.0,
-   "rank": 48
+   "rank": 45
   },
   {
    "company_id": "GRDT-051",
@@ -1836,14 +1804,14 @@
    "stars": 0,
    "last_push": "",
    "github_error": "",
-   "news_error": "",
+   "news_error": "en: HTTP 503; el: HTTP 503",
    "grants_error": "",
    "eu_projects": 0,
    "eu_contribution": 0.0,
    "latest_grant": null,
    "latest_funding": null,
    "momentum": 0.0,
-   "rank": 40
+   "rank": 37
   },
   {
    "company_id": "GRDT-056",
@@ -1865,14 +1833,14 @@
    "stars": 0,
    "last_push": "",
    "github_error": "",
-   "news_error": "",
+   "news_error": "en: HTTP 503; el: HTTP 503",
    "grants_error": "",
    "eu_projects": 0,
    "eu_contribution": 0.0,
    "latest_grant": null,
    "latest_funding": null,
    "momentum": 0.0,
-   "rank": 53
+   "rank": 51
   },
   {
    "company_id": "GRDT-057",
@@ -1894,14 +1862,14 @@
    "stars": 0,
    "last_push": "",
    "github_error": "",
-   "news_error": "",
+   "news_error": "en: HTTP 503; el: HTTP 503",
    "grants_error": "",
    "eu_projects": 0,
    "eu_contribution": 0.0,
    "latest_grant": null,
    "latest_funding": null,
    "momentum": 0.0,
-   "rank": 38
+   "rank": 35
   },
   {
    "company_id": "GRDT-059",
@@ -1923,14 +1891,14 @@
    "stars": 0,
    "last_push": "",
    "github_error": "",
-   "news_error": "",
+   "news_error": "en: HTTP 503; el: HTTP 503",
    "grants_error": "",
    "eu_projects": 0,
    "eu_contribution": 0.0,
    "latest_grant": null,
    "latest_funding": null,
    "momentum": 0.0,
-   "rank": 59
+   "rank": 57
   },
   {
    "company_id": "GRDT-063",
@@ -1952,14 +1920,14 @@
    "stars": 0,
    "last_push": "",
    "github_error": "",
-   "news_error": "",
+   "news_error": "en: HTTP 503; el: HTTP 503",
    "grants_error": "",
    "eu_projects": 0,
    "eu_contribution": 0.0,
    "latest_grant": null,
    "latest_funding": null,
    "momentum": 0.0,
-   "rank": 50
+   "rank": 47
   },
   {
    "company_id": "GRDT-064",
@@ -1982,14 +1950,14 @@
    "stars": 0,
    "last_push": "",
    "github_error": "",
-   "news_error": "",
+   "news_error": "en: HTTP 503; el: HTTP 503",
    "grants_error": "",
    "eu_projects": 0,
    "eu_contribution": 0.0,
    "latest_grant": null,
    "latest_funding": null,
-   "momentum": 1.0,
-   "rank": 13
+   "momentum": 0.5,
+   "rank": 18
   },
   {
    "company_id": "GRDT-065",
@@ -2011,14 +1979,14 @@
    "stars": 0,
    "last_push": "",
    "github_error": "",
-   "news_error": "",
+   "news_error": "en: HTTP 503; el: HTTP 503",
    "grants_error": "",
    "eu_projects": 0,
    "eu_contribution": 0.0,
    "latest_grant": null,
    "latest_funding": null,
    "momentum": 0.0,
-   "rank": 51
+   "rank": 48
   },
   {
    "company_id": "GRDT-066",
@@ -2040,14 +2008,14 @@
    "stars": 0,
    "last_push": "",
    "github_error": "",
-   "news_error": "",
+   "news_error": "en: HTTP 503; el: HTTP 503",
    "grants_error": "",
    "eu_projects": 0,
    "eu_contribution": 0.0,
    "latest_grant": null,
    "latest_funding": null,
    "momentum": 0.0,
-   "rank": 56
+   "rank": 54
   },
   {
    "company_id": "GRDT-067",
@@ -2069,14 +2037,14 @@
    "stars": 0,
    "last_push": "",
    "github_error": "",
-   "news_error": "",
+   "news_error": "en: HTTP 503; el: HTTP 503",
    "grants_error": "",
    "eu_projects": 0,
    "eu_contribution": 0.0,
    "latest_grant": null,
    "latest_funding": null,
    "momentum": 0.0,
-   "rank": 54
+   "rank": 52
   },
   {
    "company_id": "GRDT-068",
@@ -2096,14 +2064,14 @@
    "stars": 0,
    "last_push": "",
    "github_error": "",
-   "news_error": "",
+   "news_error": "en: HTTP 503; el: HTTP 503",
    "grants_error": "",
    "eu_projects": 0,
    "eu_contribution": 0.0,
    "latest_grant": null,
    "latest_funding": null,
    "momentum": 0.0,
-   "rank": 49
+   "rank": 46
   },
   {
    "company_id": "GRDT-069",
@@ -2125,14 +2093,14 @@
    "stars": 0,
    "last_push": "",
    "github_error": "",
-   "news_error": "",
+   "news_error": "en: HTTP 503; el: HTTP 503",
    "grants_error": "",
    "eu_projects": 0,
    "eu_contribution": 0.0,
    "latest_grant": null,
    "latest_funding": null,
    "momentum": 0.0,
-   "rank": 44
+   "rank": 42
   },
   {
    "company_id": "GRDT-070",
@@ -2152,14 +2120,14 @@
    "stars": 0,
    "last_push": "",
    "github_error": "",
-   "news_error": "",
+   "news_error": "en: HTTP 503; el: HTTP 503",
    "grants_error": "",
    "eu_projects": 0,
    "eu_contribution": 0.0,
    "latest_grant": null,
    "latest_funding": null,
    "momentum": 0.0,
-   "rank": 63
+   "rank": 61
   },
   {
    "company_id": "GRDT-071",
@@ -2179,14 +2147,14 @@
    "stars": 0,
    "last_push": "",
    "github_error": "",
-   "news_error": "",
+   "news_error": "en: HTTP 503; el: HTTP 503",
    "grants_error": "",
    "eu_projects": 0,
    "eu_contribution": 0.0,
    "latest_grant": null,
    "latest_funding": null,
    "momentum": 0.0,
-   "rank": 31
+   "rank": 28
   },
   {
    "company_id": "GRDT-072",
@@ -2208,14 +2176,14 @@
    "stars": 0,
    "last_push": "",
    "github_error": "",
-   "news_error": "",
+   "news_error": "en: HTTP 503; el: HTTP 503",
    "grants_error": "",
    "eu_projects": 0,
    "eu_contribution": 0.0,
    "latest_grant": null,
    "latest_funding": null,
    "momentum": 0.0,
-   "rank": 64
+   "rank": 62
   },
   {
    "company_id": "GRDT-073",
@@ -2237,14 +2205,14 @@
    "stars": 0,
    "last_push": "",
    "github_error": "",
-   "news_error": "",
+   "news_error": "en: HTTP 503; el: HTTP 503",
    "grants_error": "",
    "eu_projects": 0,
    "eu_contribution": 0.0,
    "latest_grant": null,
    "latest_funding": null,
    "momentum": 0.0,
-   "rank": 45
+   "rank": 43
   },
   {
    "company_id": "GRDT-074",
@@ -2266,14 +2234,14 @@
    "stars": 0,
    "last_push": "",
    "github_error": "",
-   "news_error": "",
+   "news_error": "en: HTTP 503; el: HTTP 503",
    "grants_error": "",
    "eu_projects": 0,
    "eu_contribution": 0.0,
    "latest_grant": null,
    "latest_funding": null,
    "momentum": 0.0,
-   "rank": 55
+   "rank": 53
   },
   {
    "company_id": "GRDT-082",
@@ -2288,19 +2256,19 @@
    "careers_url": "",
    "jobs_source": "workable",
    "jobs_error": "",
-   "open_roles": 3,
+   "open_roles": 2,
    "repos": 13,
    "stars": 238,
    "last_push": "2026-06-27",
    "github_error": "",
-   "news_error": "",
+   "news_error": "en: HTTP 503; el: HTTP 503",
    "grants_error": "",
    "eu_projects": 0,
    "eu_contribution": 0.0,
    "latest_grant": null,
    "latest_funding": null,
-   "momentum": 1.5,
-   "rank": 9
+   "momentum": 0.75,
+   "rank": 13
   },
   {
    "company_id": "GRDT-083",
@@ -2320,14 +2288,14 @@
    "stars": 0,
    "last_push": "",
    "github_error": "",
-   "news_error": "",
+   "news_error": "en: HTTP 503; el: HTTP 503",
    "grants_error": "",
    "eu_projects": 0,
    "eu_contribution": 0.0,
    "latest_grant": null,
    "latest_funding": null,
    "momentum": 0.0,
-   "rank": 60
+   "rank": 58
   },
   {
    "company_id": "GRDT-084",
@@ -2345,16 +2313,16 @@
    "open_roles": null,
    "repos": 2,
    "stars": 5,
-   "last_push": "2026-11-30",
+   "last_push": "2026-12-07",
    "github_error": "",
-   "news_error": "",
+   "news_error": "en: HTTP 503; el: HTTP 503",
    "grants_error": "",
    "eu_projects": 0,
    "eu_contribution": 0.0,
    "latest_grant": null,
    "latest_funding": null,
-   "momentum": 5.0,
-   "rank": 3
+   "momentum": 5.5,
+   "rank": 2
   },
   {
    "company_id": "GRDT-085",
@@ -2374,14 +2342,14 @@
    "stars": 0,
    "last_push": "",
    "github_error": "",
-   "news_error": "",
+   "news_error": "en: HTTP 503; el: HTTP 503",
    "grants_error": "",
    "eu_projects": 0,
    "eu_contribution": 0.0,
    "latest_grant": null,
    "latest_funding": null,
    "momentum": 0.0,
-   "rank": 67
+   "rank": 66
   },
   {
    "company_id": "GRDT-086",
@@ -2401,14 +2369,14 @@
    "stars": 0,
    "last_push": "",
    "github_error": "",
-   "news_error": "",
+   "news_error": "en: HTTP 503; el: HTTP 503",
    "grants_error": "",
    "eu_projects": 0,
    "eu_contribution": 0.0,
    "latest_grant": null,
    "latest_funding": null,
-   "momentum": 4.5,
-   "rank": 5
+   "momentum": 2.25,
+   "rank": 7
   },
   {
    "company_id": "GRDT-087",
@@ -2430,14 +2398,14 @@
    "stars": 0,
    "last_push": "",
    "github_error": "",
-   "news_error": "",
+   "news_error": "en: HTTP 503; el: HTTP 503",
    "grants_error": "",
    "eu_projects": 0,
    "eu_contribution": 0.0,
    "latest_grant": null,
    "latest_funding": null,
-   "momentum": 0.38,
-   "rank": 16
+   "momentum": 0.0,
+   "rank": 49
   },
   {
    "company_id": "GRDT-088",
@@ -2457,17 +2425,18 @@
    "stars": 0,
    "last_push": "",
    "github_error": "",
-   "news_error": "",
+   "news_error": "en: HTTP 503; el: HTTP 503",
    "grants_error": "",
    "eu_projects": 0,
    "eu_contribution": 0.0,
    "latest_grant": null,
    "latest_funding": null,
    "momentum": 0.0,
-   "rank": 65
+   "rank": 63
   }
  ],
  "history": [
+  "2026-12-07",
   "2026-11-30",
   "2026-11-23",
   "2026-11-16",
@@ -2482,37 +2451,17 @@
    "category": "Semiconductors & Hardware",
    "greek_funds": [],
    "greek_fund_status": "",
-   "week_score": 8,
-   "momentum": 13.38,
-   "last_week": 7.0,
+   "week_score": 7,
+   "momentum": 13.5,
+   "last_week": 8.0,
    "parts": {
     "funding": 0,
     "grants": 0,
-    "press": 2,
-    "hiring": 3,
+    "press": 0,
+    "hiring": 4,
     "github": 3
    },
    "rank": 1
-  },
-  {
-   "company_id": "GRDT-031",
-   "company": "Hack The Box",
-   "category": "Space & Defense",
-   "greek_funds": [
-    "Marathon VC"
-   ],
-   "greek_fund_status": "current",
-   "week_score": 3,
-   "momentum": 5.25,
-   "last_week": 2.0,
-   "parts": {
-    "funding": 0,
-    "grants": 0,
-    "press": 1,
-    "hiring": 1,
-    "github": 1
-   },
-   "rank": 2
   },
   {
    "company_id": "GRDT-084",
@@ -2521,8 +2470,26 @@
    "greek_funds": [],
    "greek_fund_status": "",
    "week_score": 3,
-   "momentum": 5.0,
-   "last_week": 2.0,
+   "momentum": 5.5,
+   "last_week": 3.0,
+   "parts": {
+    "funding": 0,
+    "grants": 0,
+    "press": 0,
+    "hiring": 0,
+    "github": 3
+   },
+   "rank": 2
+  },
+  {
+   "company_id": "GRDT-023",
+   "company": "WeatherXM",
+   "category": "Energy & Climate Tech",
+   "greek_funds": [],
+   "greek_fund_status": "",
+   "week_score": 3,
+   "momentum": 5.25,
+   "last_week": 3.0,
    "parts": {
     "funding": 0,
     "grants": 0,
@@ -2533,52 +2500,16 @@
    "rank": 3
   },
   {
-   "company_id": "GRDT-023",
-   "company": "WeatherXM",
-   "category": "Energy & Climate Tech",
-   "greek_funds": [],
-   "greek_fund_status": "",
-   "week_score": 3,
-   "momentum": 4.75,
-   "last_week": 2.0,
-   "parts": {
-    "funding": 0,
-    "grants": 0,
-    "press": 1,
-    "hiring": 0,
-    "github": 2
-   },
-   "rank": 4
-  },
-  {
-   "company_id": "GRDT-086",
-   "company": "EMTech Space",
+   "company_id": "GRDT-031",
+   "company": "Hack The Box",
    "category": "Space & Defense",
-   "greek_funds": [],
-   "greek_fund_status": "",
-   "week_score": 3,
-   "momentum": 4.5,
-   "last_week": 3.0,
-   "parts": {
-    "funding": 0,
-    "grants": 0,
-    "press": 3,
-    "hiring": 0,
-    "github": 0
-   },
-   "rank": 5
-  },
-  {
-   "company_id": "GRDT-044",
-   "company": "Causaly",
-   "category": "Health & Biotech",
    "greek_funds": [
     "Marathon VC"
    ],
    "greek_fund_status": "current",
    "week_score": 2,
    "momentum": 4.5,
-   "last_week": 4.0,
+   "last_week": 3.0,
    "parts": {
     "funding": 0,
     "grants": 0,
@@ -2586,7 +2517,25 @@
     "hiring": 1,
     "github": 1
    },
-   "rank": 6
+   "rank": 4
+  },
+  {
+   "company_id": "GRDT-043",
+   "company": "Achira AI",
+   "category": "Health & Biotech",
+   "greek_funds": [],
+   "greek_fund_status": "",
+   "week_score": 4,
+   "momentum": 4.0,
+   "last_week": 0.0,
+   "parts": {
+    "funding": 0,
+    "grants": 0,
+    "press": 0,
+    "hiring": 4,
+    "github": 0
+   },
+   "rank": 5
   },
   {
    "company_id": "GRDT-016",
@@ -2598,7 +2547,7 @@
    "greek_fund_status": "current",
    "week_score": 2,
    "momentum": 3.88,
-   "last_week": 3.0,
+   "last_week": 2.0,
    "parts": {
     "funding": 0,
     "grants": 0,
@@ -2606,18 +2555,56 @@
     "hiring": 0,
     "github": 2
    },
+   "rank": 6
+  },
+  {
+   "company_id": "GRDT-086",
+   "company": "EMTech Space",
+   "category": "Space & Defense",
+   "greek_funds": [],
+   "greek_fund_status": "",
+   "week_score": 0,
+   "momentum": 2.25,
+   "last_week": 3.0,
+   "parts": {
+    "funding": 0,
+    "grants": 0,
+    "press": 0,
+    "hiring": 0,
+    "github": 0
+   },
    "rank": 7
   },
   {
-   "company_id": "GRDT-046",
-   "company": "Bota Systems",
-   "category": "Robotics & Drones",
+   "company_id": "GRDT-044",
+   "company": "Causaly",
+   "category": "Health & Biotech",
    "greek_funds": [
     "Marathon VC"
    ],
    "greek_fund_status": "current",
+   "week_score": 0,
+   "momentum": 2.12,
+   "last_week": 2.0,
+   "parts": {
+    "funding": 0,
+    "grants": 0,
+    "press": 0,
+    "hiring": 0,
+    "github": 0
+   },
+   "rank": 8
+  },
+  {
+   "company_id": "GRDT-024",
+   "company": "Intelligencia",
+   "category": "Health & Biotech",
+   "greek_funds": [
+    "Big Pi Ventures"
+   ],
+   "greek_fund_status": "current",
    "week_score": 1,
-   "momentum": 1.62,
+   "momentum": 1.25,
    "last_week": 0.0,
    "parts": {
     "funding": 0,
@@ -2626,30 +2613,32 @@
     "hiring": 1,
     "github": 0
    },
-   "rank": 8
+   "rank": 9
   },
   {
-   "company_id": "GRDT-082",
-   "company": "SquareDev",
+   "company_id": "GRDT-012",
+   "company": "Moveo.AI",
    "category": "AI & Machine Learning",
-   "greek_funds": [],
-   "greek_fund_status": "",
-   "week_score": 0,
-   "momentum": 1.5,
-   "last_week": 3.0,
+   "greek_funds": [
+    "Uni.Fund"
+   ],
+   "greek_fund_status": "current",
+   "week_score": 1,
+   "momentum": 1.12,
+   "last_week": 0.0,
    "parts": {
     "funding": 0,
     "grants": 0,
     "press": 0,
     "hiring": 0,
-    "github": 0
+    "github": 1
    },
-   "rank": 9
+   "rank": 10
   },
   {
-   "company_id": "GRDT-042",
-   "company": "Brainomix",
-   "category": "Health & Biotech",
+   "company_id": "GRDT-014",
+   "company": "Satori Analytics",
+   "category": "AI & Machine Learning",
    "greek_funds": [],
    "greek_fund_status": "",
    "week_score": 1,
@@ -2658,78 +2647,52 @@
    "parts": {
     "funding": 0,
     "grants": 0,
-    "press": 1,
-    "hiring": 0,
-    "github": 0
-   },
-   "rank": 10
-  },
-  {
-   "company_id": "GRDT-001",
-   "company": "Perceptual Robotics",
-   "category": "Robotics & Drones",
-   "greek_funds": [
-    "Metavallon VC"
-   ],
-   "greek_fund_status": "current",
-   "week_score": 1,
-   "momentum": 1.0,
-   "last_week": 0.0,
-   "parts": {
-    "funding": 0,
-    "grants": 0,
-    "press": 1,
-    "hiring": 0,
+    "press": 0,
+    "hiring": 1,
     "github": 0
    },
    "rank": 11
   },
   {
-   "company_id": "GRDT-022",
-   "company": "SolidWatts",
-   "category": "Semiconductors & Hardware",
-   "greek_funds": [
-    "Uni.Fund",
-    "Evercurious VC"
-   ],
-   "greek_fund_status": "current",
+   "company_id": "GRDT-018",
+   "company": "Intryc",
+   "category": "AI & Machine Learning",
+   "greek_funds": [],
+   "greek_fund_status": "",
    "week_score": 1,
    "momentum": 1.0,
    "last_week": 0.0,
    "parts": {
     "funding": 0,
     "grants": 0,
-    "press": 1,
-    "hiring": 0,
+    "press": 0,
+    "hiring": 1,
     "github": 0
    },
    "rank": 12
   },
   {
-   "company_id": "GRDT-064",
-   "company": "Terra Robotics",
-   "category": "Robotics & Drones",
-   "greek_funds": [
-    "Uni.Fund",
-    "Genesis Ventures"
-   ],
-   "greek_fund_status": "current",
-   "week_score": 1,
-   "momentum": 1.0,
+   "company_id": "GRDT-082",
+   "company": "SquareDev",
+   "category": "AI & Machine Learning",
+   "greek_funds": [],
+   "greek_fund_status": "",
+   "week_score": 0,
+   "momentum": 0.75,
    "last_week": 0.0,
    "parts": {
     "funding": 0,
     "grants": 0,
-    "press": 1,
+    "press": 0,
     "hiring": 0,
     "github": 0
    },
    "rank": 13
   },
   {
-   "company_id": "GRDT-030",
-   "company": "Delian Alliance Industries",
-   "category": "Space & Defense",
+   "company_id": "GRDT-046",
+   "company": "Bota Systems",
+   "category": "Robotics & Drones",
    "greek_funds": [
     "Marathon VC"
    ],
@@ -2747,13 +2710,11 @@
    "rank": 14
   },
   {
-   "company_id": "GRDT-024",
-   "company": "Intelligencia",
+   "company_id": "GRDT-042",
+   "company": "Brainomix",
    "category": "Health & Biotech",
-   "greek_funds": [
-    "Big Pi Ventures"
-   ],
-   "greek_fund_status": "current",
+   "greek_funds": [],
+   "greek_fund_status": "",
    "week_score": 0,
    "momentum": 0.5,
    "last_week": 1.0,
@@ -2767,16 +2728,16 @@
    "rank": 15
   },
   {
-   "company_id": "GRDT-087",
-   "company": "OQ Technology",
-   "category": "Space & Defense",
+   "company_id": "GRDT-001",
+   "company": "Perceptual Robotics",
+   "category": "Robotics & Drones",
    "greek_funds": [
-    "Phaistos Investment Fund"
+    "Metavallon VC"
    ],
    "greek_fund_status": "current",
    "week_score": 0,
-   "momentum": 0.38,
-   "last_week": 0.0,
+   "momentum": 0.5,
+   "last_week": 1.0,
    "parts": {
     "funding": 0,
     "grants": 0,
@@ -2787,14 +2748,17 @@
    "rank": 16
   },
   {
-   "company_id": "GRDT-014",
-   "company": "Satori Analytics",
-   "category": "AI & Machine Learning",
-   "greek_funds": [],
-   "greek_fund_status": "",
+   "company_id": "GRDT-022",
+   "company": "SolidWatts",
+   "category": "Semiconductors & Hardware",
+   "greek_funds": [
+    "Uni.Fund",
+    "Evercurious VC"
+   ],
+   "greek_fund_status": "current",
    "week_score": 0,
-   "momentum": 0.38,
-   "last_week": 0.0,
+   "momentum": 0.5,
+   "last_week": 1.0,
    "parts": {
     "funding": 0,
     "grants": 0,
@@ -2805,14 +2769,17 @@
    "rank": 17
   },
   {
-   "company_id": "GRDT-010",
-   "company": "Aether Aeronautics",
+   "company_id": "GRDT-064",
+   "company": "Terra Robotics",
    "category": "Robotics & Drones",
-   "greek_funds": [],
-   "greek_fund_status": "",
+   "greek_funds": [
+    "Uni.Fund",
+    "Genesis Ventures"
+   ],
+   "greek_fund_status": "current",
    "week_score": 0,
-   "momentum": 0.25,
-   "last_week": 0.0,
+   "momentum": 0.5,
+   "last_week": 1.0,
    "parts": {
     "funding": 0,
     "grants": 0,
@@ -2823,11 +2790,13 @@
    "rank": 18
   },
   {
-   "company_id": "GRDT-015",
-   "company": "Keragon",
-   "category": "AI & Machine Learning",
-   "greek_funds": [],
-   "greek_fund_status": "",
+   "company_id": "GRDT-030",
+   "company": "Delian Alliance Industries",
+   "category": "Space & Defense",
+   "greek_funds": [
+    "Marathon VC"
+   ],
+   "greek_fund_status": "current",
    "week_score": 0,
    "momentum": 0.25,
    "last_week": 0.0,
@@ -2841,15 +2810,13 @@
    "rank": 19
   },
   {
-   "company_id": "GRDT-012",
-   "company": "Moveo.AI",
-   "category": "AI & Machine Learning",
-   "greek_funds": [
-    "Uni.Fund"
-   ],
-   "greek_fund_status": "current",
+   "company_id": "GRDT-010",
+   "company": "Aether Aeronautics",
+   "category": "Robotics & Drones",
+   "greek_funds": [],
+   "greek_fund_status": "",
    "week_score": 0,
-   "momentum": 0.25,
+   "momentum": 0.12,
    "last_week": 0.0,
    "parts": {
     "funding": 0,
@@ -2861,13 +2828,13 @@
    "rank": 20
   },
   {
-   "company_id": "GRDT-034",
-   "company": "Open Cosmos (Open Cosmos Aegean)",
-   "category": "Space & Defense",
+   "company_id": "GRDT-015",
+   "company": "Keragon",
+   "category": "AI & Machine Learning",
    "greek_funds": [],
    "greek_fund_status": "",
    "week_score": 0,
-   "momentum": 0.25,
+   "momentum": 0.12,
    "last_week": 0.0,
    "parts": {
     "funding": 0,
@@ -2879,13 +2846,13 @@
    "rank": 21
   },
   {
-   "company_id": "GRDT-033",
-   "company": "Prisma Electronics",
+   "company_id": "GRDT-034",
+   "company": "Open Cosmos (Open Cosmos Aegean)",
    "category": "Space & Defense",
    "greek_funds": [],
    "greek_fund_status": "",
    "week_score": 0,
-   "momentum": 0.25,
+   "momentum": 0.12,
    "last_week": 0.0,
    "parts": {
     "funding": 0,
@@ -2897,13 +2864,13 @@
    "rank": 22
   },
   {
-   "company_id": "GRDT-032",
-   "company": "Sotiria Technology",
+   "company_id": "GRDT-033",
+   "company": "Prisma Electronics",
    "category": "Space & Defense",
    "greek_funds": [],
    "greek_fund_status": "",
    "week_score": 0,
-   "momentum": 0.25,
+   "momentum": 0.12,
    "last_week": 0.0,
    "parts": {
     "funding": 0,
@@ -2913,64 +2880,6 @@
     "github": 0
    },
    "rank": 23
-  },
-  {
-   "company_id": "GRDT-038",
-   "company": "Corsmed",
-   "category": "Health & Biotech",
-   "greek_funds": [
-    "Big Pi Ventures"
-   ],
-   "greek_fund_status": "current",
-   "week_score": 0,
-   "momentum": 0.12,
-   "last_week": 0.0,
-   "parts": {
-    "funding": 0,
-    "grants": 0,
-    "press": 0,
-    "hiring": 0,
-    "github": 0
-   },
-   "rank": 24
-  },
-  {
-   "company_id": "GRDT-004",
-   "company": "Velos Rotors",
-   "category": "Robotics & Drones",
-   "greek_funds": [
-    "Marathon VC"
-   ],
-   "greek_fund_status": "current",
-   "week_score": 0,
-   "momentum": 0.12,
-   "last_week": 0.0,
-   "parts": {
-    "funding": 0,
-    "grants": 0,
-    "press": 0,
-    "hiring": 0,
-    "github": 0
-   },
-   "rank": 25
-  },
-  {
-   "company_id": "GRDT-043",
-   "company": "Achira AI",
-   "category": "Health & Biotech",
-   "greek_funds": [],
-   "greek_fund_status": "",
-   "week_score": 0,
-   "momentum": 0.0,
-   "last_week": 0.0,
-   "parts": {
-    "funding": 0,
-    "grants": 0,
-    "press": 0,
-    "hiring": 0,
-    "github": 0
-   },
-   "rank": 26
   },
   {
    "company_id": "GRDT-002",
@@ -2990,7 +2899,7 @@
     "hiring": 0,
     "github": 0
    },
-   "rank": 27
+   "rank": 24
   },
   {
    "company_id": "GRDT-008",
@@ -3008,7 +2917,7 @@
     "hiring": 0,
     "github": 0
    },
-   "rank": 28
+   "rank": 25
   },
   {
    "company_id": "GRDT-027",
@@ -3028,7 +2937,7 @@
     "hiring": 0,
     "github": 0
    },
-   "rank": 29
+   "rank": 26
   },
   {
    "company_id": "GRDT-026",
@@ -3050,7 +2959,7 @@
     "hiring": 0,
     "github": 0
    },
-   "rank": 30
+   "rank": 27
   },
   {
    "company_id": "GRDT-071",
@@ -3068,7 +2977,7 @@
     "hiring": 0,
     "github": 0
    },
-   "rank": 31
+   "rank": 28
   },
   {
    "company_id": "GRDT-006",
@@ -3088,7 +2997,7 @@
     "hiring": 0,
     "github": 0
    },
-   "rank": 32
+   "rank": 29
   },
   {
    "company_id": "GRDT-039",
@@ -3108,7 +3017,7 @@
     "hiring": 0,
     "github": 0
    },
-   "rank": 33
+   "rank": 30
   },
   {
    "company_id": "GRDT-040",
@@ -3128,7 +3037,7 @@
     "hiring": 0,
     "github": 0
    },
-   "rank": 34
+   "rank": 31
   },
   {
    "company_id": "GRDT-013",
@@ -3146,7 +3055,7 @@
     "hiring": 0,
     "github": 0
    },
-   "rank": 35
+   "rank": 32
   },
   {
    "company_id": "GRDT-047",
@@ -3166,7 +3075,7 @@
     "hiring": 0,
     "github": 0
    },
-   "rank": 36
+   "rank": 33
   },
   {
    "company_id": "GRDT-045",
@@ -3186,7 +3095,7 @@
     "hiring": 0,
     "github": 0
    },
-   "rank": 37
+   "rank": 34
   },
   {
    "company_id": "GRDT-057",
@@ -3206,7 +3115,7 @@
     "hiring": 0,
     "github": 0
    },
-   "rank": 38
+   "rank": 35
   },
   {
    "company_id": "GRDT-048",
@@ -3226,7 +3135,7 @@
     "hiring": 0,
     "github": 0
    },
-   "rank": 39
+   "rank": 36
   },
   {
    "company_id": "GRDT-051",
@@ -3244,7 +3153,27 @@
     "hiring": 0,
     "github": 0
    },
-   "rank": 40
+   "rank": 37
+  },
+  {
+   "company_id": "GRDT-038",
+   "company": "Corsmed",
+   "category": "Health & Biotech",
+   "greek_funds": [
+    "Big Pi Ventures"
+   ],
+   "greek_fund_status": "current",
+   "week_score": 0,
+   "momentum": 0.0,
+   "last_week": 0.0,
+   "parts": {
+    "funding": 0,
+    "grants": 0,
+    "press": 0,
+    "hiring": 0,
+    "github": 0
+   },
+   "rank": 38
   },
   {
    "company_id": "GRDT-037",
@@ -3262,7 +3191,7 @@
     "hiring": 0,
     "github": 0
    },
-   "rank": 41
+   "rank": 39
   },
   {
    "company_id": "GRDT-041",
@@ -3283,7 +3212,7 @@
     "hiring": 0,
     "github": 0
    },
-   "rank": 42
+   "rank": 40
   },
   {
    "company_id": "GRDT-007",
@@ -3301,7 +3230,7 @@
     "hiring": 0,
     "github": 0
    },
-   "rank": 43
+   "rank": 41
   },
   {
    "company_id": "GRDT-069",
@@ -3321,7 +3250,7 @@
     "hiring": 0,
     "github": 0
    },
-   "rank": 44
+   "rank": 42
   },
   {
    "company_id": "GRDT-073",
@@ -3341,25 +3270,7 @@
     "hiring": 0,
     "github": 0
    },
-   "rank": 45
-  },
-  {
-   "company_id": "GRDT-018",
-   "company": "Intryc",
-   "category": "AI & Machine Learning",
-   "greek_funds": [],
-   "greek_fund_status": "",
-   "week_score": 0,
-   "momentum": 0.0,
-   "last_week": 0.0,
-   "parts": {
-    "funding": 0,
-    "grants": 0,
-    "press": 0,
-    "hiring": 0,
-    "github": 0
-   },
-   "rank": 46
+   "rank": 43
   },
   {
    "company_id": "GRDT-029",
@@ -3379,7 +3290,7 @@
     "hiring": 0,
     "github": 0
    },
-   "rank": 47
+   "rank": 44
   },
   {
    "company_id": "GRDT-050",
@@ -3397,7 +3308,7 @@
     "hiring": 0,
     "github": 0
    },
-   "rank": 48
+   "rank": 45
   },
   {
    "company_id": "GRDT-068",
@@ -3415,7 +3326,7 @@
     "hiring": 0,
     "github": 0
    },
-   "rank": 49
+   "rank": 46
   },
   {
    "company_id": "GRDT-063",
@@ -3435,7 +3346,7 @@
     "hiring": 0,
     "github": 0
    },
-   "rank": 50
+   "rank": 47
   },
   {
    "company_id": "GRDT-065",
@@ -3455,7 +3366,27 @@
     "hiring": 0,
     "github": 0
    },
-   "rank": 51
+   "rank": 48
+  },
+  {
+   "company_id": "GRDT-087",
+   "company": "OQ Technology",
+   "category": "Space & Defense",
+   "greek_funds": [
+    "Phaistos Investment Fund"
+   ],
+   "greek_fund_status": "current",
+   "week_score": 0,
+   "momentum": 0.0,
+   "last_week": 0.0,
+   "parts": {
+    "funding": 0,
+    "grants": 0,
+    "press": 0,
+    "hiring": 0,
+    "github": 0
+   },
+   "rank": 49
   },
   {
    "company_id": "GRDT-025",
@@ -3477,7 +3408,7 @@
     "hiring": 0,
     "github": 0
    },
-   "rank": 52
+   "rank": 50
   },
   {
    "company_id": "GRDT-056",
@@ -3497,7 +3428,7 @@
     "hiring": 0,
     "github": 0
    },
-   "rank": 53
+   "rank": 51
   },
   {
    "company_id": "GRDT-067",
@@ -3517,7 +3448,7 @@
     "hiring": 0,
     "github": 0
    },
-   "rank": 54
+   "rank": 52
   },
   {
    "company_id": "GRDT-074",
@@ -3537,7 +3468,7 @@
     "hiring": 0,
     "github": 0
    },
-   "rank": 55
+   "rank": 53
   },
   {
    "company_id": "GRDT-066",
@@ -3557,7 +3488,7 @@
     "hiring": 0,
     "github": 0
    },
-   "rank": 56
+   "rank": 54
   },
   {
    "company_id": "GRDT-003",
@@ -3578,7 +3509,7 @@
     "hiring": 0,
     "github": 0
    },
-   "rank": 57
+   "rank": 55
   },
   {
    "company_id": "GRDT-017",
@@ -3596,7 +3527,7 @@
     "hiring": 0,
     "github": 0
    },
-   "rank": 58
+   "rank": 56
   },
   {
    "company_id": "GRDT-059",
@@ -3616,7 +3547,7 @@
     "hiring": 0,
     "github": 0
    },
-   "rank": 59
+   "rank": 57
   },
   {
    "company_id": "GRDT-083",
@@ -3634,7 +3565,7 @@
     "hiring": 0,
     "github": 0
    },
-   "rank": 60
+   "rank": 58
   },
   {
    "company_id": "GRDT-005",
@@ -3652,7 +3583,7 @@
     "hiring": 0,
     "github": 0
    },
-   "rank": 61
+   "rank": 59
   },
   {
    "company_id": "GRDT-009",
@@ -3670,7 +3601,7 @@
     "hiring": 0,
     "github": 0
    },
-   "rank": 62
+   "rank": 60
   },
   {
    "company_id": "GRDT-070",
@@ -3688,7 +3619,7 @@
     "hiring": 0,
     "github": 0
    },
-   "rank": 63
+   "rank": 61
   },
   {
    "company_id": "GRDT-072",
@@ -3708,7 +3639,7 @@
     "hiring": 0,
     "github": 0
    },
-   "rank": 64
+   "rank": 62
   },
   {
    "company_id": "GRDT-088",
@@ -3726,7 +3657,25 @@
     "hiring": 0,
     "github": 0
    },
-   "rank": 65
+   "rank": 63
+  },
+  {
+   "company_id": "GRDT-032",
+   "company": "Sotiria Technology",
+   "category": "Space & Defense",
+   "greek_funds": [],
+   "greek_fund_status": "",
+   "week_score": 0,
+   "momentum": 0.0,
+   "last_week": 0.0,
+   "parts": {
+    "funding": 0,
+    "grants": 0,
+    "press": 0,
+    "hiring": 0,
+    "github": 0
+   },
+   "rank": 64
   },
   {
    "company_id": "GRDT-021",
@@ -3746,7 +3695,7 @@
     "hiring": 0,
     "github": 0
    },
-   "rank": 66
+   "rank": 65
   },
   {
    "company_id": "GRDT-085",
@@ -3764,7 +3713,7 @@
     "hiring": 0,
     "github": 0
    },
-   "rank": 67
+   "rank": 66
   },
   {
    "company_id": "GRDT-011",
@@ -3772,6 +3721,26 @@
    "category": "Robotics & Drones",
    "greek_funds": [],
    "greek_fund_status": "",
+   "week_score": 0,
+   "momentum": 0.0,
+   "last_week": 0.0,
+   "parts": {
+    "funding": 0,
+    "grants": 0,
+    "press": 0,
+    "hiring": 0,
+    "github": 0
+   },
+   "rank": 67
+  },
+  {
+   "company_id": "GRDT-004",
+   "company": "Velos Rotors",
+   "category": "Robotics & Drones",
+   "greek_funds": [
+    "Marathon VC"
+   ],
+   "greek_fund_status": "current",
    "week_score": 0,
    "momentum": 0.0,
    "last_week": 0.0,
